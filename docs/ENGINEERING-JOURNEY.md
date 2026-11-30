@@ -3794,3 +3794,8 @@ Applied a revised role choice through independent lifecycle intent, preserving t
 ## 2026-11-30 — Compare assistants at the actual application budget
 
 Matched deployed reply allowances before comparing local assistants, retained failed calibration, and tested generated artifacts beyond API success. Browser behavior and separate cold/cache controls produced a task-dependent recommendation rather than an automatic promotion. [Evidence and limits](case-studies/practical-model-qualification.md#match-real-output-budgets-before-comparing-assistants).
+
+
+## 2026-11-30 — Qualify the actual recurring image workload
+
+An archive replay exposed output truncation hidden by generic assistant tests. Exact caller limits, strict parsing and shared caption rules led to retaining the established route for this task. No live delivery replay or routing change was made. [Evidence and limits](case-studies/practical-model-qualification.md#replay-the-actual-recurring-job-before-recommending-a-replacement).
