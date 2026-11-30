@@ -3809,3 +3809,8 @@ Pinned publisher assets, preserved the active primary and replayed the actual st
 ## 2026-11-30 — Qualify a larger multimodal candidate with scoped restoration
 
 Verified public assets and storage admission before an explicitly approved pause, tested the actual short-output image caller, and restored original services and forward delivery history. Cache accounting, failed preparation and sample limits remained visible. [Evidence and limits](case-studies/practical-model-qualification.md#test-a-larger-multimodal-moe-without-treating-preparation-as-a-result).
+
+
+## 2026-11-30 — Stop a trial without inventing a quality verdict
+
+Two supported loading strategies crossed a protected reserve before any application answer. The owner kept the primary-residency boundary; original optional services were restored and forward history preserved. No candidate accuracy result or promotion was claimed. [Evidence and limits](case-studies/practical-model-qualification.md#stop-a-vision-model-trial-at-the-protected-residency-boundary).
