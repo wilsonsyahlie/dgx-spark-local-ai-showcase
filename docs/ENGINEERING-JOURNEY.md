@@ -3799,3 +3799,8 @@ Matched deployed reply allowances before comparing local assistants, retained fa
 ## 2026-11-30 — Qualify the actual recurring image workload
 
 An archive replay exposed output truncation hidden by generic assistant tests. Exact caller limits, strict parsing and shared caption rules led to retaining the established route for this task. No live delivery replay or routing change was made. [Evidence and limits](case-studies/practical-model-qualification.md#replay-the-actual-recurring-job-before-recommending-a-replacement).
+
+
+## 2026-11-30 — Test a dense candidate against the recurring image caller
+
+Pinned publisher assets, preserved the active primary and replayed the actual structured-image workload. The bounded result did not establish a replacement; setup failure, recipe-dependent latency and sample limits remained explicit. [Evidence and limits](case-studies/practical-model-qualification.md#validate-a-benchmark-favored-dense-candidate-on-recurring-image-work).
