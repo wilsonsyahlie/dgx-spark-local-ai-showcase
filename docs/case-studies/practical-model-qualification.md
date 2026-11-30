@@ -21,3 +21,14 @@ The completed accelerated comparison exposed a repeat-cleanup defect: a temporar
 ## Limits
 
 Three small jobs do not establish overall superiority, long-context reliability or a production replacement. Timing differences also include serving configuration and acceleration, so they cannot be attributed solely to model weights. Startup failures, transport failures and failed harness controls remain visible alongside successful coding checks. A comparison must distinguish downloaded artifacts, runtime execution, coding quality and deployment qualification.
+
+
+## Match real output budgets before comparing assistants
+
+A local-model comparison initially used an artificially small response ceiling, truncating both application attempts. Inspecting the application's actual request settings changed the experiment: both models received the same normal reply allowance, fresh workspaces, common tools and independent acceptance cases. Failed calibration remained part of the record.
+
+Both sets of outputs passed the API and data checks. Browser testing changed the conclusion: one generated demo interpreted a title as HTML, while the other displayed it literally and handled refresh and request failures at narrow widths. The candidate finished the application job in roughly a minute; the established model reached its turn allowance after several minutes of revising its own checks. Neither demo became a deployed application.
+
+The ranking depended on the job. A small repair favored the established model. Fresh long text favored the candidate, but repeated text favored the model with working prefix reuse. Cache counters and a fresh-prefix control explained why a single timing was misleading; residency alone did not establish prompt reuse. Different tokenizers also made raw token rates an unsuitable equal-work comparison.
+
+The comparison retained the established service, prior histories and rollback artifacts. Direct assistant tool canaries and narrow-view resource checks supported integration, while broader autonomous work and endurance remained unproven. The engineering result was a bounded recommendation for further evaluation, with no automatic promotion and no universal speedup claim.

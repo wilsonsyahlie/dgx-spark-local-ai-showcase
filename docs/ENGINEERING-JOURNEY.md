@@ -3789,3 +3789,8 @@ Retired an optional model across bootstrap, demand and native-owner start paths 
 ## 2026-11-26 — Reverse optional roles while preserving active work
 
 Applied a revised role choice through independent lifecycle intent, preserving the primary and historical state. Waited for an unrelated render and released its cache only after approval and output verification, then qualified the restored model and the retired route. [Evidence and limits](case-studies/optional-model-gpu-queue.md#reversing-a-role-decision-without-restoring-old-state).
+
+
+## 2026-11-30 — Compare assistants at the actual application budget
+
+Matched deployed reply allowances before comparing local assistants, retained failed calibration, and tested generated artifacts beyond API success. Browser behavior and separate cold/cache controls produced a task-dependent recommendation rather than an automatic promotion. [Evidence and limits](case-studies/practical-model-qualification.md#match-real-output-budgets-before-comparing-assistants).
