@@ -3804,3 +3804,8 @@ An archive replay exposed output truncation hidden by generic assistant tests. E
 ## 2026-11-30 — Test a dense candidate against the recurring image caller
 
 Pinned publisher assets, preserved the active primary and replayed the actual structured-image workload. The bounded result did not establish a replacement; setup failure, recipe-dependent latency and sample limits remained explicit. [Evidence and limits](case-studies/practical-model-qualification.md#validate-a-benchmark-favored-dense-candidate-on-recurring-image-work).
+
+
+## 2026-11-30 — Qualify a larger multimodal candidate with scoped restoration
+
+Verified public assets and storage admission before an explicitly approved pause, tested the actual short-output image caller, and restored original services and forward delivery history. Cache accounting, failed preparation and sample limits remained visible. [Evidence and limits](case-studies/practical-model-qualification.md#test-a-larger-multimodal-moe-without-treating-preparation-as-a-result).
