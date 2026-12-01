@@ -3849,3 +3849,8 @@ Verified a narrow checkpoint edit, separated output-budget compatibility from pa
 ## 2026-12-01 — Keep the workflow gate authoritative for a larger candidate
 
 A larger fidelity-oriented candidate completed the application fixture but regressed the installed-reader replay. The trial retained the established model, repaired its own monitoring/measurement defects without changing production guards, restored forward-only service state and completed owner-approved download disposal. [Evidence and explicit limits](case-studies/practical-model-qualification.md#test-a-larger-multimodal-candidate-without-changing-the-caller).
+
+
+## 2026-12-01 — Close an owner-rejected distilled-checkpoint trial
+
+A distinct checkpoint matched the reader replay but increased image latency; the owner stopped unfinished agent work and approved removing only the new download. Protocol corrections, partial denominators, unchanged incumbent processes and exact disposal are preserved. [Evidence and limits](case-studies/practical-model-qualification.md#stop-a-distinct-distilled-checkpoint-trial-without-changing-the-incumbent).

@@ -2335,3 +2335,8 @@ The first real quiet-window entry and exit remain unobserved. Passive server act
 ## Larger multimodal trial with exact caller preservation
 
 [The trial record](case-studies/practical-model-qualification.md#test-a-larger-multimodal-candidate-without-changing-the-caller) distinguishes full-file integrity, exact image-request parity, isolated API/browser/repair results, protected recovery and approved disposal. Both models scored thirty-four of thirty-six image decisions, but installed-reader outcomes were twenty-two versus twenty-one and latency favoured the established model. A flawed supplemental concurrency prompt remains unqualified rather than a passing result. Fifteen failure controls and live process/temperature/history checks support the bounded lifecycle result; full-context, endurance and external-delivery completeness were not established.
+
+
+## Owner-stopped distillation-assisted checkpoint trial
+
+[The trial record](case-studies/practical-model-qualification.md#stop-a-distinct-distilled-checkpoint-trial-without-changing-the-incumbent) separates complete pinned-file and paired-image checks, corrected named-tool integration, fresh incumbent browser evidence, partial candidate agent output and cancelled tests. Thirteen focused controls, CPU parser reproduction, exact process/cgroup closure, retained original serving identities and approved 77-file disposal passed. No completed candidate coding comparison, optimized speed, full-window quality, endurance or external-delivery result is implied.
