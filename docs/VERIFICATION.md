@@ -2330,3 +2330,8 @@ The first real quiet-window entry and exit remain unobserved. Passive server act
 ## Owner-stopped checkpoint trial and permanent role disablement
 
 [The qualification record](case-studies/practical-model-qualification.md#separate-reduced-refusal-from-workload-qualification) separates basic protocol checks, a failed short-output profile, a partial larger-allowance replay and unrun candidate coding/concurrency work. Exact process closure, protected-service identity preservation, forward queue history, disabled startup/direct/request routes and the separately approved download deletion were verified. Tensor equality does not prove end-to-end vision equality; no promotion, full-context, endurance or external-delivery result is implied.
+
+
+## Larger multimodal trial with exact caller preservation
+
+[The trial record](case-studies/practical-model-qualification.md#test-a-larger-multimodal-candidate-without-changing-the-caller) distinguishes full-file integrity, exact image-request parity, isolated API/browser/repair results, protected recovery and approved disposal. Both models scored thirty-four of thirty-six image decisions, but installed-reader outcomes were twenty-two versus twenty-one and latency favoured the established model. A flawed supplemental concurrency prompt remains unqualified rather than a passing result. Fifteen failure controls and live process/temperature/history checks support the bounded lifecycle result; full-context, endurance and external-delivery completeness were not established.

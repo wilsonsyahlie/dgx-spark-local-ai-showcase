@@ -3844,3 +3844,8 @@ The owner approved deletion after restoration and result reporting. Both invento
 ## 2026-12-01 — Close an owner-stopped reduced-refusal trial
 
 Verified a narrow checkpoint edit, separated output-budget compatibility from partial image accuracy and latency, and honoured a permanent secondary-disable reversal throughout cleanup. The owner stopped further testing, then approved deletion of only the new download. [Evidence and explicit limits](case-studies/practical-model-qualification.md#separate-reduced-refusal-from-workload-qualification).
+
+
+## 2026-12-01 — Keep the workflow gate authoritative for a larger candidate
+
+A larger fidelity-oriented candidate completed the application fixture but regressed the installed-reader replay. The trial retained the established model, repaired its own monitoring/measurement defects without changing production guards, restored forward-only service state and completed owner-approved download disposal. [Evidence and explicit limits](case-studies/practical-model-qualification.md#test-a-larger-multimodal-candidate-without-changing-the-caller).
