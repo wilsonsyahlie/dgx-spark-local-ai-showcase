@@ -3814,3 +3814,13 @@ Verified public assets and storage admission before an explicitly approved pause
 ## 2026-11-30 — Stop a trial without inventing a quality verdict
 
 Two supported loading strategies crossed a protected reserve before any application answer. The owner kept the primary-residency boundary; original optional services were restored and forward history preserved. No candidate accuracy result or promotion was claimed. [Evidence and limits](case-studies/practical-model-qualification.md#stop-a-vision-model-trial-at-the-protected-residency-boundary).
+
+
+## 2026-12-01 — Scope container cleanup separately from image cleanup
+
+An owner-requested cleanup removed stopped container instances only after a local compressed recovery archive passed source comparison. Exact running process identities, image inventory and volume inventory remained unchanged. Shared image size was not counted as reclaimed space. [Verification and recovery limits](case-studies/stopped-container-cleanup.md).
+
+
+## 2026-12-01 — Reclaim local model storage with explicit recovery boundaries
+
+The owner accepted re-downloading unused image-generation weights and requested an age-bounded image cleanup. The work preserved active services and application files, distinguished recorded usage from complete history, and measured net capacity with explicit recovery limits. [Evidence and limits](case-studies/stopped-container-cleanup.md#extend-the-cleanup-with-separate-owner-authority).
