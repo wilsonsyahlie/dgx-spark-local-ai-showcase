@@ -3834,3 +3834,8 @@ An immutable inventory bound the owner's choices to exact local download groups.
 ## 2026-12-01 — Test a fast recipe against the actual caller from local storage
 
 Verified direct local downloads, tested the published GPU recipe and replayed the same short-output image workload against the established baseline. Faster median replies did not offset missed targets; original roles and forward delivery history were restored. [Evidence and limits](case-studies/practical-model-qualification.md#test-a-fast-recipe-without-trading-away-target-recall).
+
+
+## 2026-12-01 — Close the unpromoted trial's retention decision
+
+The owner approved deletion after restoration and result reporting. Both inventoried download copies were removed while preserving another archive and all evidence. The interpretation also distinguishes a speed preset's result from model-wide capability. [Evidence and limits](case-studies/practical-model-qualification.md#close-retention-without-overstating-the-model-verdict).
