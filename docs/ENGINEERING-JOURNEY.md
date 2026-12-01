@@ -3829,3 +3829,8 @@ The owner accepted re-downloading unused image-generation weights and requested 
 ## 2026-12-01 — Apply an explicit numbered model selection
 
 An immutable inventory bound the owner's choices to exact local download groups. The cleanup preserved every unselected model and shared blob, measured reclaimed capacity and recorded re-download recovery limits. Future unpromoted trials now require an explicit retention question. [Evidence and limits](case-studies/stopped-container-cleanup.md#apply-an-explicit-numbered-model-selection).
+
+
+## 2026-12-01 — Test a fast recipe against the actual caller from local storage
+
+Verified direct local downloads, tested the published GPU recipe and replayed the same short-output image workload against the established baseline. Faster median replies did not offset missed targets; original roles and forward delivery history were restored. [Evidence and limits](case-studies/practical-model-qualification.md#test-a-fast-recipe-without-trading-away-target-recall).
