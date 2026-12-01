@@ -3839,3 +3839,8 @@ Verified direct local downloads, tested the published GPU recipe and replayed th
 ## 2026-12-01 — Close the unpromoted trial's retention decision
 
 The owner approved deletion after restoration and result reporting. Both inventoried download copies were removed while preserving another archive and all evidence. The interpretation also distinguishes a speed preset's result from model-wide capability. [Evidence and limits](case-studies/practical-model-qualification.md#close-retention-without-overstating-the-model-verdict).
+
+
+## 2026-12-01 — Close an owner-stopped reduced-refusal trial
+
+Verified a narrow checkpoint edit, separated output-budget compatibility from partial image accuracy and latency, and honoured a permanent secondary-disable reversal throughout cleanup. The owner stopped further testing, then approved deletion of only the new download. [Evidence and explicit limits](case-studies/practical-model-qualification.md#separate-reduced-refusal-from-workload-qualification).

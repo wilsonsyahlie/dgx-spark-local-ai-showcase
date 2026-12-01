@@ -2325,3 +2325,8 @@ Known unused answers were tested for recorded-hold overlap, private receipt perm
 An application-only idle activation used source metadata and hash preimages, a consistent authentication snapshot, a compared cold profile archive and a saved horn store. Deployed source fingerprints, a new process and the visible schedule were checked. Selected strategy, actual equipment, authentication, settings, paid histories, fuel state and supporting process identities were retained. Two natural current-time browser evaluations advanced their timestamps and agreed with the backend boundary; the normal authenticated front-door state request also passed.
 
 The first real quiet-window entry and exit remain unobserved. Passive server activity, browser availability and existing horn timing still affect gameplay. Normal page reload preserves intent; full application restart and reboot retain the existing stopped default. These limits are recorded separately from the passing boundary simulations and current-time checks.
+
+
+## Owner-stopped checkpoint trial and permanent role disablement
+
+[The qualification record](case-studies/practical-model-qualification.md#separate-reduced-refusal-from-workload-qualification) separates basic protocol checks, a failed short-output profile, a partial larger-allowance replay and unrun candidate coding/concurrency work. Exact process closure, protected-service identity preservation, forward queue history, disabled startup/direct/request routes and the separately approved download deletion were verified. Tensor equality does not prove end-to-end vision equality; no promotion, full-context, endurance or external-delivery result is implied.
