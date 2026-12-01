@@ -3824,3 +3824,8 @@ An owner-requested cleanup removed stopped container instances only after a loca
 ## 2026-12-01 — Reclaim local model storage with explicit recovery boundaries
 
 The owner accepted re-downloading unused image-generation weights and requested an age-bounded image cleanup. The work preserved active services and application files, distinguished recorded usage from complete history, and measured net capacity with explicit recovery limits. [Evidence and limits](case-studies/stopped-container-cleanup.md#extend-the-cleanup-with-separate-owner-authority).
+
+
+## 2026-12-01 — Apply an explicit numbered model selection
+
+An immutable inventory bound the owner's choices to exact local download groups. The cleanup preserved every unselected model and shared blob, measured reclaimed capacity and recorded re-download recovery limits. Future unpromoted trials now require an explicit retention question. [Evidence and limits](case-studies/stopped-container-cleanup.md#apply-an-explicit-numbered-model-selection).
