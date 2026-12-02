@@ -3941,3 +3941,8 @@ A bounded comparison passed the same four repair checks about four times faster,
 [A measured short-message repair](case-studies/short-message-context-and-foreground-priority.md) separates 113 seconds of observed messaging latency from a small model replay, preserves full task context, and verifies that queued memory work resumes after foreground inference.
 
 Caller-side follow-up: the actual memory SDK retained an older served-model name. Its explicit mapping to the fixed primary now passes from both caller containers; the case preserves the failed compatibility probe and repair.
+
+
+## 2026-12-02 — Remove phrase shortcuts and retain the real context
+
+[General caching and a separate private web-chat profile](case-studies/general-cache-retention-and-private-web-chat.md) replace the rejected greeting workaround. Ordinary full-context turns, stored API sidecars, cross-activity cache reuse, multi-user isolation and hardened public-web access were measured separately from messaging transport.

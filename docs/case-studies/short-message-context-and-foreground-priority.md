@@ -1,5 +1,8 @@
 # A short message should not pay for a full working context
 
+**Superseded strategy:** the greeting-only rewrite described below was rejected and removed. Foreground queueing remains, while [the general cache-retention fix and separate private web-chat profile](general-cache-retention-and-private-web-chat.md) replace the phrase workaround. The historical measurements and limitations below are retained.
+
+
 A real two-word presence check took about 113 seconds from inbound receipt to assistant response. Its main model call spent about 107 seconds processing 32,057 input tokens and roughly 3 seconds producing 37 output tokens. Admission queueing was only 0.12 seconds. The large working prompt, not a tool loop, dominated. Other model requests overlapped, but their exact incremental contention cost was not isolated.
 
 The repair used the agent's supported request and execution middleware rather than editing its core. Only an exact whitelist of standalone greetings and presence checks receives a small, tool-free outbound copy. Context-dependent acknowledgements, follow-up instructions, combined greetings and tasks, commands and attachments stay on the full path. Canonical history, frozen instructions, tool availability and maximum context remain intact. The reply still comes from the selected local model.
