@@ -3954,3 +3954,7 @@ A real catalog question exposed gaps hidden by a successful easy lookup. The rep
 ## 2026-12-02 — Preserve useful work when a tool batch exceeds its allowance
 
 A real multi-turn lookup exposed a batch-handling gap after the general search repair. The wrapper now limits execution and returns explicit skipped-call receipts instead of failing the whole question. Twenty-four unique checks and actual retained-history/unrelated batched lookups qualify the correction.
+
+## 2026-12-02 — Return the model while keeping the chat product
+
+The owner ended an experimental primary after a natural multi-turn timeout. The retained model resumed with the separate chat product and forward histories preserved. Actual local lookup,concurrent image work and service attribution were verified;strict file-formatting limitations remained visible. [Evidence and limits](case-studies/retained-model-return-with-continuing-chat.md).

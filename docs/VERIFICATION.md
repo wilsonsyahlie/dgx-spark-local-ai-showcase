@@ -2438,3 +2438,7 @@ Final caller compatibility adds an existing-alias normalization check, nine isol
 The catalog regression now returns useful source links through the installed application. Twenty-one unique behavioral checks cover the original boundaries plus failed-input retention/retry, bounded finalization and empty-reply recovery. Real unrelated documentation/news and ordinary-answer probes passed; provider relevance, error honesty and installed source identity were checked separately. No external test send or sustained-load claim. See [the case study](case-studies/web-search-relevance-and-failure-retention.md).
 
 Webchat follow-up qualification:24 unique checks now include batched calls exceeding the remaining allowance, exact fits and oversized batches. Real prior-history replay and an unrelated native batch completed with truthful skipped-call receipts. The earlier independent-query checks did not cover this contract.
+
+## Retained-model return with continuing chat
+
+The owner-directed return verified exact model ownership,protected aliases,live chat replay,shared image/chat concurrency,history/receipt conservation and truthful controls. Two strict newline-fidelity checks remained failed and are explicitly recorded rather than counted as passes. External messaging latency and full-window/endurance behavior were not certified. See [the retrospective](case-studies/retained-model-return-with-continuing-chat.md).
