@@ -3871,3 +3871,8 @@ An owner-approved observation window followed the matched loop-adapter regressio
 ## 2026-12-02 — Correct native primary resource attribution
 
 Read-only owner and process identities restored the primary memory label after an engine change, preserving totals and live inference epochs. [Evidence and limits](case-studies/practical-model-qualification.md#attribute-native-workers-to-their-live-role).
+
+
+## 2026-12-02 — Restore the retained primary and verify shared batching
+
+A measured interactive latency regression ended the temporary trial early. The retained backend was restored with forward history preserved, and mixed text/image requests proved native concurrent execution. Owner-approved trial disposal retained all evidence. [Restoration, tests and limits](case-studies/practical-model-qualification.md#restore-a-batched-backend-after-an-interactive-latency-regression).

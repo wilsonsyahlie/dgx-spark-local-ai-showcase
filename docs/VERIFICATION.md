@@ -2357,3 +2357,8 @@ Owner-approved disposal removed ten verified trial weight/pack files after recov
 ## Native primary resource attribution
 
 [The role-attribution repair](case-studies/practical-model-qualification.md#attribute-native-workers-to-their-live-role) passed twenty-six focused controls, measured accounting conservation and deployed desktop/phone checks. An unchanged consumer-GPU bridge test failure is recorded separately; no claim of a broader suite pass or completed reliability trial.
+
+
+## Restored primary and shared-serving concurrency
+
+[The return record](case-studies/practical-model-qualification.md#restore-a-batched-backend-after-an-interactive-latency-regression) covers positive candidate closure, retained-owner readiness, forward delivery preservation, two native active sequences, four expected image outcomes, actual isolated assistant use and thirty-nine captured-input agreements. Full external messaging latency, independent live-image accuracy, full context and endurance remain untested. Ten owner-approved trial weight/pack files were hash-verified and removed.
