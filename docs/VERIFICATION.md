@@ -2405,3 +2405,8 @@ The same interaction also removed repeated role headings and job identifiers fro
 Independent reruns passed four unchanged acceptance checks and six worker-authored collector tests. Review rejected an initial state-safety test that had mocked out persistence; its replacement exercised a real positive-result dry run and contrasted it with the genuine commit path. A malformed regex introduced during repair was fixed after an actual import contradicted a stale-cache explanation. The local worker made the implementation changes; the supervisor supplied failures, guidance and review.
 
 The live source produced indexed candidates, including older posts. The worker exceeded the requested probe bound and removed its newly created discovery state without a recorded preimage; later preservation of an absent file was not called a backup. Existing scheduled-job definitions remained unchanged. Default collection still committed discoveries before notification delivery, so the monitor was not activated as a qualified scheduled service. The worker’s completed run returned a partial outcome. This case demonstrates useful coached repair and continuing limits in autonomous boundary adherence; tests passing did not erase the unsafe cleanup or qualify freshness, scheduling or natural delivery.
+
+
+## Faster local coding trial
+
+[The trial record](case-studies/faster-local-decoding-and-coexistence-recovery.md) separates equal-fixture correctness, one warmed throughput sample, constrained tool-use failure, an unexecuted coached follow-up, a failed availability invariant, and verified original-service/data recovery. File-hash-checked disposal and the absence of replayed alerts were recorded separately from model performance.
