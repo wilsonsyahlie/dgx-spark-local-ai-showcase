@@ -2415,3 +2415,8 @@ The live source produced indexed candidates, including older posts. The worker e
 ## Updated local-model comparison
 
 [The case study](case-studies/warm-coding-speed-and-image-regression.md) distinguishes immutable repair checks, independently inspected model edits, repeated paired image payloads, both-pass installed-reader replay, focused loop and streaming controls, cold initialization, failed shutdown assumptions and forward-only restoration. Production migration, full context, wide quality and endurance are unqualified.
+
+
+## Concurrent primary transition
+
+[Case evidence](case-studies/concurrent-primary-context-transition.md) covers isolated adapter checks, real interleaved chat and image inference, scoped cancellation, no new orphan leases, effective context/compression, and an actual assistant host-file write/read. Full-window recall, eight saturated windows and long-term reliability remain unqualified.

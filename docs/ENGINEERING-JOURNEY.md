@@ -3929,3 +3929,8 @@ The live source produced indexed candidates, including older posts. The worker e
 ## 2026-12-02 — Coding gains and a persistent image regression
 
 A bounded comparison passed the same four repair checks about four times faster, then exposed why a better aggregate image score cannot by itself qualify a critical classifier replacement. Both raw inference and conductor paths were tested; actual reader replays included both repeat passes and preserved baseline failures. [Methods, results and limits](case-studies/warm-coding-speed-and-image-regression.md).
+
+
+## 2026-12-02 — A model transition preserves concurrent requests
+
+[Transition, evidence and limits](case-studies/concurrent-primary-context-transition.md). The owner selection does not erase prior quality regressions; supported context and real overlapping cancellation are separate requirements.
