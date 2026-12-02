@@ -2442,3 +2442,7 @@ Webchat follow-up qualification:24 unique checks now include batched calls excee
 ## Retained-model return with continuing chat
 
 The owner-directed return verified exact model ownership,protected aliases,live chat replay,shared image/chat concurrency,history/receipt conservation and truthful controls. Two strict newline-fidelity checks remained failed and are explicitly recorded rather than counted as passes. External messaging latency and full-window/endurance behavior were not certified. See [the retrospective](case-studies/retained-model-return-with-continuing-chat.md).
+
+## Complete answer and visual delivery
+
+Forty-two unique checks and real local model/tool probes cover automatic continuation,complete stored answers,partial/uncertain delivery,private media fetching and fixed graphs. Existing work stayed running. An explicitly approved live graph/photo canary received both platform photo acknowledgements;native phone presentation was not observed. [Evidence and limits](case-studies/complete-answer-and-visual-delivery.md).

@@ -3958,3 +3958,7 @@ A real multi-turn lookup exposed a batch-handling gap after the general search r
 ## 2026-12-02 — Return the model while keeping the chat product
 
 The owner ended an experimental primary after a natural multi-turn timeout. The retained model resumed with the separate chat product and forward histories preserved. Actual local lookup,concurrent image work and service attribution were verified;strict file-formatting limitations remained visible. [Evidence and limits](case-studies/retained-model-return-with-continuing-chat.md).
+
+## 2026-12-02 — Complete answers and narrowly scoped visuals
+
+A silent short-answer policy was removed. Automatic continuation and durable part receipts now distinguish a generated answer from delivered parts;public photos and fixed local graphs were added without host execution tools. [Retrospective](case-studies/complete-answer-and-visual-delivery.md).
