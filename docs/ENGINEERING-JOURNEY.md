@@ -3861,3 +3861,8 @@ A distinct checkpoint matched the reader replay but increased image latency; the
 A controlled two-pass adapter improved the non-looped reader replay to the incumbent score, with higher image latency. Matched agent tasks, independent artifact/browser checks, retained harness failures and verified forward-only recovery distinguish measured benefit from promotion. [Evidence and limits](case-studies/practical-model-qualification.md#compare-loop-passes-without-changing-the-live-model-selection).
 
 Owner-approved disposal removed ten verified trial weight/pack files after recovery; metadata, runtime and evidence remain. Existing serving models were preserved.
+
+
+## 2026-12-02 — Activate a monitored temporary primary
+
+An owner-approved observation window followed the matched loop-adapter regression. Real assistant tools and protected cancellation passed; a measured dependency conflict was corrected through a reversible runtime unit. Natural activity was observed while final reliability and timed return remained pending. [Activation, failures and limits](case-studies/practical-model-qualification.md#activate-a-bounded-primary-trial-with-auditable-return).

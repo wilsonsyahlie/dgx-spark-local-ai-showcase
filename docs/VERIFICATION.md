@@ -2347,3 +2347,8 @@ The first real quiet-window entry and exit remain unobserved. Passive server act
 [The comparison record](case-studies/practical-model-qualification.md#compare-loop-passes-without-changing-the-live-model-selection) preserves the paired image and installed-reader denominators, matched agent inputs, independent checks, actual browser results, eighteen lifecycle/thermal controls and four DOM controls. Both recoveries verified actual incumbent responses, protected sources, fresh reader readiness and positive trial closure without history rewind. Full-window quality, endurance, physical phone acceptance, external delivery and an automatic promotion are not claimed.
 
 Owner-approved disposal removed ten verified trial weight/pack files after recovery; metadata, runtime and evidence remain. Existing serving models were preserved.
+
+
+## Bounded primary observation activation
+
+[The activation record](case-studies/practical-model-qualification.md#activate-a-bounded-primary-trial-with-auditable-return) separates twenty-six focused controls, twelve mocked HTTP/capture checks, actual assistant file tools/cancellation, paired regression outcomes, effective dependency retirement and natural monitoring from the still-pending full observation, expiry, automatic return and reference comparison. No final reliability, full-window, heavy-concurrency or reboot qualification is claimed.
