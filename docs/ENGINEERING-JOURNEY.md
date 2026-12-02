@@ -3946,3 +3946,7 @@ Caller-side follow-up: the actual memory SDK retained an older served-model name
 ## 2026-12-02 — Remove phrase shortcuts and retain the real context
 
 [General caching and a separate private web-chat profile](case-studies/general-cache-retention-and-private-web-chat.md) replace the rejected greeting workaround. Ordinary full-context turns, stored API sidecars, cross-activity cache reuse, multi-user isolation and hardened public-web access were measured separately from messaging transport.
+
+## 2026-12-02 — Relevant research and recoverable failed questions
+
+A real catalog question exposed gaps hidden by a successful easy lookup. The repair qualified a supported search route across unrelated topics, corrected the final-answer protocol and saved input before fallible work. Installed replay returned useful catalog links in about five seconds. [Evidence and limits](case-studies/web-search-relevance-and-failure-retention.md).

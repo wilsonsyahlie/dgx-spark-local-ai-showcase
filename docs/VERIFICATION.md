@@ -2432,3 +2432,7 @@ Final caller compatibility adds an existing-alias normalization check, nine isol
 ## General cache retention and isolated web chat
 
 [Evidence and limits](case-studies/general-cache-retention-and-private-web-chat.md) distinguish visible history from exact API sidecars, cold from cached timing, unchanged full-agent context from a separate web-only profile, and application isolation from host-operator access. Eighteen behavior checks plus actual protected model/web requests and a restricted service probe passed; external delivery, phone rendering and sustained peer load were not certified.
+
+## Web search relevance and failed-input retention
+
+The catalog regression now returns useful source links through the installed application. Twenty-one unique behavioral checks cover the original boundaries plus failed-input retention/retry, bounded finalization and empty-reply recovery. Real unrelated documentation/news and ordinary-answer probes passed; provider relevance, error honesty and installed source identity were checked separately. No external test send or sustained-load claim. See [the case study](case-studies/web-search-relevance-and-failure-retention.md).
