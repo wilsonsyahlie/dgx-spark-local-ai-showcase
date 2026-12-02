@@ -2446,3 +2446,5 @@ The owner-directed return verified exact model ownership,protected aliases,live 
 ## Complete answer and visual delivery
 
 Forty-two unique checks and real local model/tool probes cover automatic continuation,complete stored answers,partial/uncertain delivery,private media fetching and fixed graphs. Existing work stayed running. An explicitly approved live graph/photo canary received both platform photo acknowledgements;native phone presentation was not observed. [Evidence and limits](case-studies/complete-answer-and-visual-delivery.md).
+
+Media scheduling follow-up:44 unique cases now qualify three separate lookups before visual display and explicit source truncation/image references. Actual retained-history photos passed without clearing prior replies. One omitted catalog identifier remains an explicit accuracy limit;transport proof does not certify a generated table.

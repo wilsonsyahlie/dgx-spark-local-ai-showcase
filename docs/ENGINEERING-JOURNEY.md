@@ -3962,3 +3962,7 @@ The owner ended an experimental primary after a natural multi-turn timeout. The 
 ## 2026-12-02 — Complete answers and narrowly scoped visuals
 
 A silent short-answer policy was removed. Automatic continuation and durable part receipts now distinguish a generated answer from delivered parts;public photos and fixed local graphs were added without host execution tools. [Retrospective](case-studies/complete-answer-and-visual-delivery.md).
+
+## 2026-12-02 — Preserve media actions after source discovery
+
+A fixed research-round cutoff stranded a requested visual despite functioning transport. Independent action availability and a clearer page-source contract repaired the actual retained-history photo workflow. Generated catalog completeness remains separately unqualified.
