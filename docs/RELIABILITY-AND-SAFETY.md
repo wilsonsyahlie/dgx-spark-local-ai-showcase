@@ -507,3 +507,10 @@ A test double that implements an assumed native action cannot qualify that assum
 ## Host coding work and completion authority
 
 A model endpoint, host tool access and a messaging completion are separate authorities. [The delegation case](case-studies/host-capable-coding-delegation.md) uses immutable jobs, identity-bound worker control, automatic preimages, local inference and a required result guard. Accepted scheduling is never recorded as sent; stale or duplicate completion events never replay file mutations. Broader host permissions require explicit owner scope and do not authorize unrelated changes.
+
+
+## Separate worker progress without another agent
+
+A delegated coding workflow gained a separate owner-only messaging progress feed. An independent reporter observed existing durable job states and completed tool records; it did not run another model, repeat tasks or restart active workers. One message per job was updated with state, completed-action count and safe file names. Raw commands, tool results, task text and credential-like names were excluded. An explicit status command provided a fresh snapshot.
+
+Private-chat pairing checked both sender and chat against the existing owner allowlist. Delivery records distinguished confirmed message identifiers from ambiguous initial sends; a restart did not blindly resend an uncertain message. Message edits could retry without creating new job messages, and old completed jobs were excluded from the initial feed. Nine focused controls covered pairing, redaction, progress edits, historical suppression, restart recovery and transport uncertainty. The owner started the separate bot; the messaging API confirmed the welcome and first real-job progress message. That confirms API acceptance, not that the owner read the message. The feed reported worker activity, not proof that an application was correct.

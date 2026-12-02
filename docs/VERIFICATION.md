@@ -2367,3 +2367,10 @@ Owner-approved disposal removed ten verified trial weight/pack files after recov
 ## Host-capable coding delegation
 
 [The coding-handoff record](case-studies/host-capable-coding-delegation.md) separates eighty-three focused controls, eight intent cases, two real file-edit fixtures, eight independent assertions, installed-hook integration and exact live-source activation from untested external delivery and broader coding quality. Scheduling, consumption and delivery are distinct.
+
+
+## Separate worker progress without another agent
+
+A delegated coding workflow gained a separate owner-only messaging progress feed. An independent reporter observed existing durable job states and completed tool records; it did not run another model, repeat tasks or restart active workers. One message per job was updated with state, completed-action count and safe file names. Raw commands, tool results, task text and credential-like names were excluded. An explicit status command provided a fresh snapshot.
+
+Private-chat pairing checked both sender and chat against the existing owner allowlist. Delivery records distinguished confirmed message identifiers from ambiguous initial sends; a restart did not blindly resend an uncertain message. Message edits could retry without creating new job messages, and old completed jobs were excluded from the initial feed. Nine focused controls covered pairing, redaction, progress edits, historical suppression, restart recovery and transport uncertainty. The owner started the separate bot; the messaging API confirmed the welcome and first real-job progress message. That confirms API acceptance, not that the owner read the message. The feed reported worker activity, not proof that an application was correct.
