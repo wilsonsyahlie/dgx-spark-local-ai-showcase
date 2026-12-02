@@ -3924,3 +3924,8 @@ The live source produced indexed candidates, including older posts. The worker e
 ## 2026-12-02 — Faster decoding, failed coexistence, verified recovery
 
 [A local coding-model trial](case-studies/faster-local-decoding-and-coexistence-recovery.md) measured a fourfold short-generation gain without successful task superiority. A reload interrupted a protected serving workload; restoration, approved recovery of fifteen failed classifications, and approved disposal of trial weights were verified. No promotion or clean-availability pass was claimed.
+
+
+## 2026-12-02 — Coding gains and a persistent image regression
+
+A bounded comparison passed the same four repair checks about four times faster, then exposed why a better aggregate image score cannot by itself qualify a critical classifier replacement. Both raw inference and conductor paths were tested; actual reader replays included both repeat passes and preserved baseline failures. [Methods, results and limits](case-studies/warm-coding-speed-and-image-regression.md).

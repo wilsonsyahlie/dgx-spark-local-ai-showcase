@@ -1585,3 +1585,8 @@ The schedule appears in the existing control panel and authenticated state. Live
 ### Faster local decoding and coexistence recovery
 
 [Performance is one gate](case-studies/faster-local-decoding-and-coexistence-recovery.md): a quicker sparse model failed a constrained repair and a subsequent co-resident reload interrupted an existing service. The retrospective preserves the negative result, recovery evidence and remaining limits.
+
+
+## Warm coding gains and image regression
+
+[Read the retrospective](case-studies/warm-coding-speed-and-image-regression.md): faster correct repairs, a higher aggregate image score, and a persistent target-specific miss that prevented automatic replacement.

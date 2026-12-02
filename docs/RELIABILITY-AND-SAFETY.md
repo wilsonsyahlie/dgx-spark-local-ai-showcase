@@ -550,3 +550,8 @@ The live source produced indexed candidates, including older posts. The worker e
 ## Co-resident load observability
 
 [A successful first load](case-studies/faster-local-decoding-and-coexistence-recovery.md) does not qualify reload safety. A telemetry timeout can trigger a protected service’s own shutdown even without a sampled memory or temperature trip. Preserve failed invariants after recovery, inspect terminal work queues, and obtain explicit authorization before material requeue or permanent cleanup. Do not weaken a safety check to obtain a passing trial.
+
+
+## Repeated workload gates before model replacement
+
+A candidate can repair code faster while repeatedly missing one important image class. Retain per-case decisions and compare both repeat passes through the installed pipeline; do not average away a persistent regression or omit the baseline’s own errors. A stopped service owner and a failed unit are not equivalent states: require positive closure of the owned GPU process before release or recovery. [Observed trial and limitations](case-studies/warm-coding-speed-and-image-regression.md).

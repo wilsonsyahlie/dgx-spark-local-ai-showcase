@@ -2410,3 +2410,8 @@ The live source produced indexed candidates, including older posts. The worker e
 ## Faster local coding trial
 
 [The trial record](case-studies/faster-local-decoding-and-coexistence-recovery.md) separates equal-fixture correctness, one warmed throughput sample, constrained tool-use failure, an unexecuted coached follow-up, a failed availability invariant, and verified original-service/data recovery. File-hash-checked disposal and the absence of replayed alerts were recorded separately from model performance.
+
+
+## Updated local-model comparison
+
+[The case study](case-studies/warm-coding-speed-and-image-regression.md) distinguishes immutable repair checks, independently inspected model edits, repeated paired image payloads, both-pass installed-reader replay, focused loop and streaming controls, cold initialization, failed shutdown assumptions and forward-only restoration. Production migration, full context, wide quality and endurance are unqualified.
