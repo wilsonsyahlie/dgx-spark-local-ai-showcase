@@ -2362,3 +2362,8 @@ Owner-approved disposal removed ten verified trial weight/pack files after recov
 ## Restored primary and shared-serving concurrency
 
 [The return record](case-studies/practical-model-qualification.md#restore-a-batched-backend-after-an-interactive-latency-regression) covers positive candidate closure, retained-owner readiness, forward delivery preservation, two native active sequences, four expected image outcomes, actual isolated assistant use and thirty-nine captured-input agreements. Full external messaging latency, independent live-image accuracy, full context and endurance remain untested. Ten owner-approved trial weight/pack files were hash-verified and removed.
+
+
+## Host-capable coding delegation
+
+[The coding-handoff record](case-studies/host-capable-coding-delegation.md) separates eighty-three focused controls, eight intent cases, two real file-edit fixtures, eight independent assertions, installed-hook integration and exact live-source activation from untested external delivery and broader coding quality. Scheduling, consumption and delivery are distinct.

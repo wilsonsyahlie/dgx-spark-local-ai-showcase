@@ -502,3 +502,8 @@ A picker should group choices by the owner's task concepts and filter them for t
 ### Native contracts and safe retirement
 
 A test double that implements an assumed native action cannot qualify that assumption. Keep production controls unavailable until the actual contract and postcondition are established. Validate missing budgets before any setup change. During rollback, inspect shutdown hooks: an inactive task may still issue cleanup effects. Preserve current state and unresolved/reviewed receipts, archive retired source, and verify the previous user workflow rather than replaying old state.
+
+
+## Host coding work and completion authority
+
+A model endpoint, host tool access and a messaging completion are separate authorities. [The delegation case](case-studies/host-capable-coding-delegation.md) uses immutable jobs, identity-bound worker control, automatic preimages, local inference and a required result guard. Accepted scheduling is never recorded as sent; stale or duplicate completion events never replay file mutations. Broader host permissions require explicit owner scope and do not authorize unrelated changes.

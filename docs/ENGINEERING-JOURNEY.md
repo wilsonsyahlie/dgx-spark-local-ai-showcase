@@ -3876,3 +3876,8 @@ Read-only owner and process identities restored the primary memory label after a
 ## 2026-12-02 — Restore the retained primary and verify shared batching
 
 A measured interactive latency regression ended the temporary trial early. The retained backend was restored with forward history preserved, and mixed text/image requests proved native concurrent execution. Owner-approved trial disposal retained all evidence. [Restoration, tests and limits](case-studies/practical-model-qualification.md#restore-a-batched-backend-after-an-interactive-latency-regression).
+
+
+## 2026-12-02 — Delegate coding to a host-capable local worker
+
+A messaging assistant gained an automatic coding handoff with independent host execution, backups, durable jobs and a truthful completion boundary. Actual edits and mixed-workload checks passed while the existing models and monitor retained their processes. [Design, evidence and remaining limits](case-studies/host-capable-coding-delegation.md).

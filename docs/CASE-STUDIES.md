@@ -1575,3 +1575,8 @@ The policy uses one named local zone on the backend and an equivalent explicit c
 A pending external answer can expire during a long hold. Only a known unused answer overlapping a recorded quiet interval may use the existing bounded fresh-challenge recovery afterward. Account, manual-form, fresh-image and attempt-budget checks remain; the expired answer is never consumed. Unrelated expired answers gain no new authority. This handles a pause-induced dependency without redesigning the provider protocol.
 
 The schedule appears in the existing control panel and authenticated state. Live activation retained selected strategy, equipment and normal running intent. Actual periodic clock evaluations and the next boundary were verified; real overnight entry and exit had not yet occurred and remain explicitly unobserved. Full application restart still follows its established stopped default rather than adding a new unattended restart policy.
+
+
+### Host-capable coding delegation
+
+[Automatic messaging handoff](case-studies/host-capable-coding-delegation.md): host filesystem authority, immutable jobs, readiness admission, recovery, cancellation and signed completion routing, with real edits and explicit transport-test limits.
