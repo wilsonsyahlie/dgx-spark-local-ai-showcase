@@ -519,3 +519,8 @@ Private-chat pairing checked both sender and chat against the existing owner all
 ### Live activity rather than completed-actions only
 
 Owner feedback showed that completed-action counts appeared frozen during a slow command. The reporter now reads unmatched tool-call records from the worker session and uses local inference activity to distinguish a running tool from model generation. Safe fixed labels describe file inspection, edits, tests and network checks; commands and outputs stay private. An elapsed-time heartbeat updates the same job message while work continues. Thirteen focused checks passed, including pending network requests, test classification, heartbeat changes and stable completed-job messages. This is observed execution status rather than model reasoning or a promise that an external source will respond.
+
+
+### Useful progress comments alongside activity
+
+A timestamped activity label still did not explain what the worker had found. The feed was extended to forward ordinary assistant progress comments from the task session, with code-block omission and credential redaction; private reasoning columns and tool outputs are never selected. Attachment starts with the latest comment, then follows new comments without historical flooding. Durable comment cursors distinguish confirmed and uncertain sends. Status commands refresh the existing live message instead of creating stale snapshot replies. Fifteen focused checks passed, including comment order, deduplication and redaction; the messaging API accepted an actual worker comment. These are attributed worker reports rather than independently verified conclusions.
