@@ -3854,3 +3854,10 @@ A larger fidelity-oriented candidate completed the application fixture but regre
 ## 2026-12-01 — Close an owner-rejected distilled-checkpoint trial
 
 A distinct checkpoint matched the reader replay but increased image latency; the owner stopped unfinished agent work and approved removing only the new download. Protocol corrections, partial denominators, unchanged incumbent processes and exact disposal are preserved. [Evidence and limits](case-studies/practical-model-qualification.md#stop-a-distinct-distilled-checkpoint-trial-without-changing-the-incumbent).
+
+
+## 2026-12-02 — Compare looped and non-looped execution
+
+A controlled two-pass adapter improved the non-looped reader replay to the incumbent score, with higher image latency. Matched agent tasks, independent artifact/browser checks, retained harness failures and verified forward-only recovery distinguish measured benefit from promotion. [Evidence and limits](case-studies/practical-model-qualification.md#compare-loop-passes-without-changing-the-live-model-selection).
+
+Owner-approved disposal removed ten verified trial weight/pack files after recovery; metadata, runtime and evidence remain. Existing serving models were preserved.

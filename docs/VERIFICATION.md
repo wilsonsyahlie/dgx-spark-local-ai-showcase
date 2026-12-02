@@ -2340,3 +2340,10 @@ The first real quiet-window entry and exit remain unobserved. Passive server act
 ## Owner-stopped distillation-assisted checkpoint trial
 
 [The trial record](case-studies/practical-model-qualification.md#stop-a-distinct-distilled-checkpoint-trial-without-changing-the-incumbent) separates complete pinned-file and paired-image checks, corrected named-tool integration, fresh incumbent browser evidence, partial candidate agent output and cancelled tests. Thirteen focused controls, CPU parser reproduction, exact process/cgroup closure, retained original serving identities and approved 77-file disposal passed. No completed candidate coding comparison, optimized speed, full-window quality, endurance or external-delivery result is implied.
+
+
+## Bounded loop-adapter comparison
+
+[The comparison record](case-studies/practical-model-qualification.md#compare-loop-passes-without-changing-the-live-model-selection) preserves the paired image and installed-reader denominators, matched agent inputs, independent checks, actual browser results, eighteen lifecycle/thermal controls and four DOM controls. Both recoveries verified actual incumbent responses, protected sources, fresh reader readiness and positive trial closure without history rewind. Full-window quality, endurance, physical phone acceptance, external delivery and an automatic promotion are not claimed.
+
+Owner-approved disposal removed ten verified trial weight/pack files after recovery; metadata, runtime and evidence remain. Existing serving models were preserved.
