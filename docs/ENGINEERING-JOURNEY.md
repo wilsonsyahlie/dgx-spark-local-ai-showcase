@@ -3934,3 +3934,8 @@ A bounded comparison passed the same four repair checks about four times faster,
 ## 2026-12-02 — A model transition preserves concurrent requests
 
 [Transition, evidence and limits](case-studies/concurrent-primary-context-transition.md). The owner selection does not erase prior quality regressions; supported context and real overlapping cancellation are separate requirements.
+
+
+## 2026-12-02 — Actual-thread latency and bounded foreground priority
+
+[A measured short-message repair](case-studies/short-message-context-and-foreground-priority.md) separates 113 seconds of observed messaging latency from a small model replay, preserves full task context, and verifies that queued memory work resumes after foreground inference.
