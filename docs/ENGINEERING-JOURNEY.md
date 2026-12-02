@@ -3966,3 +3966,8 @@ A silent short-answer policy was removed. Automatic continuation and durable par
 ## 2026-12-02 — Preserve media actions after source discovery
 
 A fixed research-round cutoff stranded a requested visual despite functioning transport. Independent action availability and a clearer page-source contract repaired the actual retained-history photo workflow. Generated catalog completeness remains separately unqualified.
+
+
+## 2026-12-02 — Chronology: required actions and source transformations
+
+A no-tool draft bypassed working media capabilities and generated an unsorted catalog. Local requirements validation now checks executed actions; strict source-header projection feeds deterministic sorting, filtering and identity-preserving galleries. Fifty-nine distinct cases and the installed failed-history replay passed. Source quotations remain distinct from independent factual certification; new gallery delivery was not externally tested. See [the case study](case-studies/required-actions-and-source-table-transforms.md).

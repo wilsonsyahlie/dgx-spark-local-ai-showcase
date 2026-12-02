@@ -52,3 +52,8 @@ Covered: pinned stored bytes, scale dispatch and parameter registration, bounded
 ### 2026-10-21 — Trial stop-rule scope
 
 Covered: owner-authorized experimental cutoff removal with telemetry retained, stopping controls, finite lifecycle, exact closure and real restoration, preserved settings and conversation rows. The candidate became ready and completed local arithmetic, short multi-turn recall, generated-code execution, a tool round trip and a bounded generation measurement. This qualifies only those short, single-sequence checks; it does not establish long-context correctness, concurrent agent capacity, vision, safety behaviour or general model superiority.
+
+
+## 2026-12-02 — Pattern: separate requirements, source projection and rendering
+
+A no-tool draft bypassed working media capabilities and generated an unsorted catalog. Local requirements validation now checks executed actions; strict source-header projection feeds deterministic sorting, filtering and identity-preserving galleries. Fifty-nine distinct cases and the installed failed-history replay passed. Source quotations remain distinct from independent factual certification; new gallery delivery was not externally tested. See [the case study](case-studies/required-actions-and-source-table-transforms.md).

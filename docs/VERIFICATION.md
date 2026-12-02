@@ -2448,3 +2448,8 @@ The owner-directed return verified exact model ownership,protected aliases,live 
 Forty-two unique checks and real local model/tool probes cover automatic continuation,complete stored answers,partial/uncertain delivery,private media fetching and fixed graphs. Existing work stayed running. An explicitly approved live graph/photo canary received both platform photo acknowledgements;native phone presentation was not observed. [Evidence and limits](case-studies/complete-answer-and-visual-delivery.md).
 
 Media scheduling follow-up:44 unique cases now qualify three separate lookups before visual display and explicit source truncation/image references. Actual retained-history photos passed without clearing prior replies. One omitted catalog identifier remains an explicit accuracy limit;transport proof does not certify a generated table.
+
+
+## 2026-12-02 — Qualification: action fulfillment and complete source rows
+
+A no-tool draft bypassed working media capabilities and generated an unsorted catalog. Local requirements validation now checks executed actions; strict source-header projection feeds deterministic sorting, filtering and identity-preserving galleries. Fifty-nine distinct cases and the installed failed-history replay passed. Source quotations remain distinct from independent factual certification; new gallery delivery was not externally tested. See [the case study](case-studies/required-actions-and-source-table-transforms.md).
