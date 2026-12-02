@@ -3866,3 +3866,8 @@ Owner-approved disposal removed ten verified trial weight/pack files after recov
 ## 2026-12-02 — Activate a monitored temporary primary
 
 An owner-approved observation window followed the matched loop-adapter regression. Real assistant tools and protected cancellation passed; a measured dependency conflict was corrected through a reversible runtime unit. Natural activity was observed while final reliability and timed return remained pending. [Activation, failures and limits](case-studies/practical-model-qualification.md#activate-a-bounded-primary-trial-with-auditable-return).
+
+
+## 2026-12-02 — Correct native primary resource attribution
+
+Read-only owner and process identities restored the primary memory label after an engine change, preserving totals and live inference epochs. [Evidence and limits](case-studies/practical-model-qualification.md#attribute-native-workers-to-their-live-role).

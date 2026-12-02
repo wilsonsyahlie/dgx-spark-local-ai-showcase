@@ -2352,3 +2352,8 @@ Owner-approved disposal removed ten verified trial weight/pack files after recov
 ## Bounded primary observation activation
 
 [The activation record](case-studies/practical-model-qualification.md#activate-a-bounded-primary-trial-with-auditable-return) separates twenty-six focused controls, twelve mocked HTTP/capture checks, actual assistant file tools/cancellation, paired regression outcomes, effective dependency retirement and natural monitoring from the still-pending full observation, expiry, automatic return and reference comparison. No final reliability, full-window, heavy-concurrency or reboot qualification is claimed.
+
+
+## Native primary resource attribution
+
+[The role-attribution repair](case-studies/practical-model-qualification.md#attribute-native-workers-to-their-live-role) passed twenty-six focused controls, measured accounting conservation and deployed desktop/phone checks. An unchanged consumer-GPU bridge test failure is recorded separately; no claim of a broader suite pass or completed reliability trial.
