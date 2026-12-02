@@ -11,3 +11,12 @@ Twenty-one unique behavioral checks passed, including three new cases for failed
 These are local bot-code measurements. No external test notification or production friend enrollment was manufactured; messaging delivery latency and sustained multi-user load remain unmeasured. Public providers and pages can still be unavailable or factually incomplete. Code, state and documentation preimages were retained, with rollback preserving forward conversation data.
 
 The lesson is to qualify relevance across the actual question and unrelated domains, persist requests before network work, and test the complete final-answer protocol. A successful status code or one easy search is only a smoke check.
+
+
+## Follow-up: a partly consumed budget must accept batched calls
+
+A real follow-up still failed after the search repair. Replaying its prior conversation revealed one successful search followed by three requested pages while only two calls remained. The wrapper raised an exception for the entire batch. Input retention worked, allowing exact diagnosis, but fresh-session and single-call tests had missed the normal batched-tool path.
+
+The correction keeps the same total web allowance. It executes only remaining calls, emits a matching, explicitly unexecuted result for each surplus call, and finalizes using available evidence. It adds no subject-specific route or larger quota. Twenty-four unique behavioral checks pass, including partially consumed, exactly matched and oversized batches. The real follow-up completed in about fifteen seconds; an unrelated documentation comparison completed in about twenty-three seconds while truthfully skipping two surplus requests. Those are application timings, not end-to-end messaging promises. Public pages may still refuse reading, and unsupported precise facts must remain uncertain. Diagnostic conversation fixtures are supplied through private service credentials.
+
+The prevention rule is to qualify complete multi-turn and batched tool contracts, not only independent successful queries. Execution limits should bound work without discarding the useful evidence already obtained.

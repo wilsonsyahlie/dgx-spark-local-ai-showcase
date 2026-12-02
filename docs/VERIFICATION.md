@@ -2436,3 +2436,5 @@ Final caller compatibility adds an existing-alias normalization check, nine isol
 ## Web search relevance and failed-input retention
 
 The catalog regression now returns useful source links through the installed application. Twenty-one unique behavioral checks cover the original boundaries plus failed-input retention/retry, bounded finalization and empty-reply recovery. Real unrelated documentation/news and ordinary-answer probes passed; provider relevance, error honesty and installed source identity were checked separately. No external test send or sustained-load claim. See [the case study](case-studies/web-search-relevance-and-failure-retention.md).
+
+Webchat follow-up qualification:24 unique checks now include batched calls exceeding the remaining allowance, exact fits and oversized batches. Real prior-history replay and an unrelated native batch completed with truthful skipped-call receipts. The earlier independent-query checks did not cover this contract.

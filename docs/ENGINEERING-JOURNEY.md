@@ -3950,3 +3950,7 @@ Caller-side follow-up: the actual memory SDK retained an older served-model name
 ## 2026-12-02 — Relevant research and recoverable failed questions
 
 A real catalog question exposed gaps hidden by a successful easy lookup. The repair qualified a supported search route across unrelated topics, corrected the final-answer protocol and saved input before fallible work. Installed replay returned useful catalog links in about five seconds. [Evidence and limits](case-studies/web-search-relevance-and-failure-retention.md).
+
+## 2026-12-02 — Preserve useful work when a tool batch exceeds its allowance
+
+A real multi-turn lookup exposed a batch-handling gap after the general search repair. The wrapper now limits execution and returns explicit skipped-call receipts instead of failing the whole question. Twenty-four unique checks and actual retained-history/unrelated batched lookups qualify the correction.
