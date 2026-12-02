@@ -3939,3 +3939,5 @@ A bounded comparison passed the same four repair checks about four times faster,
 ## 2026-12-02 — Actual-thread latency and bounded foreground priority
 
 [A measured short-message repair](case-studies/short-message-context-and-foreground-priority.md) separates 113 seconds of observed messaging latency from a small model replay, preserves full task context, and verifies that queued memory work resumes after foreground inference.
+
+Caller-side follow-up: the actual memory SDK retained an older served-model name. Its explicit mapping to the fixed primary now passes from both caller containers; the case preserves the failed compatibility probe and repair.

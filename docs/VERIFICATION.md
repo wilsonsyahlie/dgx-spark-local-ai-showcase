@@ -2425,3 +2425,5 @@ The live source produced indexed candidates, including older posts. The worker e
 ## Standalone-message responsiveness
 
 [The case](case-studies/short-message-context-and-foreground-priority.md) records the actual-thread baseline, exact-whitelist and nonmutation checks, replay wire size and native timing, real foreground/background deferral and resume, ordinary file tools, preserved listener and context, and explicit transport/memory-fixture limitations. No external delivery or endurance pass is claimed.
+
+Final caller compatibility adds an existing-alias normalization check, nine isolated checks in total, and actual SDK inference from both memory containers using retained names and credentials. Host-only canonical-name inference did not establish that coverage.
