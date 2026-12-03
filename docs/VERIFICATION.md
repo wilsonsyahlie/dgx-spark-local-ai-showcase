@@ -2483,3 +2483,8 @@ A local vision assistant passed four diagnostic image checks and replied quickly
 ## 2026-12-03 — Large-model qualification and reader recovery
 
 A current GPU assistant recipe ran successfully after separate owner-authorized memory-policy and dense-image reader repairs. Cached replies were fast, but cold latency and memory cost did not demonstrate an overall upgrade. Failed admission attempts, two recoverable-error restarts, one uncertain retry and incomplete native coding acceptance remained explicit. Original inference was restored and the repaired reader stayed stable through the final comparison. [Evidence, recovery and limits](case-studies/large-model-qualification-and-recoverable-reader-errors.md).
+
+
+## 2026-12-03 — Whole-project qualification and precision diagnostics
+
+A large local assistant completed GPU admission and concurrent chat, but whole-application, reservation and image checks exposed limits that small utility tests would miss. Conservative precision diagnostics, checker corrections and caller-readiness failures were retained separately from model quality. The established assistant was restored, with protected forward state preserved. [Results, test boundaries and remaining limits](case-studies/whole-project-qualification-and-precision-diagnostics.md).
