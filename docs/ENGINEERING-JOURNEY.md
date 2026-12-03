@@ -3991,3 +3991,8 @@ A bounded resident GPU observer now compares only the images classified by the e
 ## 2026-12-03 — Small-reader promotion with preserved delivery authority
 
 After limited live shadow agreement, an owner-authorized image-reader promotion replaced trial expiry with persistent readiness-aware GPU inference. Queue cancellation, restart recovery and the actual deployed caller were verified while preserving the original business delivery path and forward state. Broader accuracy, endurance, actual reboot and a new natural post-cutover alert remained unproven at initial verification. [Promotion evidence and limits](case-studies/promoting-a-small-reader-without-moving-delivery-authority.md).
+
+
+## 2026-12-03 — Cached speed and concurrent responsiveness
+
+A local vision assistant passed four diagnostic image checks and replied quickly with cached context, but cold and mixed concurrent arrivals produced long delays. A file-only fixture also exposed a verification-tool mismatch, so artifact success was separated from full agent acceptance. The original model was restored and an obsolete residency approval gate was corrected after its protected dependency became independent. [Comparison, failed checks and limits](case-studies/cached-speed-does-not-prove-interactive-concurrency.md).
