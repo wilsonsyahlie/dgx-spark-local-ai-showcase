@@ -4006,3 +4006,8 @@ A current GPU assistant recipe ran successfully after separate owner-authorized 
 ## 2026-12-03 — Whole-project qualification and precision diagnostics
 
 A large local assistant completed GPU admission and concurrent chat, but whole-application, reservation and image checks exposed limits that small utility tests would miss. Conservative precision diagnostics, checker corrections and caller-readiness failures were retained separately from model quality. The established assistant was restored, with protected forward state preserved. [Results, test boundaries and remaining limits](case-studies/whole-project-qualification-and-precision-diagnostics.md).
+
+
+## 2026-12-03 — Owner-approved trial retention closure
+
+Verified unused model shards and a matching partial download were deleted after explicit owner choice, reclaiming about 68.5 GiB. Small evidence was retained; recovery requires public re-download. Actual missing-model preflight now fails before healthy services can be paused. [Cleanup boundaries and proof](case-studies/whole-project-qualification-and-precision-diagnostics.md).
