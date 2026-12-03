@@ -17,3 +17,10 @@ An initial admission check stopped before model loading because CUDA physical-fr
 The protected background workload kept its processes, sources and forward records. The original assistant and its callers were restored through supported controls, trial workers were positively closed, and an owner-stop marker prevented accidental resumption. No cloud inference, external synthetic notification, global cache purge or business-state rewind was used. Public model-file retention remained a separate owner choice.
 
 The lesson is to distinguish controlled adapter effects from practical deployment speed, inspect the evaluator as carefully as the model, and honor cancellation without converting partial artifacts into a quality verdict.
+
+
+## Owner-selected download cleanup
+
+After cancellation and positive restoration, the owner explicitly selected deletion of the trial downloads. Forty-four publisher-verified base and adapter files were removed, recovering about 52.4 GiB of measured local free space. Sizes, fresh publisher hashes, inode identities and single-link ownership were checked again. Trial workers were closed, active mounts were audited, and two privileged open-file and mapping scans found no active file use. A known immutable read-only monitoring mount was distinguished from model residency.
+
+Historical identity manifests, source pins, results and the reusable runtime were retained. There is no duplicate payload archive; recovery requires a pinned public re-download. Availability records now mark the downloads absent. Both task launchers already reject the owner's cancellation before GPU setup or service pause. Current assistant and protected workload process identities and configuration hashes remained unchanged, and a separate retained comparison checkpoint remained present. Cleanup introduced no service restart, new inference or additional trial.
