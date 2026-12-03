@@ -2503,3 +2503,8 @@ A matched base and low-rank adapter passed adapter-application and image-input p
 ## 2026-12-03 — Owner-approved adapter trial cleanup
 
 After cancellation and verified rollback, forty-four unused public base and adapter downloads were deleted after fresh identity and active-use checks, recovering about 52.4 GiB. Results and runtime were retained; recovery requires public re-download. Existing services and a separate retained model stayed unchanged. [Cleanup proof and boundaries](case-studies/framework-adapter-controlled-qualification.md).
+
+
+## 2026-12-03 — Optimized assistant complete-project qualification
+
+A retained multimodal assistant was tested through native whole-project coding, independent browser/API grading, actual images and mixed long/short requests. Verified baseline reuse and positive cancellation metrics separated evidence from completion claims. The established assistant was restored and protected forward state retained. [Outcomes and limits](case-studies/optimized-assistant-complete-project-qualification.md).
