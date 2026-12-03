@@ -4031,3 +4031,8 @@ A retained multimodal assistant was tested through native whole-project coding, 
 ## 2026-12-03 — Completing the assistant promotion contract
 
 A qualified candidate was selected after persistent ownership, cancellation, monitoring and memory controls were verified through a new live runtime epoch. Independent business state was preserved; warm and uncached latency were reported separately. [Evidence and limits](case-studies/local-assistant-promotion-contract.md).
+
+
+## 2026-12-03 — Connecting a desktop local client to the selected primary
+
+A stale model catalogue, retired route and native tool-format mismatch were resolved through a narrow local connection. Actual client text, tool, image and reasoning controls were checked while independent business processes stayed running. [Evidence and limits](case-studies/desktop-local-primary-connection.md).
