@@ -2493,3 +2493,8 @@ A large local assistant completed GPU admission and concurrent chat, but whole-a
 ## 2026-12-03 — Owner-approved trial retention closure
 
 Verified unused model shards and a matching partial download were deleted after explicit owner choice, reclaiming about 68.5 GiB. Small evidence was retained; recovery requires public re-download. Actual missing-model preflight now fails before healthy services can be paused. [Cleanup boundaries and proof](case-studies/whole-project-qualification-and-precision-diagnostics.md).
+
+
+## 2026-12-03 — Controlled framework-adapter qualification
+
+A matched base and low-rank adapter passed adapter-application and image-input probes, but full-precision generation was too slow for interactive work. The owner cancelled the remaining coding comparison. Numerical adapter proof, honest partial results, checker corrections and positive rollback were retained; no coding-superiority or promotion claim followed. [Evidence and limits](case-studies/framework-adapter-controlled-qualification.md).
