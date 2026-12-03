@@ -4043,3 +4043,8 @@ A stale model catalogue, retired route and native tool-format mismatch were reso
 Closed a gap between retaining resources and actually using the requested end-phase extension. A fixed native confirmation now uses durable intent and the game once flag to prevent repeat spending through polling or restart. Twenty-three cases passed. Installed live terms and waiting behavior were verified while the run was still writing; the first natural purchase remains unobserved and has a local read-only outcome observer.
 
 See [the reserve/action study](CASE-STUDIES.md#a-resource-reserve-needs-its-own-guarded-action) and [qualification](VERIFICATION.md#once-per-run-extension-qualification).
+
+
+## 2026-12-04 — Hold the recipe fixed when comparing checkpoints
+
+A derivative checkpoint was tested with the qualified engine unchanged, including real desktop tools and a successful return to the stock checkpoint. A socket-readiness race was corrected from measured evidence. [Retrospective](case-studies/checkpoint-replacement-with-preserved-recipe.md).

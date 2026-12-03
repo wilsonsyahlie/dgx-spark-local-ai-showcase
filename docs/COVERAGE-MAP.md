@@ -122,3 +122,8 @@ A qualified candidate was selected after persistent ownership, cancellation, mon
 ## 2026-12-03 — Connecting a desktop local client to the selected primary
 
 A stale model catalogue, retired route and native tool-format mismatch were resolved through a narrow local connection. Actual client text, tool, image and reasoning controls were checked while independent business processes stayed running. [Evidence and limits](case-studies/desktop-local-primary-connection.md).
+
+
+### Checkpoint substitution and exercised recovery
+
+Artifact compatibility, bounded images and repair parity, concurrent cancellation, actual client file tools and a real recovery cycle were checked. Universal refusal-free behavior, maximum-window quality and endurance were not established. [Case study](case-studies/checkpoint-replacement-with-preserved-recipe.md).

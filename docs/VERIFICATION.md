@@ -2527,3 +2527,8 @@ Twenty-three cases passed: twenty-two controller/native-handler cases and one re
 A staged timestamp mismatch was caught before activation: the saved record had a newer timestamp than its in-memory comparison. Retaining the saved value fixed the identity check without weakening it. Fixture quoting and static-image routing mistakes were also corrected before final qualification; no production guard was relaxed.
 
 Application-only idle activation used source preimages with hashes and ownership, a consistent authentication snapshot and compared cold profile archive. The deployed process and exact source fingerprints, actual native terms, authenticated front-door status and normal running intent are checked separately from fixtures. No forced hunt, travel, other purchase or external test notification was used. A real eligible purchase still awaits the natural end phase; a read-only observer records that result rather than treating fixture success as live spend proof.
+
+
+### Preserved-recipe checkpoint experiment
+
+Verified artifacts and matching layouts were followed by behavioral checks, actual recovery and a repeated process epoch. Delayed socket readiness and historical-instance reuse received focused regression cases. The retained stock repair is not described as a fresh speed baseline. [Evidence and limits](case-studies/checkpoint-replacement-with-preserved-recipe.md).
