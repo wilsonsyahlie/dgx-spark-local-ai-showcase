@@ -67,3 +67,8 @@ A current native-runtime retest improved cold long-input latency while worsening
 ## 2026-12-03 — Small GPU readers and field verification
 
 An isolated detector/OCR-VLM qualification showed that evidence-preserving tight-field rereads can repair a blind fallback. The final small-only reader passed the diagnostic image and derived stress cases using a much smaller measured device footprint. Failed blank/dim cases, corrected annotations, separate memory counters and limited test provenance are retained; production routing stayed unchanged. [Results and limits](case-studies/small-gpu-readers-and-evidence-preserving-fallbacks.md).
+
+
+## 2026-12-03 — One-way small-reader shadow observation
+
+A bounded resident GPU observer now compares only the images classified by the established business path, with no notification authority or feedback into its decisions. Capture, native inference, duplicate/restart recovery and protected forward state were verified. Independent natural-image quality and the observation interval remain pending; no model promotion was performed. [Activation evidence and limits](case-studies/one-way-small-reader-shadow-observation.md).
