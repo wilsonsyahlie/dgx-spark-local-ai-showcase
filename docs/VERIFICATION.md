@@ -2508,3 +2508,8 @@ After cancellation and verified rollback, forty-four unused public base and adap
 ## 2026-12-03 — Optimized assistant complete-project qualification
 
 A retained multimodal assistant was tested through native whole-project coding, independent browser/API grading, actual images and mixed long/short requests. Verified baseline reuse and positive cancellation metrics separated evidence from completion claims. The established assistant was restored and protected forward state retained. [Outcomes and limits](case-studies/optimized-assistant-complete-project-qualification.md).
+
+
+## 2026-12-03 — Completing the assistant promotion contract
+
+A qualified candidate was selected after persistent ownership, cancellation, monitoring and memory controls were verified through a new live runtime epoch. Independent business state was preserved; warm and uncached latency were reported separately. [Evidence and limits](case-studies/local-assistant-promotion-contract.md).
