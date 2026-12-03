@@ -2518,3 +2518,12 @@ A qualified candidate was selected after persistent ownership, cancellation, mon
 ## 2026-12-03 — Connecting a desktop local client to the selected primary
 
 A stale model catalogue, retired route and native tool-format mismatch were resolved through a narrow local connection. Actual client text, tool, image and reasoning controls were checked while independent business processes stayed running. [Evidence and limits](case-studies/desktop-local-primary-connection.md).
+
+
+## Once-per-run extension qualification
+
+Twenty-three cases passed: twenty-two controller/native-handler cases and one responsive status lifecycle case covering multiple screen sizes, reload, stale status, missing data and recovery. Fixtures use the cached first-party dialog handler and opener with synthetic network and account state. Tests assert one fixed-price action, no unrelated action, exact remaining resources, durable restart protection, manual purchase recognition, low-stock recovery, changed terms, modal and verification holds, serialized calls and no replay after lost or refused acknowledgement. Both representations of the base maximum remain compatible.
+
+A staged timestamp mismatch was caught before activation: the saved record had a newer timestamp than its in-memory comparison. Retaining the saved value fixed the identity check without weakening it. Fixture quoting and static-image routing mistakes were also corrected before final qualification; no production guard was relaxed.
+
+Application-only idle activation used source preimages with hashes and ownership, a consistent authentication snapshot and compared cold profile archive. The deployed process and exact source fingerprints, actual native terms, authenticated front-door status and normal running intent are checked separately from fixtures. No forced hunt, travel, other purchase or external test notification was used. A real eligible purchase still awaits the natural end phase; a read-only observer records that result rather than treating fixture success as live spend proof.

@@ -4036,3 +4036,10 @@ A qualified candidate was selected after persistent ownership, cancellation, mon
 ## 2026-12-03 — Connecting a desktop local client to the selected primary
 
 A stale model catalogue, retired route and native tool-format mismatch were resolved through a narrow local connection. Actual client text, tool, image and reasoning controls were checked while independent business processes stayed running. [Evidence and limits](case-studies/desktop-local-primary-connection.md).
+
+
+## 2026-12-03 — Execute a reserved once-per-run extension
+
+Closed a gap between retaining resources and actually using the requested end-phase extension. A fixed native confirmation now uses durable intent and the game once flag to prevent repeat spending through polling or restart. Twenty-three cases passed. Installed live terms and waiting behavior were verified while the run was still writing; the first natural purchase remains unobserved and has a local read-only outcome observer.
+
+See [the reserve/action study](CASE-STUDIES.md#a-resource-reserve-needs-its-own-guarded-action) and [qualification](VERIFICATION.md#once-per-run-extension-qualification).
