@@ -72,3 +72,8 @@ An isolated detector/OCR-VLM qualification showed that evidence-preserving tight
 ## 2026-12-03 — One-way small-reader shadow observation
 
 A bounded resident GPU observer now compares only the images classified by the established business path, with no notification authority or feedback into its decisions. Capture, native inference, duplicate/restart recovery and protected forward state were verified. Independent natural-image quality and the observation interval remain pending; no model promotion was performed. [Activation evidence and limits](case-studies/one-way-small-reader-shadow-observation.md).
+
+
+## 2026-12-03 — Small-reader promotion with preserved delivery authority
+
+After limited live shadow agreement, an owner-authorized image-reader promotion replaced trial expiry with persistent readiness-aware GPU inference. Queue cancellation, restart recovery and the actual deployed caller were verified while preserving the original business delivery path and forward state. Broader accuracy, endurance, actual reboot and a new natural post-cutover alert remained unproven at initial verification. [Promotion evidence and limits](case-studies/promoting-a-small-reader-without-moving-delivery-authority.md).
