@@ -2458,3 +2458,8 @@ A no-tool draft bypassed working media capabilities and generated an unsorted ca
 ## 2026-12-03 — Visible latency and unchanged-caller qualification
 
 A current native-runtime retest improved cold long-input latency while worsening warm and short coding response times. The exact classification caller exhausted its output allowance; larger-budget capability results stayed separate. Allocatable device memory, artifact acceptance and restored production state were verified independently. No promotion followed. [Evidence and limitations](case-studies/local-runtime-speed-versus-task-reliability.md).
+
+
+## 2026-12-03 — Small GPU readers and field verification
+
+An isolated detector/OCR-VLM qualification showed that evidence-preserving tight-field rereads can repair a blind fallback. The final small-only reader passed the diagnostic image and derived stress cases using a much smaller measured device footprint. Failed blank/dim cases, corrected annotations, separate memory counters and limited test provenance are retained; production routing stayed unchanged. [Results and limits](case-studies/small-gpu-readers-and-evidence-preserving-fallbacks.md).

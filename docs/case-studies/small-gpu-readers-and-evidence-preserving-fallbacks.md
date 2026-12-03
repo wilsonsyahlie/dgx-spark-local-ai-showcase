@@ -1,0 +1,25 @@
+# Small GPU readers and evidence-preserving fallbacks
+
+An image-monitoring workload depended on a much larger general-purpose language model. A local qualification explored whether a lightweight text detector/recognizer and a sub-billion-parameter OCR vision-language model could make the image path independent, leaving capacity for agentic work. The established service stayed running throughout; this was an isolated experiment, with no production migration or external test notification.
+
+Official public checkpoints were pinned and their weight/configuration hashes verified. Both readers ran through native GPU implementations in a separate ARM64 runtime; image cropping, geometry and literal matching stayed ordinary code. Worker containers had no network, read-only inputs/root filesystem, bounded resources and no account/session/delivery mounts. A CUDA math probe and actual parameter-device checks established GPU execution rather than a hidden CPU fallback. Original service epochs, source/configuration identity and forward delivery state were protected.
+
+The diagnostic cohort reused roughly nine original photos and their derivatives. Fifteen manually prepared label/title crops were scored separately from eighteen image inputs passed through an automatic fixed-region policy. Each was repeated twice; these are not dozens of independent observations. Expected answers were excluded from model inputs. The smaller recognizer was fast but held some foreign-script names. The OCR VLM copied all twenty-eight expected readable identity observations on the prepared crops, yet could misread a title in a larger image region.
+
+| Original image profile | Exact decisions, including uncertainty | Missed or held target observations | Median processing |
+| --- | ---: | ---: | ---: |
+| Existing large reader | 36/36 | 0 | 1.02 seconds |
+| Small detector/recognizer | 28/36 | 4 | 0.25 seconds |
+| Small OCR VLM | 32/36 | 2 | 0.56 seconds |
+| Blind small-reader cascade | 32/36 | 2 | 0.35 seconds |
+| Final field-verification cascade | 36/36 | 0 | 0.39 seconds |
+
+No false alert occurred in these samples. The blind cascade discarded a correct first-reader identity when the fallback misread a wider region. The repair uses text detection to ask the OCR VLM to read the actual field more tightly. Two independent literal reads can also resolve an unknown abbreviated non-target label without inventing an expanded name. The model is a transcription component, while field selection, matching and uncertainty remain explicit code.
+
+Six additional derived controls were frozen after diagnosing the initial failure. A first adaptive version still held a dim title and exhausted its OCR output budget on a white blank, stopping after six attempts. Those failures remain evidence. The final version rechecks detected field lines whenever uncertain, even if the first reader has not already spelled a known target correctly. Zero detected text returns uncertain without dispatching autoregressive OCR; it is never treated as a confident negative. The original positive-evidence checks remain in place. Both passes of all six development controls then passed, giving forty-eight successful final decisions across twenty-four inputs, not an independently established population accuracy rate.
+
+Certificate scoring kept raw output separate from downstream validation. One initial grader unfairly compared unfiltered incumbent fields against filtered specialist output; an equal structural digit filter corrected that comparison while retaining raw-field scores. A full-photo annotation also omitted a second visible label because it reused a one-label crop annotation. Inspecting the original image proved both labels were present; the correction applied to every reader, without changing model output. All predefined validated certificate fields then matched. Annotation repair is not a model improvement.
+
+The initial resident cascade reached about5.7GiB of sampled device memory. Keeping model tensors resident while releasing unused allocator cache reduced the final sampled peak to about3.8GiB; container accounting separately peaked around2.3GiB. On unified memory these counters can overlap and must not be added as an exact physical footprint. Brief peaks can escape sampling, so allocator maximums and host headroom were recorded too. A bounded overlap replay produced four correct image decisions while the existing reader answered a simultaneous text request correctly. It does not certify sustained heavy-agent scheduling.
+
+Every owned worker was positively closed, including the intentionally retained failed attempt. Existing service processes and configuration remained unchanged, prior finalized receipts/events survived and the natural watcher heartbeat advanced. No new shadow service was activated. The result supports a prospective small-reader shadow trial; independent new images, variable layouts, glare, full delivery integration and endurance remain necessary before removing the larger reader from a business workflow.
