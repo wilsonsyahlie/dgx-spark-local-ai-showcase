@@ -82,3 +82,8 @@ After limited live shadow agreement, an owner-authorized image-reader promotion 
 ## 2026-12-03 — Cached speed and concurrent responsiveness
 
 A local vision assistant passed four diagnostic image checks and replied quickly with cached context, but cold and mixed concurrent arrivals produced long delays. A file-only fixture also exposed a verification-tool mismatch, so artifact success was separated from full agent acceptance. The original model was restored and an obsolete residency approval gate was corrected after its protected dependency became independent. [Comparison, failed checks and limits](case-studies/cached-speed-does-not-prove-interactive-concurrency.md).
+
+
+## 2026-12-03 — Large-model qualification and reader recovery
+
+A current GPU assistant recipe ran successfully after separate owner-authorized memory-policy and dense-image reader repairs. Cached replies were fast, but cold latency and memory cost did not demonstrate an overall upgrade. Failed admission attempts, two recoverable-error restarts, one uncertain retry and incomplete native coding acceptance remained explicit. Original inference was restored and the repaired reader stayed stable through the final comparison. [Evidence, recovery and limits](case-studies/large-model-qualification-and-recoverable-reader-errors.md).
