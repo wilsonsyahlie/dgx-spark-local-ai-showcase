@@ -2453,3 +2453,8 @@ Media scheduling follow-up:44 unique cases now qualify three separate lookups be
 ## 2026-12-02 — Qualification: action fulfillment and complete source rows
 
 A no-tool draft bypassed working media capabilities and generated an unsorted catalog. Local requirements validation now checks executed actions; strict source-header projection feeds deterministic sorting, filtering and identity-preserving galleries. Fifty-nine distinct cases and the installed failed-history replay passed. Source quotations remain distinct from independent factual certification; new gallery delivery was not externally tested. See [the case study](case-studies/required-actions-and-source-table-transforms.md).
+
+
+## 2026-12-03 — Visible latency and unchanged-caller qualification
+
+A current native-runtime retest improved cold long-input latency while worsening warm and short coding response times. The exact classification caller exhausted its output allowance; larger-budget capability results stayed separate. Allocatable device memory, artifact acceptance and restored production state were verified independently. No promotion followed. [Evidence and limitations](case-studies/local-runtime-speed-versus-task-reliability.md).
