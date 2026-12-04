@@ -2539,3 +2539,8 @@ Verified artifacts and matching layouts were followed by behavioral checks, actu
 Invented transactions exercised month boundaries, partial payments and rounding across instalments. Browser checks covered narrow layouts, reload, slow responses arriving out of order, and recovery after a temporary error. An early harness run passed those UI assertions and then failed during profile cleanup. The browser shutdown was awaited and the same checks were rerun.
 
 Simulated message retries preserved the difference between a known rejection and an uncertain delivery. The observation recorded schedule execution without a delivery. It did not establish receipt of a real payment reminder.
+
+
+## 2026-12-04 — Dated payroll rule boundaries
+
+Invented payroll cases tested caps, rounding, age changes and eligibility transitions. A reused transaction-date validator initially rejected valid older eligibility dates. A dedicated check and regression addressed that mismatch. The upgrade test opened an older ledger, retained the earlier deposits and checked that a new gross entry flowed into reports as net cash. The service restart preserved the earlier records. Real payroll was outside the test fixture.
