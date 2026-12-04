@@ -1664,14 +1664,19 @@ the game must contain no billboard passes, and the canary fails if one is ever
 added without proven facing directions. Four defects surfaced under real
 input events. An asynchronous lock request resolved after the test's unlock
 call and swung the view off-target — a yaw delta that exactly equalled the
-absolute cursor coordinate gave it away. An input-dispatch acknowledgement
+absolute cursor coordinate gave it away. An exit-and-verify barrier still
+missed it once, because a lock grant that is still pending is invisible
+until it resolves; the durable fix was a test seam that disables the
+lock-request path in the integration context, plus an assertion that the
+expected stack exists so a missing drop fails loudly instead of silently
+pressing a no-op key. An input-dispatch acknowledgement
 returned before the page processed the event, making a selection assertion
 flaky; the fix waits for state, never for the ack. A phone hotbar overflowed
 by three pixels from content-box sizing. And an open inventory panel covered
 the button that closes it — overlays above persistent touch controls must let
 every toggle affordance stay hit-testable.
 
-Fifty-one of fifty-one checks passed twice consecutively across desktop,
+Fifty-two of fifty-two checks passed three consecutive runs across desktop,
 high-DPI, and phone profiles, driven by real keyboard, mouse, and touch
 events, with negative paths asserted (placing inside the player refused, an
 unsupported crop refused with a message, water never targeted). Then the
