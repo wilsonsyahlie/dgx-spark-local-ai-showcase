@@ -1719,3 +1719,8 @@ right at the repeat period to prove it. Verification grew from fifty-two to
 sixty-eight fail-able checks, green twice consecutively. The composite vision
 review stayed honestly blocked by the same measured GPU-memory condition as round
 one; fresh composites and hashes are preserved for whenever the hardware frees up.
+
+
+## Automated testing and live progress
+
+[Process separation, retained state and in-progress speed](case-studies/background-tests-and-live-feedback.md).

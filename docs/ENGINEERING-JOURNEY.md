@@ -4080,3 +4080,8 @@ A preview-version migration required adapting custom controls, preserving local 
 ## 2026-12-04 — Separate model speed from a usable memory footprint
 
 A bounded local installation paired native generation with independent coding checks, exposed a host-memory loading problem, and retained rollback. [Evidence and limits](case-studies/memory-limited-desktop-coding.md).
+
+
+## 2026-12-04 — Background tests and live generation feedback
+
+A coding workflow moved tests away from the interactive desktop, retained conversations and gained a qualified live speed display. [Evidence and limits](case-studies/background-tests-and-live-feedback.md).
