@@ -1690,3 +1690,32 @@ recorded, and the gate reported as an unfinished requirement. The lesson:
 a delivery is not complete because its tests are green; it is complete when
 every required gate either passed with evidence or is named, measured, and
 left honestly open.
+
+
+## 2026-12-04 — Round two on the voxel clone: the owner's three notes, and the toggle that fought back
+
+The first delivery of the desert-village voxel clone drew three notes from its
+owner: the villagers were missing, the houses didn't look like the real game's
+houses, and he couldn't see his own hands. Each note turned into a small lesson.
+
+"Look like the real game" was answered with research instead of recall: the public
+village page was too large for the research fetcher and a mirror blocked it, so the
+house palette came from consistent search snippets — smooth-sandstone roofs, a
+one-block parapet, orange-terracotta corners. Rebuilding to canon also exposed a
+geometry flaw the notes hinted at: floors stood a block proud of the sand, giving
+every doorway a step. Flush floors fixed it.
+
+The hands lesson is about frustums. A viewmodel placed with hand-tuned offsets
+rendered entirely outside the camera's visible volume at a 70-degree field of view;
+the fix derives the arm's position from the camera aspect every frame so it stays
+in the corner on desktop and phone, confirmed with pixel probes rather than
+assertions alone. The third-person body and the F5 view cycle came with it.
+
+The best defect came from a flaky test: right-mouse hold repeats the place action
+quarter-secondly, so holding the button for a quarter second re-closed a door that
+had just opened. Toggles now fire on the press edge only — when an interaction is
+a toggle, a held-repeat timer must never trigger it, and the test should hold
+right at the repeat period to prove it. Verification grew from fifty-two to
+sixty-eight fail-able checks, green twice consecutively. The composite vision
+review stayed honestly blocked by the same measured GPU-memory condition as round
+one; fresh composites and hashes are preserved for whenever the hardware frees up.
