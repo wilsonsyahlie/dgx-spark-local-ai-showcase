@@ -1734,3 +1734,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## A quantized assistant through a real terminal
 
 [Resource use, working interfaces and bounded evidence](case-studies/quantized-primary-terminal-qualification.md).
+
+
+## Wake controls with truthful state
+
+[Separate packet delivery from verified online state](case-studies/truthful-wake-observation.md).

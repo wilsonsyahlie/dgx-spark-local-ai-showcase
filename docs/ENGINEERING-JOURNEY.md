@@ -4095,3 +4095,8 @@ A private dashboard gained delayed shutdown and cancellation with durable intent
 ## 2026-12-04 — Separate reply speed from completed coding work
 
 A quantized assistant and a local terminal harness were qualified through real file work, images, concurrency and preserved operating state. [Evidence and limits](case-studies/quantized-primary-terminal-qualification.md).
+
+
+## 2026-12-05 — Wake signals and independent power observation
+
+A private dashboard gained a fixed-target wake control with durable receipts and independent online checks. [Evidence and limits](case-studies/truthful-wake-observation.md).
