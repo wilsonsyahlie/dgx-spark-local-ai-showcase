@@ -1605,3 +1605,6 @@ A read-only location status explains waiting, purchased and uncertain states. Na
 
 
 - [Exploration guards and read-only analysis](case-studies/discovery-guard-read-only-analysis.md) — remove arbitrary discovery cutoffs while preserving independent protections.
+
+
+- [Migrating a customized coding harness](case-studies/custom-harness-version-migration.md) — API adaptation, socket activation, browser authentication and preserved local model ownership.

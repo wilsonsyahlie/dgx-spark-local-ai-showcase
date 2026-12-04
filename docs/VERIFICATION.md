@@ -2554,3 +2554,8 @@ Recorded checks include pinned artifacts, real GPU execution, tokenizer support,
 ## 2026-12-04 — Focused discovery without forced writes
 
 The original third-read denial was reproduced before repair. Fifteen focused checks preserved independent protections and profile isolation; an installed-hook probe recovered the exhausted identity. A real saved local client completed four separate reads with correct output. Physical desktop retry was not observed. [Record](case-studies/discovery-guard-read-only-analysis.md).
+
+
+## 2026-12-04 — Customized harness migration
+
+Thirty-eight control assertions and retained acceptance/deadline checks passed. Copied-state preset activation and live desktop/phone load, reload, WebSocket and layout checks passed; the owner confirmed the corrected UI. The first activation and authentication mismatch remain recorded. Full coding quality, maximum-context behavior, history rollback, external delivery and endurance were not certified. [Record](case-studies/custom-harness-version-migration.md).

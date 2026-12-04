@@ -4070,3 +4070,8 @@ A migration exercise exposed a capability-table mismatch, a retiring socket and 
 ## 2026-12-04 — Remove a discovery cutoff that blocked legitimate analysis
 
 A managed hook blocked focused reading independently of prompt instructions. The scoped repair lets analysis finish while preserving separate protections. [Evidence and limits](case-studies/discovery-guard-read-only-analysis.md).
+
+
+## 2026-12-04 — Verify the process behind a harness upgrade
+
+A preview-version migration required adapting custom controls, preserving local providers and correcting socket-triggered reactivation plus a changed authentication redirect. The real browser checks established the resulting UI. [Evidence and limits](case-studies/custom-harness-version-migration.md).
