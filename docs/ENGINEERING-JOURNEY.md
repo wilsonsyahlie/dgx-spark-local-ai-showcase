@@ -4060,3 +4060,8 @@ The retrospective also separated seeing a ready notification schedule from provi
 ## 2026-12-04 — Preserve the difference between gross pay and cash received
 
 A bookkeeping extension introduced a separate gross-pay entry backed by dated contribution rules. The receipt retained gross pay and the employee deduction. Existing income and savings calculations used the net amount. The earlier entry method remained available for an already settled deposit. [Verification](VERIFICATION.md#2026-12-04--dated-payroll-rule-boundaries).
+
+
+## 2026-12-04 — Treat a published recipe as a hypothesis
+
+A migration exercise exposed a capability-table mismatch, a retiring socket and a monitoring-initialization failure. Its retrospective distinguishes successful connectivity from uncompleted quality comparison. [Retrospective](case-studies/hardware-aware-model-recipe.md).

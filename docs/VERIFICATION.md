@@ -2544,3 +2544,8 @@ Simulated message retries preserved the difference between a known rejection and
 ## 2026-12-04 — Dated payroll rule boundaries
 
 Invented payroll cases tested caps, rounding, age changes and eligibility transitions. A reused transaction-date validator initially rejected valid older eligibility dates. A dedicated check and regression addressed that mismatch. The upgrade test opened an older ledger, retained the earlier deposits and checked that a new gross entry flowed into reports as net cash. The service restart preserved the earlier records. Real payroll was outside the test fixture.
+
+
+## 2026-12-04 — Model recipe adaptation
+
+Recorded checks include pinned artifacts, real GPU execution, tokenizer support, seven cancellation middleware checks, nine adapter checks, six thermal checks and twenty fresh live samples. Final connectivity covered simultaneous replies, one attached public photo, request cancellation and a saved coding-client reply. A prior image-tool failure remains recorded; wider quality comparisons were cancelled. Full-window quality, natural compression, endurance, reboot and physical external delivery were not asserted. The independent worker restarted during an earlier attempt and was verified recovered with retained delivery records. [Detailed limits](case-studies/hardware-aware-model-recipe.md).

@@ -1,0 +1,11 @@
+# What a published serving recipe leaves to the operator
+
+A model migration exercise began with a published recipe and ended with a narrower claim: the model was loaded through the existing client connection, while broad model-quality comparison remained incomplete at the owner’s direction.
+
+The first lesson was hardware specificity. A generic startup error suggested missing kernel source, but the source was present. The actual support table excluded the precise device capability. A supported cache format was used instead of weakening that check. The model’s tokenizer and parsing contracts still needed their own verification.
+
+The second lesson concerned recovery. A closed service left a connection in LAST-ACK, so a process-exit receipt did not immediately mean the port could be rebound. Capturing kernel socket state supported a bounded wait while preserving rejection of a live foreign listener. Separately, initialization of a new device-status query could stall during heavy startup. An independent worker restarted. Its recovered identity and retained delivery records were checked rather than treating a connected status flag as proof that nothing happened. A later load used a temperature sampler initialized before model release, with stale and invalid readings still rejected.
+
+Final connectivity checks exercised simultaneous clients, an attached public image, cancellation and the saved coding-client connection. Small software checks covered request identity and thermal-monitor failure paths. The full published context setting was accepted, but full-window quality and natural compression were not tested. An earlier image-tool failure stayed in the record after wider comparison work stopped. No general model ranking, uninterrupted-worker claim, new real-world delivery claim, endurance result or reboot result was inferred from these checks.
+
+The retrospective demonstrates a useful boundary: published settings are a starting point; exact device support, client protocol, resource ownership, recovery and honest limits remain engineering responsibilities. It intentionally omits operational identifiers, current topology, production configuration and deployment commands.

@@ -1599,3 +1599,6 @@ A strategy retained enough consumables for a later optional extension, but reser
 Intent is written before confirmation. A current once flag and exact resource deduction can acknowledge the purchase even when a success callback is lost. Repeated polls, refreshes and restarts cannot replay fulfilled or uncertain intent; later stable positive state can reconcile uncertainty without another click. Already completed manual purchases are recognized. A positively observed departure arms the next run, while unresolved spend remains held across phase changes. Daily quiet time and manual-input leases fence new actions.
 
 A read-only location status explains waiting, purchased and uncertain states. Native-handler fixtures cover duplicate calls, concurrency, new runs, low stock, stale phase, changed terms, manual and time holds, existing purchases, callback loss and durable uncertainty. Activation retains prior running intent after a measured idle restart. The current live run was still writing: the installed observer confirmed actual extension terms without spending. The next natural eligible purchase is explicitly unobserved, with a local read-only observer retaining its eventual outcome.
+
+
+- [Hardware support and model-serving recovery](case-studies/hardware-aware-model-recipe.md) — exact capability checks, observable recovery and bounded completion claims.
