@@ -2532,3 +2532,10 @@ Application-only idle activation used source preimages with hashes and ownership
 ### Preserved-recipe checkpoint experiment
 
 Verified artifacts and matching layouts were followed by behavioral checks, actual recovery and a repeated process epoch. Delayed socket readiness and historical-instance reuse received focused regression cases. The retained stock repair is not described as a fresh speed baseline. [Evidence and limits](case-studies/checkpoint-replacement-with-preserved-recipe.md).
+
+
+## 2026-12-04 — Bookkeeping interface retrospective
+
+Invented transactions exercised month boundaries, partial payments and rounding across instalments. Browser checks covered narrow layouts, reload, slow responses arriving out of order, and recovery after a temporary error. An early harness run passed those UI assertions and then failed during profile cleanup. The browser shutdown was awaited and the same checks were rerun.
+
+Simulated message retries preserved the difference between a known rejection and an uncertain delivery. The observation recorded schedule execution without a delivery. It did not establish receipt of a real payment reminder.

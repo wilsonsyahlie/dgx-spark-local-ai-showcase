@@ -4048,3 +4048,10 @@ See [the reserve/action study](CASE-STUDIES.md#a-resource-reserve-needs-its-own-
 ## 2026-12-04 — Hold the recipe fixed when comparing checkpoints
 
 A derivative checkpoint was tested with the qualified engine unchanged, including real desktop tools and a successful return to the stock checkpoint. A socket-readiness race was corrected from measured evidence. [Retrospective](case-studies/checkpoint-replacement-with-preserved-recipe.md).
+
+
+## 2026-12-04 — Keep dates and payment events distinct in a ledger
+
+A transaction tracker surfaced a common design mistake. The newest statement and the earliest unpaid bill can have different dates. Tests started checking both alongside month-to-date spending. A repayment reduces what is owed, while the purchase affects spending. Charging both against the same spending view would count one purchase twice.
+
+The retrospective also separated seeing a ready notification schedule from proving a notification arrived. Test delivery outcomes and browser observations are documented in [the verification record](VERIFICATION.md#2026-12-04--bookkeeping-interface-retrospective).
