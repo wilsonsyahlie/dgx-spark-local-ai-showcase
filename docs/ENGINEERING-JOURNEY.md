@@ -4085,3 +4085,8 @@ A bounded local installation paired native generation with independent coding ch
 ## 2026-12-04 — Background tests and live generation feedback
 
 A coding workflow moved tests away from the interactive desktop, retained conversations and gained a qualified live speed display. [Evidence and limits](case-studies/background-tests-and-live-feedback.md).
+
+
+## 2026-12-04 — Confirmed phone power controls
+
+A private dashboard gained delayed shutdown and cancellation with durable intent, duplicate protection and truthful uncertain outcomes. [Evidence and limits](case-studies/phone-power-acknowledgement.md).

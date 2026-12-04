@@ -1724,3 +1724,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Automated testing and live progress
 
 [Process separation, retained state and in-progress speed](case-studies/background-tests-and-live-feedback.md).
+
+
+## Power controls and truthful acknowledgement
+
+[Delayed shutdown, cancellation and retained uncertainty](case-studies/phone-power-acknowledgement.md).
