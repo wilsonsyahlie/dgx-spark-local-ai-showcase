@@ -1729,3 +1729,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Power controls and truthful acknowledgement
 
 [Delayed shutdown, cancellation and retained uncertainty](case-studies/phone-power-acknowledgement.md).
+
+
+## A quantized assistant through a real terminal
+
+[Resource use, working interfaces and bounded evidence](case-studies/quantized-primary-terminal-qualification.md).

@@ -4090,3 +4090,8 @@ A coding workflow moved tests away from the interactive desktop, retained conver
 ## 2026-12-04 — Confirmed phone power controls
 
 A private dashboard gained delayed shutdown and cancellation with durable intent, duplicate protection and truthful uncertain outcomes. [Evidence and limits](case-studies/phone-power-acknowledgement.md).
+
+
+## 2026-12-04 — Separate reply speed from completed coding work
+
+A quantized assistant and a local terminal harness were qualified through real file work, images, concurrency and preserved operating state. [Evidence and limits](case-studies/quantized-primary-terminal-qualification.md).
