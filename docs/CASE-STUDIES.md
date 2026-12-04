@@ -1641,3 +1641,47 @@ build is a hypothesis until a detector that can fail has confirmed it.
 ## A desktop coding model with constrained host memory
 
 [Memory behavior, actual tool outcomes and retained limits](case-studies/memory-limited-desktop-coding.md).
+
+
+## 2026-12-04 — A personal voxel-game clone where the last quality gate stayed honestly open
+
+A request for a first-person voxel game "as close to the original as possible,"
+scoped to a single desert-biome village with a working inventory and block
+breaking/placing, became a case study in two disciplines at once: evidence
+tests that can fail, and a quality gate that was reported as blocked instead
+of quietly skipped.
+
+The asset request hit a real constraint. The obvious "real assets" would have
+been the original game's copyrighted textures, so the clone instead draws
+original, style-matched sixteen-pixel tile art procedurally at load time —
+project-native art where a pixel grid is better expressed in code than in a
+diffusion pipeline. The world, village layout, and scatter are seeded and
+deterministic, which turned out to be load-bearing: every integration test
+coordinate is stable across runs.
+
+The inherited delivery checklist held, and a sprite-pass canary extended it:
+the game must contain no billboard passes, and the canary fails if one is ever
+added without proven facing directions. Four defects surfaced under real
+input events. An asynchronous lock request resolved after the test's unlock
+call and swung the view off-target — a yaw delta that exactly equalled the
+absolute cursor coordinate gave it away. An input-dispatch acknowledgement
+returned before the page processed the event, making a selection assertion
+flaky; the fix waits for state, never for the ack. A phone hotbar overflowed
+by three pixels from content-box sizing. And an open inventory panel covered
+the button that closes it — overlays above persistent touch controls must let
+every toggle affordance stay hit-testable.
+
+Fifty-one of fifty-one checks passed twice consecutively across desktop,
+high-DPI, and phone profiles, driven by real keyboard, mouse, and touch
+events, with negative paths asserted (placing inside the player refused, an
+unsupported crop refused with a message, water never targeted). Then the
+vision-review gate met reality: the shared GPU review service required
+twenty-four gigabytes of free video memory for a cold model load and measured
+two and a half, with no models resident anywhere it could prove — the rest was
+held by an unidentified host process. Freeing it is a material action on the
+owner's machine, so the admission floor was not bypassed: the in-game
+composites and their hashes were preserved, the exact error and measurements
+recorded, and the gate reported as an unfinished requirement. The lesson:
+a delivery is not complete because its tests are green; it is complete when
+every required gate either passed with evidence or is named, measured, and
+left honestly open.
