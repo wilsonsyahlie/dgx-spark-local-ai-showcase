@@ -1636,3 +1636,8 @@ thirty-two checks green across three viewport profiles, screenshot hashes
 recorded, and per-file backups with a rollback map. The lesson generalizes: an
 evidence assertion must be able to fail for the behavior it names, and a green
 build is a hypothesis until a detector that can fail has confirmed it.
+
+
+## A desktop coding model with constrained host memory
+
+[Memory behavior, actual tool outcomes and retained limits](case-studies/memory-limited-desktop-coding.md).

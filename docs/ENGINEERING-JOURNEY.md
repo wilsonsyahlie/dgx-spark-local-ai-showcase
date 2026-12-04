@@ -4075,3 +4075,8 @@ A managed hook blocked focused reading independently of prompt instructions. The
 ## 2026-12-04 — Verify the process behind a harness upgrade
 
 A preview-version migration required adapting custom controls, preserving local providers and correcting socket-triggered reactivation plus a changed authentication redirect. The real browser checks established the resulting UI. [Evidence and limits](case-studies/custom-harness-version-migration.md).
+
+
+## 2026-12-04 — Separate model speed from a usable memory footprint
+
+A bounded local installation paired native generation with independent coding checks, exposed a host-memory loading problem, and retained rollback. [Evidence and limits](case-studies/memory-limited-desktop-coding.md).
