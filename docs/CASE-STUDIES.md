@@ -1608,3 +1608,31 @@ A read-only location status explains waiting, purchased and uncertain states. Na
 
 
 - [Migrating a customized coding harness](case-studies/custom-harness-version-migration.md) — API adaptation, socket activation, browser authentication and preserved local model ownership.
+
+## 2026-12-04 — A voxel farm whose delivery checks had to prove they could fail
+
+A browser game request (instanced lawn that cuts under a riding mower, spinning
+wheels, barn, windmill, chickens, a chasing dog) became a small case study in
+evidence discipline. The delivery checklist required, among other things, proof
+that the canvas covers device space at desktop, high-DPI, and phone viewports,
+and proof that both facing directions of every animated sprite render.
+
+Three traps shaped the tests. First, a drawing-buffer scale check is worthless
+if it never reads the page's real pixel ratio; the harness now asserts the
+buffer equals the rounded CSS size times the measured ratio and re-fits when
+only the ratio changes, because no resize event fires for that. Second, an
+"unpainted region" assertion is vacuous unless the detector can fail: the canvas
+keeps an alpha channel with an opaque clear, so regions the renderer never
+touches stay transparent, and a blank-canvas self-test demonstrates the audit
+detects them before the real audit is trusted. Third, comparing a sampled
+finite-difference velocity against instantaneous facing produced false failures
+during orbit arcs; assertions now compare against the orientation input the code
+actually consumed, in both travel directions, plus a rendered-frame difference.
+
+The same pass exposed a HUD that updated only every tenth frame and a steering
+test that released the throttle before its measurement window; both were fixed
+at the measured cause, not by weakening the check. Final state: thirty-two of
+thirty-two checks green across three viewport profiles, screenshot hashes
+recorded, and per-file backups with a rollback map. The lesson generalizes: an
+evidence assertion must be able to fail for the behavior it names, and a green
+build is a hypothesis until a detector that can fail has confirmed it.
