@@ -1739,3 +1739,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Wake controls with truthful state
 
 [Separate packet delivery from verified online state](case-studies/truthful-wake-observation.md).
+
+
+## Historical receipts versus active progress
+
+[Expired power activity and preserved uncertainty](case-studies/receipt-activity-expiry.md).

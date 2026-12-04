@@ -4100,3 +4100,8 @@ A quantized assistant and a local terminal harness were qualified through real f
 ## 2026-12-05 — Wake signals and independent power observation
 
 A private dashboard gained a fixed-target wake control with durable receipts and independent online checks. [Evidence and limits](case-studies/truthful-wake-observation.md).
+
+
+## 2026-12-05 — Separate old power receipts from current activity
+
+Aged power receipts no longer masquerade as ongoing work, while uncertain shutdowns retain cancellation. [Correction and evidence](case-studies/receipt-activity-expiry.md).
