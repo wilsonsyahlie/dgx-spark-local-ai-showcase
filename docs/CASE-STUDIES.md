@@ -1602,3 +1602,6 @@ A read-only location status explains waiting, purchased and uncertain states. Na
 
 
 - [Hardware support and model-serving recovery](case-studies/hardware-aware-model-recipe.md) — exact capability checks, observable recovery and bounded completion claims.
+
+
+- [Exploration guards and read-only analysis](case-studies/discovery-guard-read-only-analysis.md) — remove arbitrary discovery cutoffs while preserving independent protections.

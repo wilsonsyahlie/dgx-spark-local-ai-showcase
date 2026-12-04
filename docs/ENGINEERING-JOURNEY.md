@@ -4065,3 +4065,8 @@ A bookkeeping extension introduced a separate gross-pay entry backed by dated co
 ## 2026-12-04 — Treat a published recipe as a hypothesis
 
 A migration exercise exposed a capability-table mismatch, a retiring socket and a monitoring-initialization failure. Its retrospective distinguishes successful connectivity from uncompleted quality comparison. [Retrospective](case-studies/hardware-aware-model-recipe.md).
+
+
+## 2026-12-04 — Remove a discovery cutoff that blocked legitimate analysis
+
+A managed hook blocked focused reading independently of prompt instructions. The scoped repair lets analysis finish while preserving separate protections. [Evidence and limits](case-studies/discovery-guard-read-only-analysis.md).

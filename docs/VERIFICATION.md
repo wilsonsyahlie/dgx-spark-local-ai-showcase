@@ -2549,3 +2549,8 @@ Invented payroll cases tested caps, rounding, age changes and eligibility transi
 ## 2026-12-04 — Model recipe adaptation
 
 Recorded checks include pinned artifacts, real GPU execution, tokenizer support, seven cancellation middleware checks, nine adapter checks, six thermal checks and twenty fresh live samples. Final connectivity covered simultaneous replies, one attached public photo, request cancellation and a saved coding-client reply. A prior image-tool failure remains recorded; wider quality comparisons were cancelled. Full-window quality, natural compression, endurance, reboot and physical external delivery were not asserted. The independent worker restarted during an earlier attempt and was verified recovered with retained delivery records. [Detailed limits](case-studies/hardware-aware-model-recipe.md).
+
+
+## 2026-12-04 — Focused discovery without forced writes
+
+The original third-read denial was reproduced before repair. Fifteen focused checks preserved independent protections and profile isolation; an installed-hook probe recovered the exhausted identity. A real saved local client completed four separate reads with correct output. Physical desktop retry was not observed. [Record](case-studies/discovery-guard-read-only-analysis.md).
