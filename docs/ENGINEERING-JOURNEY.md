@@ -4124,3 +4124,8 @@ In a card identification experiment, instructions survived a conversation summar
 Offline regressions exercised incompatible sales, unknown currency, conflicting duplicates and missing artwork. This addresses formatting and consistency errors. Photo identification and source extraction still depend on the quality of the evidence.
 
 A test conversation recovered the workflow after compaction, invoked the renderer, and reproduced its output without extra rows.
+
+
+## Card quote evidence checks after a live failure
+
+A live photo exposed a gap in an evidence validator. A shared collector number led the model to the wrong printing, and the initial validator trusted the labels it received. The revision requires a separate photo observation, matches it against a specific artwork reference, and rejects search links and grade conflicts. The original incorrect input was replayed and produced no price.
