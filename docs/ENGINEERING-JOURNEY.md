@@ -4105,3 +4105,8 @@ A private dashboard gained a fixed-target wake control with durable receipts and
 ## 2026-12-05 — Separate old power receipts from current activity
 
 Aged power receipts no longer masquerade as ongoing work, while uncertain shutdowns retain cancellation. [Correction and evidence](case-studies/receipt-activity-expiry.md).
+
+
+## 2026-12-05 — Phone pairing and execution lifetime
+
+A phone companion now reaches the same private coding server; its existing SSH lifetime remains explicit. [Correction and evidence](case-studies/paired-owner-lifetime.md).

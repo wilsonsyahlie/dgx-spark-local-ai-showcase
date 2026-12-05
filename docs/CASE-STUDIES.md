@@ -1744,3 +1744,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Historical receipts versus active progress
 
 [Expired power activity and preserved uncertainty](case-studies/receipt-activity-expiry.md).
+
+
+## Pairing and execution lifetime
+
+[Native phone pairing and honest lifetime boundaries](case-studies/paired-owner-lifetime.md).
