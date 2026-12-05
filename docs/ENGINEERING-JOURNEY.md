@@ -4110,3 +4110,8 @@ Aged power receipts no longer masquerade as ongoing work, while uncertain shutdo
 ## 2026-12-05 — Phone pairing and execution lifetime
 
 A phone companion now reaches the same private coding server; its existing SSH lifetime remains explicit. [Correction and evidence](case-studies/paired-owner-lifetime.md).
+
+
+## 2026-12-05 — Independent background execution ownership
+
+A supervised coding server now outlives terminal clients while preserving phone pairing and conversation history. [Correction and evidence](case-studies/persistent-owner-handover.md).

@@ -1749,3 +1749,8 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Pairing and execution lifetime
 
 [Native phone pairing and honest lifetime boundaries](case-studies/paired-owner-lifetime.md).
+
+
+## Persistent owner handover
+
+[Background ownership with retained phone pairing](case-studies/persistent-owner-handover.md).
