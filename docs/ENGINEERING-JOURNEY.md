@@ -4115,3 +4115,12 @@ A phone companion now reaches the same private coding server; its existing SSH l
 ## 2026-12-05 — Independent background execution ownership
 
 A supervised coding server now outlives terminal clients while preserving phone pairing and conversation history. [Correction and evidence](case-studies/persistent-owner-handover.md).
+
+
+## Moving quote rules into code
+
+In a card identification experiment, instructions survived a conversation summary while a resulting quote still mixed incompatible grades. The revised workflow submits evidence to a small validator that decides which sales qualify and renders the result. It filters on exact printing and grade, requires explicit currency and transaction evidence, and omits rows that fail the checks.
+
+Offline regressions exercised incompatible sales, unknown currency, conflicting duplicates and missing artwork. This addresses formatting and consistency errors. Photo identification and source extraction still depend on the quality of the evidence.
+
+A test conversation recovered the workflow after compaction, invoked the renderer, and reproduced its output without extra rows.
