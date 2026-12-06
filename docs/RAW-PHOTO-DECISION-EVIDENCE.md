@@ -42,3 +42,7 @@ A photo showed a readable grade, yet the comparison table was empty. An archived
 ### Read the holder first
 
 A readable label used a shorter subject name than the catalog, and a mask clipped part of the grade numeral. The replacement reads the grade area separately and resolves the set and collector number against the catalog. It treats an abbreviated subject as ordinary label text whenever the printed identifiers uniquely resolve the card. Regression coverage includes previously reported photos and labels with conflicting fields.
+
+### Explain missing pricing coverage in the result
+
+A sharp slab photo elicited a request to retake it. A replay showed that its label was readable and used a language outside the pricing catalog. The corrected response shows the fields the reader found, explains the coverage limit, and gives a sale search link when the label contains enough information.

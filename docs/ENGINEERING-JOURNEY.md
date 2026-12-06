@@ -4148,3 +4148,5 @@ An independently read promotional number resolved a close match to a different p
 - Traced missing completed sales on clear grading labels to the association check. Verified short set-code agreement against the pictured card and replayed the earlier failures through the client.
 
 - Simplified identification of graded photos by using the holder's set and collector number, then requesting completed sales for the grade read from that label.
+
+- Replaced an irrelevant retake prompt with an explanation when a readable slab label fell outside pricing coverage.
