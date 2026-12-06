@@ -1,5 +1,10 @@
 # Engineering journey
 
+## 2026-12-06 — Confirm the print when a photograph is ambiguous
+
+A local photo trial separated retrieval, exact confirmation, and pricing. It also removed the right reference in paired tests to measure whether the system would refrain from choosing. [Design and test limits](RAW-PHOTO-DECISION-EVIDENCE.md).
+
+
 ## 2026-11-15 — Owner-directed rollback after the first real control attempt
 
 The owner withdrew an experimental AI game-goal controller after its first real start paused on an unconfirmed setup change. A zero spending limit had triggered cleanup rather than a clear pre-start validation error. The native-control fixture encoded the expected behavior and did not establish compatibility with the actual game. Subsequent owner feedback also exposed irrelevant inventory choices, a raw internal status dump, and a keyboard refresh blocked by the new read-only control boundary.
