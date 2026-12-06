@@ -30,3 +30,7 @@ A third training trial added variation in foil reflections and tested the comple
 ## The label can supply separate print evidence
 
 A submitted photograph showed a legible holder label while an overlay obscured part of the card footer. The earlier workflow found the artwork but requested a retake after reading the number incorrectly. The correction corroborates a supported holder label against the pictured print and keeps the result to identification. A masked-label check withheld identification. A regular raw-card reply preserved its price behavior. A phone-width browser displayed the verified reference after refresh. The result is specific to the supported label format and sampled photographs.
+
+## Use the printed collector number when artwork overlaps
+
+A promotional print and its reprint shared enough artwork to leave visual ranking close. The printed collector number, holder text and aligned reference resolved the submitted photo. The output now shows completed marketplace sales for the verified grade or raw printing. The validation used two Japanese graded photos and English graded and raw photos. A phone-width browser still showed all six sale columns and the reference image after refresh. The sampled holder formats and market records define the limits of the result.
