@@ -4154,3 +4154,7 @@ An independently read promotional number resolved a close match to a different p
 ### Measuring the experience of a long-context trial
 
 A trial showed how quickly a resident model can start a short reply and how differently it behaves on a nearly full context. The evaluation measured both delays separately and ended without a rollout.
+
+### Recovering local inference after a guard exit
+
+A local model stopped after crossing a memory guard. Recovery verified the old execution had closed, checked the deployment boundaries, and demonstrated a correct reply through the application's original route.

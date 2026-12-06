@@ -15,3 +15,7 @@ The reusable lesson is to preserve precise, bounded evidence before attempting a
 ## When generated tokens and visible replies diverge
 
 A synthetic long-context check recovered three planted strings after an initial wait of nearly two minutes. A separate concurrent test generated tokens for every request, yet used each test budget before producing a visible reply. A short request in the mixed test finished while the longer reply was still generating. These measurements recorded retrieval, time to visible output, and request overlap independently.
+
+## Verifying recovery after a guarded shutdown
+
+A gateway error persisted after a local resource guard closed the inference backend. The recovery compared evidence from the old execution with the response from the restarted one. Separate boundary tests covered cold admission and the running reserve. A real generated reply through the usual route established recovery. The historical source of memory pressure remained unknown.
