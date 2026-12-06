@@ -1,5 +1,10 @@
 # Engineering journey
 
+## 2026-12-06 — Use visible print evidence before asking for a retake
+
+A clear-photo refusal led to a second experiment with aligned catalog regions and negative controls. [What changed and what it qualified](RAW-PHOTO-DECISION-EVIDENCE.md#recognizing-when-the-first-photo-is-sufficient).
+
+
 ## 2026-12-06 — Confirm the print when a photograph is ambiguous
 
 A local photo trial separated retrieval, exact confirmation, and pricing. It also removed the right reference in paired tests to measure whether the system would refrain from choosing. [Design and test limits](RAW-PHOTO-DECISION-EVIDENCE.md).
