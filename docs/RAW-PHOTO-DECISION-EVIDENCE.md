@@ -25,3 +25,8 @@ The trial separated three questions. Can the system find the right artwork, can 
 ## Verifying more than the artwork
 
 A third training trial added variation in foil reflections and tested the complete Japanese reference gallery. Strong visual rank still left some photos without an independently corroborated collector number or Japanese text. Reading targeted print regions and comparing readable rules text recovered additional exact decisions on a development replay. The revised rule still awaits a fresh photo cohort.
+
+
+## The label can supply separate print evidence
+
+A submitted photograph showed a legible holder label while an overlay obscured part of the card footer. The earlier workflow found the artwork but requested a retake after reading the number incorrectly. The correction corroborates a supported holder label against the pictured print and keeps the result to identification. A masked-label check withheld identification. A regular raw-card reply preserved its price behavior. A phone-width browser displayed the verified reference after refresh. The result is specific to the supported label format and sampled photographs.

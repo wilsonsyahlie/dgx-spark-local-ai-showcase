@@ -4135,3 +4135,8 @@ Independent camera photos tested exact printing confirmation and refusal when ev
 A separate Japanese card experiment measured how retrieval learned on scans transferred to real photos. Real reprints and graded examples exposed where ranking needed independent evidence. [Training findings](RAW-PHOTO-DECISION-EVIDENCE.md#training-on-a-second-card-catalog).
 
 The follow-on trial compared a trained encoder with basic image matching before using geometric and text evidence for an exact decision. [Verification findings](RAW-PHOTO-DECISION-EVIDENCE.md#verifying-more-than-the-artwork).
+
+
+## 2026-12-06 — Check the original attachment before requesting a retake
+
+A clear holder label was available in the uploaded image even though the number on the card itself was obscured. Matching the label to separately verified artwork resolved that photo. A masked version still withheld. [Verification notes](RAW-PHOTO-DECISION-EVIDENCE.md#the-label-can-supply-separate-print-evidence).
