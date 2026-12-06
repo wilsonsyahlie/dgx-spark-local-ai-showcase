@@ -4144,3 +4144,5 @@ A clear holder label was available in the uploaded image even though the number 
 ## 2026-12-06 — Attach exact-print evidence to completed sales
 
 An independently read promotional number resolved a close match to a different printing. Four real-photo checks paired exact artwork with grade-matched sale evidence, with a separate narrow-browser rendering check. [Case notes](RAW-PHOTO-DECISION-EVIDENCE.md#use-the-printed-collector-number-when-artwork-overlaps).
+
+- Traced missing completed sales on clear grading labels to the association check. Verified short set-code agreement against the pictured card and replayed the earlier failures through the client.

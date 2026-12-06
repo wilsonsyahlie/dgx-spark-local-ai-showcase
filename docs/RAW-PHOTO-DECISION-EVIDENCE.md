@@ -34,3 +34,7 @@ A submitted photograph showed a legible holder label while an overlay obscured p
 ## Use the printed collector number when artwork overlaps
 
 A promotional print and its reprint shared enough artwork to leave visual ranking close. The printed collector number, holder text and aligned reference resolved the submitted photo. The output now shows completed marketplace sales for the verified grade or raw printing. The validation used two Japanese graded photos and English graded and raw photos. A phone-width browser still showed all six sale columns and the reference image after refresh. The sampled holder formats and market records define the limits of the result.
+
+### The label was legible
+
+A photo showed a readable grade, yet the comparison table was empty. An archived replay traced the missing rows to the check that associates a label with the pictured card. Some labels use a short set code. The updated reader accepts that evidence when the card independently confirms the same set and collector number. The test set included unrelated and conflicting labels, prior failures, and an ungraded example.
