@@ -21,3 +21,7 @@ The release check used 244 independently labeled photographs of distinct raw car
 A follow-on experiment tested Japanese One Piece cards. Simulated photo distortion improved retrieval on publisher imagery. Real photos exposed remaining weaknesses, including reflective foil and reprints that share an illustration. A second training pass and geometric verification improved the development ranking.
 
 The trial separated three questions. Can the system find the right artwork, can it verify the exact printing, and does the photo meet the scope of one raw Japanese card? A visually strong match to a graded card showed why a separate scope check is necessary. The results were kept as a training milestone pending a larger camera evaluation.
+
+## Verifying more than the artwork
+
+A third training trial added variation in foil reflections and tested the complete Japanese reference gallery. Strong visual rank still left some photos without an independently corroborated collector number or Japanese text. Reading targeted print regions and comparing readable rules text recovered additional exact decisions on a development replay. The revised rule still awaits a fresh photo cohort.

@@ -4133,3 +4133,5 @@ Independent camera photos tested exact printing confirmation and refusal when ev
 ## 2026-12-06 — Learning from a second raw-card catalog
 
 A separate Japanese card experiment measured how retrieval learned on scans transferred to real photos. Real reprints and graded examples exposed where ranking needed independent evidence. [Training findings](RAW-PHOTO-DECISION-EVIDENCE.md#training-on-a-second-card-catalog).
+
+The follow-on trial compared a trained encoder with basic image matching before using geometric and text evidence for an exact decision. [Verification findings](RAW-PHOTO-DECISION-EVIDENCE.md#verifying-more-than-the-artwork).
