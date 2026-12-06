@@ -38,3 +38,7 @@ A promotional print and its reprint shared enough artwork to leave visual rankin
 ### The label was legible
 
 A photo showed a readable grade, yet the comparison table was empty. An archived replay traced the missing rows to the check that associates a label with the pictured card. Some labels use a short set code. The updated reader accepts that evidence when the card independently confirms the same set and collector number. The test set included unrelated and conflicting labels, prior failures, and an ungraded example.
+
+### Read the holder first
+
+A readable label used a shorter subject name than the catalog, and a mask clipped part of the grade numeral. The replacement reads the grade area separately and resolves the set and collector number against the catalog. It treats an abbreviated subject as ordinary label text whenever the printed identifiers uniquely resolve the card. Regression coverage includes previously reported photos and labels with conflicting fields.
