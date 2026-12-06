@@ -15,3 +15,9 @@ Review of the pilot exposed an unnecessary retake on a photo whose edition mark 
 Repeated local training trials compared more reads against the cost of new confident mistakes. A safe release required visible agreement in the regions that identify a printing, including when light reflects from a foil card.
 
 The release check used 244 independently labeled photographs of distinct raw card prints, including 213 foil, angled or sleeved photos. It confirmed 117 of 130 English and 110 of 114 Japanese prints with zero wrong confirmations. All 51 negative cases withheld a definitive identity and price. Cases with the actual candidate removed were counted as derived controls. Shared artwork across separate printings remains a reason to check the printed fields. A native browser check confirmed that the visible catalog image and dated quote appeared together. These measurements cover a single raw card and the sampled photographic conditions. Card condition, authenticity and accuracy across all show settings were outside the evaluation.
+
+## Training on a second card catalog
+
+A follow-on experiment tested Japanese One Piece cards. Simulated photo distortion improved retrieval on publisher imagery. Real photos exposed remaining weaknesses, including reflective foil and reprints that share an illustration. A second training pass and geometric verification improved the development ranking.
+
+The trial separated three questions. Can the system find the right artwork, can it verify the exact printing, and does the photo meet the scope of one raw Japanese card? A visually strong match to a graded card showed why a separate scope check is necessary. The results were kept as a training milestone pending a larger camera evaluation.

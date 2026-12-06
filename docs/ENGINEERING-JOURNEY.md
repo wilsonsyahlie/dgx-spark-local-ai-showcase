@@ -4129,3 +4129,7 @@ A supervised coding server now outlives terminal clients while preserving phone 
 ## 2026-12-06 — Raw card recognition under realistic lighting
 
 Independent camera photos tested exact printing confirmation and refusal when evidence was missing. [Evidence and limits](RAW-PHOTO-DECISION-EVIDENCE.md#production-evidence-from-photographed-cards).
+
+## 2026-12-06 — Learning from a second raw-card catalog
+
+A separate Japanese card experiment measured how retrieval learned on scans transferred to real photos. Real reprints and graded examples exposed where ranking needed independent evidence. [Training findings](RAW-PHOTO-DECISION-EVIDENCE.md#training-on-a-second-card-catalog).
