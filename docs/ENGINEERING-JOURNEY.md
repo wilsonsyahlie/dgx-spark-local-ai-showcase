@@ -4150,3 +4150,7 @@ An independently read promotional number resolved a close match to a different p
 - Simplified identification of graded photos by using the holder's set and collector number, then requesting completed sales for the grade read from that label.
 
 - Replaced an irrelevant retake prompt with an explanation when a readable slab label fell outside pricing coverage.
+
+### Measuring the experience of a long-context trial
+
+A trial showed how quickly a resident model can start a short reply and how differently it behaves on a nearly full context. The evaluation measured both delays separately and ended without a rollout.

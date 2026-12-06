@@ -11,3 +11,7 @@ Focused controls covered stream failures, malformed data, hostile fields, exact 
 This established observability and a safe success path. The canary did not fail naturally, the ordinary supervisor dispatch chain and physical phone were not retested, and browser responses were fixtures. Final phone task errors show classifications; existing per-step progress remains generic. Earlier failed experiments remain negative. No measured performance or success-rate gain is claimed.
 
 The reusable lesson is to preserve precise, bounded evidence before attempting a larger capability improvement. Runtime qualification and historical experiment provenance need separate bindings, and successful cleanup requires its own proof.
+
+## When generated tokens and visible replies diverge
+
+A synthetic long-context check recovered three planted strings after an initial wait of nearly two minutes. A separate concurrent test generated tokens for every request, yet used each test budget before producing a visible reply. A short request in the mixed test finished while the longer reply was still generating. These measurements recorded retrieval, time to visible output, and request overlap independently.
