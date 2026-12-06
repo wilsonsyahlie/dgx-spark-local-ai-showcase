@@ -9,3 +9,9 @@ The experiment also separated print identity from a market quote. A source-linke
 ## Recognizing when the first photo is sufficient
 
 Review of the pilot exposed an unnecessary retake on a photo whose edition mark was already visible. Strong, aligned reference evidence can settle a print when it covers the regions that distinguish it. Conversely, agreement across the artwork alone is insufficient if the decisive part of the photograph is covered. The revised experiment qualified both the original false refusal and controls that removed the correct candidate or hid the footer. Those checks remain narrower than real card-show coverage.
+
+## Production evidence from photographed cards
+
+Repeated local training trials compared more reads against the cost of new confident mistakes. A safe release required visible agreement in the regions that identify a printing, including when light reflects from a foil card.
+
+The release check used 244 independently labeled photographs of distinct raw card prints, including 213 foil, angled or sleeved photos. It confirmed 117 of 130 English and 110 of 114 Japanese prints with zero wrong confirmations. All 51 negative cases withheld a definitive identity and price. Cases with the actual candidate removed were counted as derived controls. Shared artwork across separate printings remains a reason to check the printed fields. A native browser check confirmed that the visible catalog image and dated quote appeared together. These measurements cover a single raw card and the sampled photographic conditions. Card condition, authenticity and accuracy across all show settings were outside the evaluation.

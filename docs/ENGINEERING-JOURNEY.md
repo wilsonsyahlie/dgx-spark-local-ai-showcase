@@ -4125,3 +4125,7 @@ A phone companion now reaches the same private coding server; its existing SSH l
 ## 2026-12-05 — Independent background execution ownership
 
 A supervised coding server now outlives terminal clients while preserving phone pairing and conversation history. [Correction and evidence](case-studies/persistent-owner-handover.md).
+
+## 2026-12-06 — Raw card recognition under realistic lighting
+
+Independent camera photos tested exact printing confirmation and refusal when evidence was missing. [Evidence and limits](RAW-PHOTO-DECISION-EVIDENCE.md#production-evidence-from-photographed-cards).
