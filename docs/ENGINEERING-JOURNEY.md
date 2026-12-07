@@ -4158,3 +4158,7 @@ A trial showed how quickly a resident model can start a short reply and how diff
 ### Recovering local inference after a guard exit
 
 A local model stopped after crossing a memory guard. Recovery verified the old execution had closed, checked the deployment boundaries, and demonstrated a correct reply through the application's original route.
+
+### A successful scanner test did not prove the chat could use it
+
+The scanner could recognize a card when invoked directly, but a real chat upload exposed a missing handoff and a tool that could not start from its own runtime. The repair linked recognition to the current message and checked both the tool invocation and the visible reply on the original photo. A follow-up without a photo tested that an earlier attachment could not silently supply the answer.
