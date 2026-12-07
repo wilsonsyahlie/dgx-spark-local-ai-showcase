@@ -4162,3 +4162,7 @@ A local model stopped after crossing a memory guard. Recovery verified the old e
 ### A successful scanner test did not prove the chat could use it
 
 The scanner could recognize a card when invoked directly, but a real chat upload exposed a missing handoff and a tool that could not start from its own runtime. The repair linked recognition to the current message and checked both the tool invocation and the visible reply on the original photo. A follow-up without a photo tested that an earlier attachment could not silently supply the answer.
+
+### Testing a photo feature across conversation boundaries
+
+A photo feature accidentally answered ordinary chats in a shared workspace. Recovery verified that normal text replies resumed, then limited the feature to the intended conversation. Testing covered an image-only message where recognition belonged and an ordinary text message elsewhere, both through the application.
