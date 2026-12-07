@@ -25,3 +25,7 @@ A gateway error persisted after a local resource guard closed the inference back
 Two runtimes received the same short prompts and a nearly full input. The alternate produced some short answers faster and returned every marker for the long input, but it took longer to show the first word on that request. One coding request failed during generation. Recording that failure alongside the speed results supported the decision to leave the experiment out of production.
 
 A later cleanup verified that no live process depended on the trial artifacts. The model payload was removed after checking shared file references, and the saved performance evidence remained readable.
+
+### Compare the same input and record cache reuse
+
+A long-context trial compared two engines on one identical synthetic retrieval prompt. Both returned the expected markers. The candidate took 147 seconds to start on the cold input versus 103 seconds for the incumbent. A cached continuation crossed half a million prompt tokens and started in about four seconds. Record measured input length, cache reuse, time to first visible output and answer correctness together. A 31-token reply gives too little evidence for a general decoding-speed conclusion.

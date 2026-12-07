@@ -4174,3 +4174,7 @@ A smaller export matched the two-request concurrency needed for a comparison. It
 ### Releasing a completed trial's storage
 
 Verified the alternate runtime had stopped and checked shared file references before removing its model payload. The benchmark results remained available and the primary responded after cleanup.
+
+### When a half-million-token follow-up feels fast
+
+An isolated candidate returned the expected markers from a half-million-token prompt. It took about 44 seconds longer to start answering the identical cold prompt than the incumbent. On a longer follow-up that reused 98% of its prompt from cache, it started answering in about four seconds. The faster follow-up shows how much a reused prefix can change the experience. The incumbent remained selected.
