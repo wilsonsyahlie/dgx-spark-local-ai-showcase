@@ -4182,3 +4182,7 @@ An isolated candidate returned the expected markers from a half-million-token pr
 ### Giving the coding chat an image tool
 
 Added a project-scoped tool that sends a prompt to a local image renderer and returns the generated file. Building the renderer was a one-time step. The first meaningful integration check used the chat tool to request an image and verified that the returned file was a valid image. The renderer released its allocation when the request finished. The primary assistant remained available throughout the rollout.
+
+### Qualifying a faster image preset from the browser
+
+Ran a publisher's eight-step image graph on a compatible side-by-side runtime. The exported adapter node skipped slices of a fused weight in the quantized checkpoint. The documented model-only loader attached all mapped parameters, and a new browser submission finished all eight steps and returned a valid image. An isolated restart preserved the workflow and output, while the original services kept their existing process identities. Checking the actual adapter-load log prevented treating an image from the partial first run as proof.
