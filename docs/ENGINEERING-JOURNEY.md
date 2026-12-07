@@ -4170,3 +4170,7 @@ A photo feature accidentally answered ordinary chats in a shared workspace. Reco
 ### Narrowing a model benchmark to the requested workload
 
 A smaller export matched the two-request concurrency needed for a comparison. It reached a usable server after the full-capacity build progressed slowly. The comparison measured short replies, request overlap, synthetic vision and time to first output on a long input.
+
+### Releasing a completed trial's storage
+
+Verified the alternate runtime had stopped and checked shared file references before removing its model payload. The benchmark results remained available and the primary responded after cleanup.

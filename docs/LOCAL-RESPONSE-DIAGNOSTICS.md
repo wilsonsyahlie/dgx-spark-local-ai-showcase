@@ -23,3 +23,5 @@ A gateway error persisted after a local resource guard closed the inference back
 ## A matched test can show different results for decode and prefill
 
 Two runtimes received the same short prompts and a nearly full input. The alternate produced some short answers faster and returned every marker for the long input, but it took longer to show the first word on that request. One coding request failed during generation. Recording that failure alongside the speed results supported the decision to leave the experiment out of production.
+
+A later cleanup verified that no live process depended on the trial artifacts. The model payload was removed after checking shared file references, and the saved performance evidence remained readable.
