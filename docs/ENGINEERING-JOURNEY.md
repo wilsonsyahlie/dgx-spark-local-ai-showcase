@@ -4178,3 +4178,7 @@ Verified the alternate runtime had stopped and checked shared file references be
 ### When a half-million-token follow-up feels fast
 
 An isolated candidate returned the expected markers from a half-million-token prompt. It took about 44 seconds longer to start answering the identical cold prompt than the incumbent. On a longer follow-up that reused 98% of its prompt from cache, it started answering in about four seconds. The faster follow-up shows how much a reused prefix can change the experience. The incumbent remained selected.
+
+### Giving the coding chat an image tool
+
+Added a project-scoped tool that sends a prompt to a local image renderer and returns the generated file. Building the renderer was a one-time step. The first meaningful integration check used the chat tool to request an image and verified that the returned file was a valid image. The renderer released its allocation when the request finished. The primary assistant remained available throughout the rollout.
