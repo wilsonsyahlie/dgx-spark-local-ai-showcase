@@ -4166,3 +4166,7 @@ The scanner could recognize a card when invoked directly, but a real chat upload
 ### Testing a photo feature across conversation boundaries
 
 A photo feature accidentally answered ordinary chats in a shared workspace. Recovery verified that normal text replies resumed, then limited the feature to the intended conversation. Testing covered an image-only message where recognition belonged and an ordinary text message elsewhere, both through the application.
+
+### Narrowing a model benchmark to the requested workload
+
+A smaller export matched the two-request concurrency needed for a comparison. It reached a usable server after the full-capacity build progressed slowly. The comparison measured short replies, request overlap, synthetic vision and time to first output on a long input.

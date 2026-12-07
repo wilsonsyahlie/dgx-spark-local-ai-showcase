@@ -19,3 +19,7 @@ A synthetic long-context check recovered three planted strings after an initial 
 ## Verifying recovery after a guarded shutdown
 
 A gateway error persisted after a local resource guard closed the inference backend. The recovery compared evidence from the old execution with the response from the restarted one. Separate boundary tests covered cold admission and the running reserve. A real generated reply through the usual route established recovery. The historical source of memory pressure remained unknown.
+
+## A matched test can show different results for decode and prefill
+
+Two runtimes received the same short prompts and a nearly full input. The alternate produced some short answers faster and returned every marker for the long input, but it took longer to show the first word on that request. One coding request failed during generation. Recording that failure alongside the speed results supported the decision to leave the experiment out of production.
