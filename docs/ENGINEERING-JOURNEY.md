@@ -4205,3 +4205,8 @@ Replaced an unconditional combat-area fallback with ammunition-aware farming and
 Separated browser availability from manual automation intent, verified no-view automatic recovery after a real service restart, and confirmed a natural hunt. A later seasonal golem workflow revealed a decorated-label mismatch and unbounded preflight retries. Typed destination checks and durable unchanged-state holds address those measured causes. Earlier stopped-on-full-restart policy is superseded; manual Stop and explicit Close retain authority.
 
 See [the case study](CASE-STUDIES.md#preserve-intent-across-restarts-and-bound-failed-ui-checks) and [qualification](VERIFICATION.md#restart-intent-and-seasonal-dialog-qualification).
+
+
+## 2026-12-09 — Separate programme identity from byte continuity
+
+A recovery imported a mislabeled programme despite successful integrity checks. Scoped reversible containment and actual closed-file title/scene checks recovered a verified subset; complete-series recovery remains open. See [the evidence-boundary retrospective](PROGRAMME-IDENTITY-RECOVERY.md).
