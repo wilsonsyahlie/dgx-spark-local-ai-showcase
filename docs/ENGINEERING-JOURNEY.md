@@ -4186,3 +4186,10 @@ Added a project-scoped tool that sends a prompt to a local image renderer and re
 ### Qualifying a faster image preset from the browser
 
 Ran a publisher's eight-step image graph on a compatible side-by-side runtime. The exported adapter node skipped slices of a fused weight in the quantized checkpoint. The documented model-only loader attached all mapped parameters, and a new browser submission finished all eight steps and returned a valid image. An isolated restart preserved the workflow and output, while the original services kept their existing process identities. Checking the actual adapter-load log prevented treating an image from the partial first run as proof.
+
+
+## 2026-12-09 — Add a shared seasonal progression panel
+
+Added manual, companion-only and progression controls across changing event locations. Decisions use current eligibility and owned supplies, with explicit reasons and durable no-replay handling. Real integration caught request-metadata and content-policy gaps beyond the fixtures. Deployed saves, responsive layout, travel and free control changes passed; a complete natural return cycle remains pending independent observation.
+
+See [the shared seasonal controller study](CASE-STUDIES.md#one-seasonal-controller-across-changing-locations) and [qualification boundaries](VERIFICATION.md#seasonal-control-and-evidence-boundaries).

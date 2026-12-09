@@ -1754,3 +1754,14 @@ one; fresh composites and hashes are preserved for whenever the hardware frees u
 ## Persistent owner handover
 
 [Background ownership with retained phone pairing](case-studies/persistent-owner-handover.md).
+
+
+## One seasonal controller across changing locations
+
+A user wanted seasonal progression and continuously working companions, with controls inside an existing game dashboard. Community guides mixed current rules, historical calculators and conditional examples. The implementation first inspected current first-party views and observed each available environment, then kept shared event policy separate from location registration and ordinary hunting.
+
+Three explicit modes distinguish manual control, companion management alone and event progression. Visible reasons explain claims, eligible upgrades, launches, inventory deficits and travel. Owned-resource limits, separate destination choices and optional decorations are saved with revision checks. Early paid recalls and shop purchases remain manual. Existing manual-input leases, daily quiet time and decision-only reporting remain independent.
+
+A durable intent precedes input. Exact typed acknowledgement and stable current effect are checked separately, and an interrupted action is held instead of replayed. Real integration exposed two fixture gaps: normal global request metadata was missing from the matcher, and an inline stylesheet was blocked by the deployed content policy. The narrow fixes retained action validation and moved styles to an ordinary same-origin asset without loosening browser policy.
+
+Local policy, native-handler, relay and interface checks passed. Deployed saves, pauses, reloads, stale-save refusal and responsive computed layout passed; real travel and free control changes were observed. A complete natural companion return and relaunch had not yet occurred, so a bounded read-only observer records that later outcome without forcing activity.

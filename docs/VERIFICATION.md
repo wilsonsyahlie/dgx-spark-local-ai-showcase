@@ -2559,3 +2559,14 @@ The original third-read denial was reproduced before repair. Fifteen focused che
 ## 2026-12-04 — Customized harness migration
 
 Thirty-eight control assertions and retained acceptance/deadline checks passed. Copied-state preset activation and live desktop/phone load, reload, WebSocket and layout checks passed; the owner confirmed the corrected UI. The first activation and authentication mismatch remain recorded. Full coding quality, maximum-context behavior, history rollback, external delivery and endurance were not certified. [Record](case-studies/custom-harness-version-migration.md).
+
+
+## Seasonal control and evidence boundaries
+
+Qualification covered deterministic resource rules, mode boundaries, current first-party action handlers, durable interrupted intent, strict front-door relay validation and interface lifecycle behavior. Tests distinguish completed companions from early-return controls, use server eligibility and owned stock, preserve unrelated equipment, reject stale account or document state, and retain uncertainty after a lost response. The full natural return cycle remains a separate proof requirement.
+
+Actual integration caught an incorrect quest-object assumption, optional-field serialization differences and a mode rule that could change fuel when only companion management was selected. A real successful-looking control change still lacked a recognized receipt because normal request metadata was excluded; a targeted reproduction failed before the narrow fix, then matched acknowledgement and stable effect passed live. Success status alone was never treated as proof.
+
+The deployed content policy also revealed that a local responsive fixture was insufficient: it allowed inline styles that the real host blocked. A same-origin stylesheet fixed the layout, and actual computed columns and overflow were checked at desktop and phone widths. The browser harness used authenticated real HTTP for the installed controls; its video stream was not qualified. The owned game display was checked separately.
+
+Idle activation retained source preimages, a compared cold profile backup, authentication, settings and existing paid histories. Exact installed source and process views were checked, and prior running intent restored. No forced hunt, early recall or external test notification was used. A bounded read-only observer records natural counters and actual claim/relaunch receipts; unobserved game phases and future notification delivery remain explicitly untested.
