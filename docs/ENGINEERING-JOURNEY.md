@@ -4215,3 +4215,8 @@ A recovery imported a mislabeled programme despite successful integrity checks. 
 ### Programme recovery follow-up
 
 The requested file/player inventory was subsequently verified complete, including fresh source-to-installed checksums and settled caption defaults. Missing upstream episode links still hold the catalogue badge. See [the follow-up and retained limits](PROGRAMME-IDENTITY-RECOVERY.md#follow-up-complete-file-and-player-recovery-separate-metadata-limit).
+
+
+## 2026-12-10 — Make usage and cost comparisons traceable
+
+A usage dashboard replaced one blended estimate with three independent price comparisons. It also added recorded usage from a second device using aggregate counts. Comparing each rate against the same totals exposed the effect of reference pricing, while per-source coverage showed where measurements could be incomplete. Verification compared retained usage against the live dashboard and exercised period changes, recovery and narrow layouts.
