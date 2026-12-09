@@ -4198,3 +4198,10 @@ See [the shared seasonal controller study](CASE-STUDIES.md#one-seasonal-controll
 ## 2026-12-09 — Correct an empty-ammunition fallback
 
 Replaced an unconditional combat-area fallback with ammunition-aware farming and recovery. The captured predecessor failed; fifty-six retained/new checks passed. Actual automatic departure and dashboard explanation were verified, while the natural replenishment return remains pending. Added a permanent project regression suite and an explicit prevention rule.
+
+
+## 2026-12-09 — Preserve restart intent and stop failed-dialog loops
+
+Separated browser availability from manual automation intent, verified no-view automatic recovery after a real service restart, and confirmed a natural hunt. A later seasonal golem workflow revealed a decorated-label mismatch and unbounded preflight retries. Typed destination checks and durable unchanged-state holds address those measured causes. Earlier stopped-on-full-restart policy is superseded; manual Stop and explicit Close retain authority.
+
+See [the case study](CASE-STUDIES.md#preserve-intent-across-restarts-and-bound-failed-ui-checks) and [qualification](VERIFICATION.md#restart-intent-and-seasonal-dialog-qualification).
