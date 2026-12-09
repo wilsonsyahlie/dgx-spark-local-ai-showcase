@@ -4193,3 +4193,8 @@ Ran a publisher's eight-step image graph on a compatible side-by-side runtime. T
 Added manual, companion-only and progression controls across changing event locations. Decisions use current eligibility and owned supplies, with explicit reasons and durable no-replay handling. Real integration caught request-metadata and content-policy gaps beyond the fixtures. Deployed saves, responsive layout, travel and free control changes passed; a complete natural return cycle remains pending independent observation.
 
 See [the shared seasonal controller study](CASE-STUDIES.md#one-seasonal-controller-across-changing-locations) and [qualification boundaries](VERIFICATION.md#seasonal-control-and-evidence-boundaries).
+
+
+## 2026-12-09 — Correct an empty-ammunition fallback
+
+Replaced an unconditional combat-area fallback with ammunition-aware farming and recovery. The captured predecessor failed; fifty-six retained/new checks passed. Actual automatic departure and dashboard explanation were verified, while the natural replenishment return remains pending. Added a permanent project regression suite and an explicit prevention rule.

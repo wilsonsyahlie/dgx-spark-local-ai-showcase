@@ -1765,3 +1765,10 @@ Three explicit modes distinguish manual control, companion management alone and 
 A durable intent precedes input. Exact typed acknowledgement and stable current effect are checked separately, and an interrupted action is held instead of replayed. Real integration exposed two fixture gaps: normal global request metadata was missing from the matcher, and an inline stylesheet was blocked by the deployed content policy. The narrow fixes retained action validation and moved styles to an ordinary same-origin asset without loosening browser policy.
 
 Local policy, native-handler, relay and interface checks passed. Deployed saves, pauses, reloads, stale-save refusal and responsive computed layout passed; real travel and free control changes were observed. A complete natural companion return and relaunch had not yet occurred, so a bounded read-only observer records that later outcome without forcing activity.
+
+
+## An unrelated reserve is not proof of ammunition
+
+A seasonal controller had enough launch parts and therefore selected its fallback combat area, even when the separate ammunition supply was empty. The owner caught that idle progression state. The corrected destination rule checks ammunition after existing supply and exposed-boss priorities, farms another useful resource when empty, and reevaluates fresh stock before returning. Its visible reason now explains the missing ammunition.
+
+The exact captured state fails against the predecessor and passes against the correction. Permanent project tests cover empty and replenished stock, no travel oscillation as another resource increases, boss and launch-supply exceptions, alternate-area ammunition and independent manual modes. A live idle activation verified automatic departure to the farming area and retained prior running intent; the future replenishment return remains fixture-qualified until naturally observed.

@@ -2573,3 +2573,10 @@ Idle activation retained source preimages, a compared cold profile backup, authe
 
 
 The first unforced natural hunt subsequently advanced companion counters and the active resource-consuming control. Newly earned owned stock enabled an eligible companion upgrade, with durable intent, matched acknowledgement and the expected later stock deduction observed. This supersedes the live-upgrade limit only; a complete companion return and relaunch and the locked later area remain unobserved.
+
+
+## Ammunition-aware destination regression
+
+Forty-nine retained and new policy/runtime cases and seven self-contained project regressions passed. The predecessor demonstrably waited in an empty-ammunition combat area; the corrected actor traveled away through the normal interface. Actual authenticated dashboard status and reason were verified on desktop and phone widths, with running intent, authentication, settings and existing paid histories retained after an application-only idle restart.
+
+No forced hunt, purchase, early recall, test notification or weakening of action guards was used. Resource replenishment recovery is tested in fixtures; a natural return after replenishment is still unobserved. Future destination edits must run the empty-stock, positive-stock, priority-exception and no-loop regressions.
