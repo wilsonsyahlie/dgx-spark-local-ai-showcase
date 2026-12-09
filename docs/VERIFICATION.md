@@ -2592,3 +2592,8 @@ Seasonal display decoration reproduced the predecessor's rejected destination gu
 ## Programme identity recovery checkpoint
 
 Wrong-programme negative evidence, preserved checksums, closed-file title/reference comparison, selected embedded captions and independent live library/player readbacks support a corrected subset. Complete-series availability and full human playback/subtitle synchronization remain unverified. See [the recovery limits](PROGRAMME-IDENTITY-RECOVERY.md).
+
+
+### Programme recovery follow-up qualification
+
+Complete file/player inventory, one playable part per episode, fresh whole-file source/install checksums, duration/frame-count coverage and caption-default readbacks passed. Alternative streams passed full offline decoding and continuity checks; the publisher group did not receive full offline decoding. The negative and positive body fixtures, retained OCR disagreements and actual-frame/reference checks remain distinct from human viewing. Upstream identity status, complete playback/translation/subtitle synchronization remain unverified. [Evidence boundaries](PROGRAMME-IDENTITY-RECOVERY.md#follow-up-complete-file-and-player-recovery-separate-metadata-limit).

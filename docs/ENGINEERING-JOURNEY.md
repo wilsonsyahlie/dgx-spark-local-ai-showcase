@@ -4210,3 +4210,8 @@ See [the case study](CASE-STUDIES.md#preserve-intent-across-restarts-and-bound-f
 ## 2026-12-09 — Separate programme identity from byte continuity
 
 A recovery imported a mislabeled programme despite successful integrity checks. Scoped reversible containment and actual closed-file title/scene checks recovered a verified subset; complete-series recovery remains open. See [the evidence-boundary retrospective](PROGRAMME-IDENTITY-RECOVERY.md).
+
+
+### Programme recovery follow-up
+
+The requested file/player inventory was subsequently verified complete, including fresh source-to-installed checksums and settled caption defaults. Missing upstream episode links still hold the catalogue badge. See [the follow-up and retained limits](PROGRAMME-IDENTITY-RECOVERY.md#follow-up-complete-file-and-player-recovery-separate-metadata-limit).

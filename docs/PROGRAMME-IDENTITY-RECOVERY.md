@@ -21,3 +21,14 @@ A corrected subset was verified in the library and player, including selected em
 Later candidates remained subject to availability, closed-file integrity and actual programme checks. A transport-corruption warning was retained rather than ignored as a successful download. Full human playback and subtitle synchronization were not verified. No global retry engine or provider identity fabrication was introduced.
 
 The prevention rule is to test semantic identity and byte continuity separately. A filename, catalogue entry, duration, checksum or successful import cannot substitute for evidence from the actual programme. An owner's playback correction takes precedence over earlier technical confidence.
+
+
+## Follow-up: complete file and player recovery, separate metadata limit
+
+The complete requested set was later verified in the application and player. Every installed copy matched its qualified closed source by fresh whole-file checksum, with one playable part per episode and duration/frame-count coverage checks. Alternative streams also passed strict full offline decoding and packet-timestamp continuity checks before their actual title and episode cards qualified an import. The trusted publisher group did not receive full offline decoding.
+
+Caption defaults were checked after scanning and a settling interval. Qualified source-paired caption tracks were selected; copies with accepted burned-in dialogue captions used those while unqualified external timing remained explicitly unverified. A zero-byte stalled fallback was detached from application tracking while its paused transfer record and files were retained. No recurring repair job was added.
+
+A controller interruption was reconciled from durable action records and fresh application state. Only the missing closed-file qualification/import step resumed; previous transfers and unknown writes were not replayed. The interruption's actor was not established.
+
+The catalogue's identity-based availability badge remained unresolved because upstream episode links were missing, despite complete file/player presence. That limit was reported separately without manufactured completion metadata or a broad settings change. Full human playback, translation accuracy, complete subtitle synchronization and permanent upstream metadata correction remain unverified.

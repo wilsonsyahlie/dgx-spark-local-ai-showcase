@@ -1781,3 +1781,8 @@ An unrelated application installation triggered a system service restart and exp
 A natural seasonal workflow then exposed a separate boundary: an installed extension decorated a displayed destination with a count. Exact display-text comparison rejected a valid destination, and the retry loop repeatedly opened its dialog. The action guard now uses the first-party typed destination identity while retaining resource, account, document, slot and receipt checks. An unchanged failed preparation is held durably rather than reopening on every poll; uncertain dispatched input remains separately protected from replay.
 
 The first corrected live launch also exposed a stale global quest cache. The first-party region view had already rendered the successful launch while the global cache still said idle. Reading the current region getter with matching environment identity made acknowledgement reflect the displayed game. The existing unknown action was positively reconciled without clearing or replaying it; subsequent launches completed normally.
+
+
+## Separate programme identity from import integrity
+
+A mislabeled source passed technical import checks until owner playback exposed a different programme. Reversible containment and actual closed-file title/content checks recovered the complete requested file/player set. Fresh byte identities and settled caption defaults supplied separate evidence; missing upstream episode links still held the catalogue badge. A controller interruption required intent-based reconciliation rather than replay. See [the retrospective and limits](PROGRAMME-IDENTITY-RECOVERY.md).
