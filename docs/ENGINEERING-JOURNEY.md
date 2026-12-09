@@ -4220,3 +4220,8 @@ The requested file/player inventory was subsequently verified complete, includin
 ## 2026-12-10 — Make usage and cost comparisons traceable
 
 A usage dashboard replaced one blended estimate with three independent price comparisons. It also added recorded usage from a second device using aggregate counts. Comparing each rate against the same totals exposed the effect of reference pricing, while per-source coverage showed where measurements could be incomplete. Verification compared retained usage against the live dashboard and exercised period changes, recovery and narrow layouts.
+
+
+### Track video and language workloads in their own units
+
+A video workload could be active while the dashboard's language usage was zero. The dashboard gained a live job count and a separate history view for recorded completed jobs and processing time. The live display was checked against an active workload and the text pricing math was verified independently.
