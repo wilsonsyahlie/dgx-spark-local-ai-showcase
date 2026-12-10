@@ -1793,3 +1793,6 @@ A mislabeled source passed technical import checks until owner playback exposed 
 The owner narrowed an automatic resource preference to one combat area. The previous smart rule also enabled that resource during productive gathering and crafting. The correction keeps the existing preference schema and supported save path, changes the visible automatic-mode description, and restricts enablement to productive cannon hunts in the chosen area. Existing reserve, exposed-boss, manual and quiet-time protections remain separate.
 
 The transition matters as much as the location test: resource use is turned off before automatic departure, including a parts-refill trip while ammunition remains. Enablement is evaluated only after the final destination is selected, preventing an off-before-travel/on-before-travel loop. Other event areas disable the resource before normal event actions. No new controller or background job was introduced.
+
+
+The first subsequent unforced hunt depleted ammunition. Live observations then showed resource use disabled in the combat area before automatic travel, followed by disabled resource use in the gathering area. This qualifies the departure branch naturally; a later return and enablement remain unobserved.

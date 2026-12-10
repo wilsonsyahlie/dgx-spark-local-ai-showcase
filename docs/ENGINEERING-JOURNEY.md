@@ -4232,3 +4232,8 @@ A video workload could be active while the dashboard's language usage was zero. 
 Narrowed an existing seasonal resource preference to the owner's chosen combat area, with off-before-departure ordering and retained reserve/manual/boss guards. Thirty-nine policy/runtime/browser checks and eight responsive UI checks passed. Activated the small source pair and saved the existing preference through the authenticated dashboard without changing the separate cannon choice.
 
 See [the resource-scope study](CASE-STUDIES.md#restrict-a-seasonal-resource-to-its-chosen-location) and [qualification](VERIFICATION.md#location-scoped-resource-policy-qualification).
+
+
+### Natural departure proof for the location-scoped resource rule
+
+The next unforced hunt depleted ammunition, after which the resource was observed off before automatic departure and off in the gathering area. This supersedes the earlier natural-departure limit while retaining the unobserved reentry limit.
