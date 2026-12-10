@@ -4225,3 +4225,10 @@ A usage dashboard replaced one blended estimate with three independent price com
 ### Track video and language workloads in their own units
 
 A video workload could be active while the dashboard's language usage was zero. The dashboard gained a live job count and a separate history view for recorded completed jobs and processing time. The live display was checked against an active workload and the text pricing math was verified independently.
+
+
+## 2026-12-10 — Scope automatic resource use to one event area
+
+Narrowed an existing seasonal resource preference to the owner's chosen combat area, with off-before-departure ordering and retained reserve/manual/boss guards. Thirty-nine policy/runtime/browser checks and eight responsive UI checks passed. Activated the small source pair and saved the existing preference through the authenticated dashboard without changing the separate cannon choice.
+
+See [the resource-scope study](CASE-STUDIES.md#restrict-a-seasonal-resource-to-its-chosen-location) and [qualification](VERIFICATION.md#location-scoped-resource-policy-qualification).

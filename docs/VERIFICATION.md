@@ -2597,3 +2597,10 @@ Wrong-programme negative evidence, preserved checksums, closed-file title/refere
 ### Programme recovery follow-up qualification
 
 Complete file/player inventory, one playable part per episode, fresh whole-file source/install checksums, duration/frame-count coverage and caption-default readbacks passed. Alternative streams passed full offline decoding and continuity checks; the publisher group did not receive full offline decoding. The negative and positive body fixtures, retained OCR disagreements and actual-frame/reference checks remain distinct from human viewing. Upstream identity status, complete playback/translation/subtitle synchronization remain unverified. [Evidence boundaries](PROGRAMME-IDENTITY-RECOVERY.md#follow-up-complete-file-and-player-recovery-separate-metadata-limit).
+
+
+## Location-scoped resource policy qualification
+
+Thirteen new policy cases cover enabled/disabled combat states, other event areas, gathering and crafting, supplied alternative combat travel, empty ammunition, reserve, exposed boss, manual modes and dialog or verification holds. The predecessor fails the new location/transition assertions. Thirty-nine focused retained and new winter checks pass, including permanent ammunition, uncertain-input retry and browser identity regressions. Eight UI cases pass, including the updated label and persisted selection, stale responses, duplicate saves, retry, refresh recovery and phone widths.
+
+An application-only idle activation used source preimages and hashes, a consistent authentication snapshot and a compared cold profile archive. Running horn intent, independent preferences and paid records were retained. The authenticated dashboard save and exact served UI bytes were verified. A first request omitted the required same-origin header and was rejected without mutation; the corrected request retained that boundary. The currently occupied combat area retains the enabled resource; subsequent natural departure is recorded separately from isolated transition tests. No forced hunt, resource-consuming test or external notification was used.

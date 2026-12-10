@@ -1786,3 +1786,10 @@ The first corrected live launch also exposed a stale global quest cache. The fir
 ## Separate programme identity from import integrity
 
 A mislabeled source passed technical import checks until owner playback exposed a different programme. Reversible containment and actual closed-file title/content checks recovered the complete requested file/player set. Fresh byte identities and settled caption defaults supplied separate evidence; missing upstream episode links still held the catalogue badge. A controller interruption required intent-based reconciliation rather than replay. See [the retrospective and limits](PROGRAMME-IDENTITY-RECOVERY.md).
+
+
+## Restrict a seasonal resource to its chosen location
+
+The owner narrowed an automatic resource preference to one combat area. The previous smart rule also enabled that resource during productive gathering and crafting. The correction keeps the existing preference schema and supported save path, changes the visible automatic-mode description, and restricts enablement to productive cannon hunts in the chosen area. Existing reserve, exposed-boss, manual and quiet-time protections remain separate.
+
+The transition matters as much as the location test: resource use is turned off before automatic departure, including a parts-refill trip while ammunition remains. Enablement is evaluated only after the final destination is selected, preventing an off-before-travel/on-before-travel loop. Other event areas disable the resource before normal event actions. No new controller or background job was introduced.
