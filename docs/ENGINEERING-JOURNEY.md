@@ -4244,3 +4244,10 @@ The next unforced hunt depleted ammunition, after which the resource was observe
 Added a bounded current-map reader and one-or-two-mouse location priority within the existing seasonal controller. Fresh shared catch status, pre-dispatch map checks and a visible reason prevent following completed goals. Permanent tests and the live completion-suppression branch passed; a real active-map priority trip remains unobserved because the current map finished before activation.
 
 See [the map-priority study](CASE-STUDIES.md#use-a-current-shared-goal-to-prioritize-event-locations) and [qualification](VERIFICATION.md#treasure-map-event-priority-qualification).
+
+
+## 2026-12-11 — Isolate unknown upgrades without freezing event work
+
+Preserved an uncertain companion-upgrade record while resuming unrelated event decisions through an independently journaled path. A separate free resource-off and dry-area exit protects recovery even if another resource becomes uncertain. Actual exit and resumed normal observations/decisions passed; upgrades remain held, with no replay of uncertain spending.
+
+See [the independent continuation study](CASE-STUDIES.md#continue-independent-work-without-replaying-uncertain-spending) and [qualification](VERIFICATION.md#independent-dry-area-recovery-qualification).
