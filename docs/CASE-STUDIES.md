@@ -1796,3 +1796,10 @@ The transition matters as much as the location test: resource use is turned off 
 
 
 The first subsequent unforced hunt depleted ammunition. Live observations then showed resource use disabled in the combat area before automatic travel, followed by disabled resource use in the gathering area. This qualifies the departure branch naturally; a later return and enablement remain unobserved.
+
+
+## Use a current shared goal to prioritize event locations
+
+The owner requested event travel to favor areas with one or two uncaught treasure-map mice. The feature reads only the current owned map, subtracts catches completed by any map member, and uses the game's mouse-to-location assignments. It ranks only the four already supported seasonal areas, prefers fewer remaining mice and the current area on ties, and returns to ordinary event priorities when a target is caught or the map changes or completes. Essential companion supplies, exposed bosses, area access, ammunition, manual control and quiet periods retain precedence.
+
+The reader is bounded and throttled, refreshes after a new hunt or map identity change, and returns unavailable rather than retaining a failed stale target. Map-driven travel rechecks map identity and remaining-goal content before preparation and again before dispatch. The final browser turn also checks active map identity. The interface shows remaining mice by area and the decision reason without exposing other hunters' identities. No joining, claiming, upgrading, invitations or purchases were added.

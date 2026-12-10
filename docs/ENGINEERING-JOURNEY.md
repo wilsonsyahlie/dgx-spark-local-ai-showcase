@@ -4237,3 +4237,10 @@ See [the resource-scope study](CASE-STUDIES.md#restrict-a-seasonal-resource-to-i
 ### Natural departure proof for the location-scoped resource rule
 
 The next unforced hunt depleted ammunition, after which the resource was observed off before automatic departure and off in the gathering area. This supersedes the earlier natural-departure limit while retaining the unobserved reentry limit.
+
+
+## 2026-12-10 — Add shared-map awareness to seasonal travel
+
+Added a bounded current-map reader and one-or-two-mouse location priority within the existing seasonal controller. Fresh shared catch status, pre-dispatch map checks and a visible reason prevent following completed goals. Permanent tests and the live completion-suppression branch passed; a real active-map priority trip remains unobserved because the current map finished before activation.
+
+See [the map-priority study](CASE-STUDIES.md#use-a-current-shared-goal-to-prioritize-event-locations) and [qualification](VERIFICATION.md#treasure-map-event-priority-qualification).

@@ -2607,3 +2607,10 @@ An application-only idle activation used source preimages and hashes, a consiste
 
 
 Natural location-resource follow-up: a normal automatically sounded hunt depleted the remaining ammunition. Separate live observations captured the resource disabled before leaving the combat area, then disabled in the gathering area with the controller waiting and horn running. This supersedes the departure-pending limit above. No forced hunt or resource-consuming test was used; subsequent reentry remains unobserved.
+
+
+## Treasure-map event priority qualification
+
+Fifteen new policy and nine synthetic browser-reader cases passed, alongside thirty-nine retained winter cases and nine interface cases. The native harness passed twenty-five distinct cases, including map changes before preparation, teammate catches during preparation and an active-map switch at final dispatch; the runner also repeated twenty-two retained cases, for forty-seven total invocations. The installed permanent winter suite passed sixty-three cases. Coverage includes completion, no map, failed reads, nonmember responses, request throttling, fresh-hunt invalidation, manual modes, locked or empty-ammunition areas, resource exceptions, current-area ties, stale UI responses, duplicate actions and phone layouts.
+
+Live read-only inspection identified one remaining mouse and its actual workshop assignment. That shared map completed before final activation. The deployed controller then observed completion and retained ordinary resource-driven travel rather than following the old target. This proves live completion suppression and current map reading, not an actual map-priority trip or a capture caused by the new feature. A later live active-map trip remains unobserved. Source fingerprints, a new owned process, authentication, independent preferences, paid records and running horn intent were checked across application-only idle activation. No forced hunt, map membership change, reward claim or external test notification was used.
