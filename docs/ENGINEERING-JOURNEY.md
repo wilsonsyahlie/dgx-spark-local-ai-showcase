@@ -4272,3 +4272,10 @@ An unused interface was stopped after a health probe mismatch was
 diagnosed. Retaining the original deployment and data kept reactivation
 available. Independent checks confirmed the listener closed and adjacent
 services stayed healthy.
+
+## 2026-12-11 — Verify shared authorization after maintenance
+
+A targeted service restart reduced an elevated memory footprint. Checks
+confirmed authorization still responded and active inference and alert
+services retained their processes. The immediate improvement and the
+unresolved cause were recorded separately.
