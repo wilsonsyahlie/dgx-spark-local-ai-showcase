@@ -4265,3 +4265,10 @@ See [the seasonal raid study](CASE-STUDIES.md#expose-a-seasonal-raid-without-inv
 Added separate purchase/open and invite controls with saved identifiers, per-person outcomes and recovery that avoids repeating uncertain spending or invitations. Actual identity and external-entrypoint checks corrected synthetic assumptions and missing relay validation. Deployed UI and safe live checks passed; material map actions remain fixture-qualified.
 
 See [the explicit-action study](CASE-STUDIES.md#keep-purchase-and-invitations-as-separate-explicit-actions) and [qualification](VERIFICATION.md#explicit-map-controls-and-staged-effect-recovery).
+
+## 2026-12-11 — Retain state when retiring an unused interface
+
+An unused interface was stopped after a health probe mismatch was
+diagnosed. Retaining the original deployment and data kept reactivation
+available. Independent checks confirmed the listener closed and adjacent
+services stayed healthy.
