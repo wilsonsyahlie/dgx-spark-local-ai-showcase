@@ -4287,3 +4287,7 @@ Added a location-scoped encounter equipment switch with distinct ordinary and ex
 ## Correct the scope of a near-completion threshold
 
 Corrected a location-selection rule to activate only when one or two distinct goals remain across the entire collection, rather than within an individual area. Counting precedes regional filtering and deduplicates shared goals. The dashboard now states the whole count and threshold status. Installed tests and actual dashboard checks proved that a four-goal collection no longer triggers the override, while the independent scheduler continued running.
+
+## Extend an ordinary event preset while preserving its exception
+
+Expanded a separately controlled event equipment preset to additional event areas, preserving unspecified weapon and bait. The special exposed-boss preset remains limited to its original encounter. The existing journal schema and ambiguous-input safeguards were retained. Installed and retained tests passed; live dashboard and current-loadout checks passed, while the added-area transitions remain explicitly fixture-qualified.
