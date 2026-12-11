@@ -1,0 +1,9 @@
+# Finite worker lifecycle recovery
+
+Completed finite workers accumulated because terminal state was retained indefinitely. Stopping a worker was treated as sufficient cleanup, although durable qualification evidence already existed separately. Recovery classified exact abandoned objects and preserved active services, mounted data, images and volumes. Read-only workers retained metadata and logs; writable workers additionally retained changed filesystem paths before removal. Complete retained configuration and mount records were compared, with mount ordering normalized without discarding fields.
+
+The producer now saves closure and qualification results before archiving and retiring an exact owned terminal worker. An intent and sealed receipt reconcile a lost acknowledgement without recreating work or replaying imports. Active, foreign or uncertain workers remain protected. Rejected or failed workers are retired without being certified. No periodic broad cleanup was added.
+
+Verification combined unchanged admission fixtures with an isolated retirement boundary, focused retirement and complete caller cases, then two real disposable workers covering success and failure. Archived evidence and control proof bytes survived removal. A fresh caller loaded the installed implementation; protected service configuration, stable running process identities and image/volume inventories remained unchanged after testing. Natural future content completion and human playback were not observed.
+
+Recurring host unresponsiveness remains a separate unresolved investigation. Current-boot evidence did not establish a cause and prior-boot logs were unavailable. Temporary persistent logging was verified for future diagnosis; cleanup is not claimed to resolve those freezes. Restoring historical container identities was not rehearsed and is not promised.

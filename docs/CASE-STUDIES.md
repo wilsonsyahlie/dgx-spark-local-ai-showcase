@@ -1886,3 +1886,8 @@ An automation policy stopped all production once it held enough parts for the ne
 The maker policy now compares recipe-normalized coverage, retaining fractional shortages through integer units. Tied lowest ingredients may be produced together within owned fuel. Useful production is enabled before excess makers are disabled when resources allow; scarce fuel changes that order to avoid overcommitment. The reserve remains an input to travel, while existing map, boss and collection priorities remain intact.
 
 The original live inventory selected the limiting maker after activation. Three native reads and a positive applied receipt showed it enabled, with the excess makers off; the actual game display agreed. Harvested output and a later natural stock-boundary switch were not yet observed. Source rollback preserves current progress and uncertain-action receipts rather than rewinding game state.
+
+
+## Retain evidence rather than completed workers
+
+Finite workers require durable proof, not unlimited retained processes. Exact retirement after archived closure preserved qualification while eliminating accumulation at its producer. [Retrospective](FINITE-WORKER-LIFECYCLE.md).

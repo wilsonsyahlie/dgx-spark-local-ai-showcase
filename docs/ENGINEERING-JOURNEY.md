@@ -4313,3 +4313,8 @@ The owner authorized automatic acceptance from the saved teammate roster. Identi
 ## Keep required production-area hunts useful
 
 Replaced a production stock ceiling with recipe-normalized allocation while retaining the reserve used for travel decisions. The owner correction addressed hunts taken for a separate remaining objective after the reserve was already met. Installed regressions passed, and the actual limiting maker was enabled with a positive receipt and native/display confirmation. Future harvested output and later natural rebalancing were left as explicit limits. Running automation state and protected receipts survived activation.
+
+
+### Finite worker lifecycle recovery
+
+Replaced indefinite terminal worker retention with evidence-first exact retirement. Existing abandoned workers were archived and removed while service and data boundaries were verified. [Case and explicit limits](FINITE-WORKER-LIFECYCLE.md).

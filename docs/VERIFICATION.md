@@ -2693,3 +2693,8 @@ The candidate and installed event suites both passed 132 tests, including 12 foc
 Live activation loaded the exact changed policy and preserved running hunt intent, timing, authentication, preferences, earlier acceptance receipts and protected action records. Three native observations confirmed the limiting maker active and excess makers inactive, supported by an applied first-party action receipt and an inspected game screenshot. No forced hunt, travel, purchase or test message was used. Future harvested output and natural rebalancing remained unobserved and were not claimed as passed.
 
 Source and compared state backups support rollback while retaining current progress. The earlier interpretation that a launch reserve should stop production during a separate-objective stay is explicitly superseded. No destination, boost, buying or interface policy was expanded.
+
+
+### Worker retirement qualification
+
+Admission regression fixtures, active/foreign-worker protection, archive failure, acknowledgement recovery, success/rejection callers and real disposable success/failure workers qualified retirement. Protected configurations, complete mounts, stable process identities and image/volume inventories were checked. Natural future completion and freeze causation remain unproven. [Evidence boundaries](FINITE-WORKER-LIFECYCLE.md).
