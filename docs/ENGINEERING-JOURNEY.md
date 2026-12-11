@@ -4283,3 +4283,7 @@ unresolved cause were recorded separately.
 ## Independent event equipment
 
 Added a location-scoped encounter equipment switch with distinct ordinary and exposed-boss loadouts, preserving unspecified slots and later manual adjustments. Exact inventory measurement resolved an ambiguous weapon variant with the owner. Durable phase records prevent repeated or uncertain equipment input. Installed and retained regression suites passed, and the actual dashboard proved the saved switch and absence of changes outside the target area. The unobserved production encounter transition remains explicitly separate from fixture evidence.
+
+## Correct the scope of a near-completion threshold
+
+Corrected a location-selection rule to activate only when one or two distinct goals remain across the entire collection, rather than within an individual area. Counting precedes regional filtering and deduplicates shared goals. The dashboard now states the whole count and threshold status. Installed tests and actual dashboard checks proved that a four-goal collection no longer triggers the override, while the independent scheduler continued running.
