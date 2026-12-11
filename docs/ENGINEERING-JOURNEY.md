@@ -4301,3 +4301,7 @@ Moved repeated explanation and infrequently changed controls into labeled disclo
 Added a dedicated private command channel with global map actions and reusable location groups that delegate existing controllers. Durable intents fence duplicate or uncertain actions and replies; private setup remains write-only. Natural owner messages confirmed the connected workflow. A formatting correction replaced dense status text and clipped explanations with spaced headings and labelled details, verified in the owner's chat.
 
 Separately, a user correction expanded an interim single-encounter resource fix to all event bosses. The exception now precedes ordinary reserve and area rules while overall manual and safety guards remain. Tests and a natural encounter qualified the change; unobserved transitions and live chapter controls remain explicitly limited. The running hunt intent survived activation.
+
+## Add explicit pending-map acceptance
+
+Extended the private command channel with pending-invitation listing and explicit acceptance, including identifier selection when several invitations exist. Fresh identity and membership guards prevent replacement of an existing map; durable intents prevent uncertain joins from being repeated. Installed behavior tests passed, and a natural owner command was confirmed by both the reply record and independent membership inspection. The running hunt intent survived activation. Fixture-only branches and test-harness failures remain documented.

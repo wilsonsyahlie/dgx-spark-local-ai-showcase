@@ -1862,3 +1862,11 @@ A dense status reply also revealed a shared preview limit cutting outgoing text.
 ## Boss resource exceptions before ordinary rules
 
 An event resource policy previously turned a boost off at bosses. The owner required it on for every event boss. The initial narrow encounter correction was superseded by a rule covering both exposed boss states before ordinary area, reserve and noncritical chore decisions. Overall manual modes, pause and blocked-interaction guards remain. Regressions exercise both boss types across ordinary settings, including a stock balance below the usual reserve. A natural encounter completed with the boost observed on; no causal reward claim was inferred.
+
+## Accept a private invitation without replaying an uncertain join
+
+A private messaging controller gained a fixed command for accepting a pending collaboration-map invitation. One pending invitation can be selected by an explicit accept command; multiple invitations are listed with identifiers for an explicit choice. Existing membership blocks the action rather than leaving or replacing a map. A read-only listing command supplies the necessary disambiguation.
+
+The implementation uses captured first-party read and accept semantics in the owned browser. Fresh account, document, invitation and membership checks precede a durable intent and a bounded request. A successful response alone is insufficient: fresh native membership establishes the result. Duplicate updates and later commands cannot replay an uncertain acceptance. Existing private identity, quiet-period and interaction guards remain.
+
+Candidate test setup initially selected an old import and lacked unchanged UI and relay fixtures. A concurrent older test process also contaminated a reused log destination. The dependencies and import roots were corrected, both processes were collected, and the unchanged checks passed with a unique clean log. Production guards were retained. The owner then issued a natural command; the durable action, sent reply and independent membership observation agreed that the join succeeded.
