@@ -2698,3 +2698,11 @@ Source and compared state backups support rollback while retaining current progr
 ### Worker retirement qualification
 
 Admission regression fixtures, active/foreign-worker protection, archive failure, acknowledgement recovery, success/rejection callers and real disposable success/failure workers qualified retirement. Protected configurations, complete mounts, stable process identities and image/volume inventories were checked. Natural future completion and freeze causation remain unproven. [Evidence boundaries](FINITE-WORKER-LIFECYCLE.md).
+
+## Automatic reward claiming and scheduling qualification
+
+Twenty-two reward, native-request and handoff tests passed against candidate and installed code. Twenty-seven installed invitation regressions passed; retained messaging and lifecycle suites passed 50 and 15 tests. Coverage includes explicit completion, inactive and nonmember rejection, multiple map slots, duplicate and interrupted claims, positive acknowledgment with delayed membership removal, no-effect retry, manual and quiet guards, and claim-before-invite ordering with an empty roster.
+
+The initial natural check failed because the scan was starved by an inherited busy-lock shortcut. That failure was preserved. A fair shared-lock queue and queued manual-invalidation regression fixed the measured cause; the original natural-execution requirement then passed. A real active-map scan advanced, reported no completed reward, retained a future check and created no claim record. The private inspection route was unavailable through the dashboard front door. A new real completed-map claim and subsequent invitation handoff remain fixture-qualified.
+
+Idle activation preserved running hunt intent, timing, authentication, preferences, private pairing and protected receipt/provider state, with loaded-source fingerprints verified. Both original and scheduling-correction source preimages and compared state backups support rollback without rewinding reward inventory or replaying unknown effects. No forced completion, real test claim, map purchase, chest opening or external test notification was performed.

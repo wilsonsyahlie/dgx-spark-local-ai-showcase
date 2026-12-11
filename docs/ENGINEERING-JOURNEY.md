@@ -4318,3 +4318,7 @@ Replaced a production stock ceiling with recipe-normalized allocation while reta
 ### Finite worker lifecycle recovery
 
 Replaced indefinite terminal worker retention with evidence-first exact retirement. Existing abandoned workers were archived and removed while service and data boundaries were verified. [Case and explicit limits](FINITE-WORKER-LIFECYCLE.md).
+
+## Add automatic reward collection before the next team invitation
+
+Added a separate completed-map reward actor ahead of the existing invitation watcher. It requires explicit completion, durable intent and positive claim confirmation; it never buys another map or opens the awarded chest. Live verification caught and repaired scan starvation under frequent browser activity. Final natural polling and active-map suppression passed, while the first eligible real claim remains explicitly unobserved. Running automation and private receipts survived activation.

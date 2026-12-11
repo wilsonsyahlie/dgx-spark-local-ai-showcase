@@ -1891,3 +1891,11 @@ The original live inventory selected the limiting maker after activation. Three 
 ## Retain evidence rather than completed workers
 
 Finite workers require durable proof, not unlimited retained processes. Exact retirement after archived closure preserved qualification while eliminating accumulation at its producer. [Retrospective](FINITE-WORKER-LIFECYCLE.md).
+
+## Confirm map rewards before accepting another invitation
+
+An existing private mapping worker could accept saved-team invitations but could not collect rewards after completion. A separate reward actor now requires explicit first-party completion and the signed-in hunter's participation, rechecks that state immediately before a fixed claim request, and writes durable intent before submission. Inactive status alone is insufficient. The feature neither opens another map nor opens the awarded chest.
+
+A successful acknowledgment plus fresh membership removal confirms a claim. Unknown outcomes are held across restart; known rejected or discarded no-effect attempts have a guarded retry delay. Claim processing precedes invitation processing even with an empty teammate list. A confirmed claim returns that tick so a later fresh poll can apply the existing teammate-only invitation rule.
+
+Live qualification exposed a scheduling defect: frequent game reads could cause every scan to skip a busy browser lock. The enabled flag and parent timer advanced while the reward actor never ran. The worker was corrected to queue fairly, with regressions for manual invalidation while queued. A natural later scan then ran and correctly left the active map unclaimed. The first eligible reward claim remained unobserved and is not inferred from fixture success.
