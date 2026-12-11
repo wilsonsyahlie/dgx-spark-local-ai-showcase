@@ -4309,3 +4309,7 @@ Extended the private command channel with pending-invitation listing and explici
 ## Expand manual invitation acceptance to trusted-team automation
 
 The owner authorized automatic acceptance from the saved teammate roster. Identity is verified from first-party captain data rather than a display name, and roster edits invalidate prepared joins under a shared lock. Existing-map and uncertain-action fences remain. Installed regressions and a natural background deferral passed while running automation state was preserved. A new eligible automatic join was not observed and is explicitly distinguished from the earlier manual-command qualification.
+
+## Keep required production-area hunts useful
+
+Replaced a production stock ceiling with recipe-normalized allocation while retaining the reserve used for travel decisions. The owner correction addressed hunts taken for a separate remaining objective after the reserve was already met. Installed regressions passed, and the actual limiting maker was enabled with a positive receipt and native/display confirmation. Future harvested output and later natural rebalancing were left as explicit limits. Running automation state and protected receipts survived activation.

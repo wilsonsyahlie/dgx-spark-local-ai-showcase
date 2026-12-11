@@ -2685,3 +2685,11 @@ Twenty-seven invitation tests and 53 mapping tests passed against installed code
 After idle activation, a natural worker tick advanced its recorded check time and reported a future next check. It left existing map membership unchanged. The current map's real numeric captain identity matched the expected first-party schema. No eligible pending invite existed, so a new natural automatic join remains unobserved. No synthetic external invitation, forced join or test notification was generated.
 
 The loaded process matched the changed artifacts. Running hunt intent, timing, authentication, preferences, private pairing, earlier acceptance receipts and protected action records survived activation. Compared state and source backups support rollback while retaining current membership and uncertain outcomes. Before completion, a missing backup destination and an extracted-route fixture's missing injected globals were corrected without weakening production checks. An existing native document identifier was kept distinct from DOM access during source inspection.
+
+## Productive-maker balance verification
+
+The candidate and installed event suites both passed 132 tests, including 12 focused regressions for the original above-reserve stay, normalized and fractional ingredients, ties, scarce and empty fuel, toggle order, inventory changes without a production ceiling, settled no-repeat behavior, manual and blocked modes, incomplete state, map completion and collection priority. Existing event guard and routing checks remained in the suite.
+
+Live activation loaded the exact changed policy and preserved running hunt intent, timing, authentication, preferences, earlier acceptance receipts and protected action records. Three native observations confirmed the limiting maker active and excess makers inactive, supported by an applied first-party action receipt and an inspected game screenshot. No forced hunt, travel, purchase or test message was used. Future harvested output and natural rebalancing remained unobserved and were not claimed as passed.
+
+Source and compared state backups support rollback while retaining current progress. The earlier interpretation that a launch reserve should stop production during a separate-objective stay is explicitly superseded. No destination, boost, buying or interface policy was expanded.

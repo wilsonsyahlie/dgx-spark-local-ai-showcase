@@ -1878,3 +1878,11 @@ The owner expanded a manual map-invitation command into a background rule: accep
 Fresh roster revision, account, document and invitation checks precede durable intent. Roster saves invalidate prepared automatic input and share the browser lock with acceptance; a last native captain check protects against ownership changes. Existing membership, quiet periods, blocked dialogs, puzzles and recent interaction defer the action. Unknown outcomes cannot be replayed after another poll, restart or roster edit. The worker neither leaves a map nor buys, declines or sends invitations.
 
 A natural post-activation check found existing membership and correctly deferred. Native inspection confirmed the real captain identity shape. An eligible automatic join had not occurred at qualification; fixture acceptance and the predecessor's natural manual join remain separate evidence. The retained manual commands still provide explicit selection and status.
+
+## Separate travel reserves from productive work during a required stay
+
+An automation policy stopped all production once it held enough parts for the next launches. Another objective could keep the character in the production area after that reserve was met, leaving available hunts without production progress. The owner corrected the intent: use those hunts to produce whichever ingredient is lowest relative to the build recipe.
+
+The maker policy now compares recipe-normalized coverage, retaining fractional shortages through integer units. Tied lowest ingredients may be produced together within owned fuel. Useful production is enabled before excess makers are disabled when resources allow; scarce fuel changes that order to avoid overcommitment. The reserve remains an input to travel, while existing map, boss and collection priorities remain intact.
+
+The original live inventory selected the limiting maker after activation. Three native reads and a positive applied receipt showed it enabled, with the excess makers off; the actual game display agreed. Harvested output and a later natural stock-boundary switch were not yet observed. Source rollback preserves current progress and uncertain-action receipts rather than rewinding game state.
