@@ -4251,3 +4251,10 @@ See [the map-priority study](CASE-STUDIES.md#use-a-current-shared-goal-to-priori
 Preserved an uncertain companion-upgrade record while resuming unrelated event decisions through an independently journaled path. A separate free resource-off and dry-area exit protects recovery even if another resource becomes uncertain. Actual exit and resumed normal observations/decisions passed; upgrades remain held, with no replay of uncertain spending.
 
 See [the independent continuation study](CASE-STUDIES.md#continue-independent-work-without-replaying-uncertain-spending) and [qualification](VERIFICATION.md#independent-dry-area-recovery-qualification).
+
+
+## 2026-12-11 — Make seasonal raid readiness and resource choices visible
+
+Added explicit raid inclusion, live fleet and ammunition status, and an owner-selected two-area consumable policy while keeping prior single-area semantics and manual intent. The deployed panel and restart recovery passed; full automatic battle progression remains a stated live-test limit.
+
+See [the seasonal raid study](CASE-STUDIES.md#expose-a-seasonal-raid-without-inventing-game-controls) and [qualification](VERIFICATION.md#seasonal-raid-controls-and-consumable-scope).

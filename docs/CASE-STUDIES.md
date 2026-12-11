@@ -1810,3 +1810,10 @@ The reader is bounded and throttled, refreshes after a new hunt or map identity 
 A seasonal controller stayed in an empty-ammunition combat area because a rate-limited companion upgrade had an unknown outcome. A global fence also stopped unrelated event decisions. The correction preserves the uncertain spending record and blocks further shard-spending upgrades while allowing existing, independently guarded claims, launches and travel through a separate durable journal. A third, narrowly scoped journal protects resource-off and dry-area exit even if an unrelated launch also becomes uncertain. No original spending input is erased or replayed.
 
 Continuation requires the same account and season, existing event authority, pacing and fresh native checks. Its own unknown input retains a separate fence, and an explicit check rejects every upgrade decision while the original outcome is held. Free exit retains quiet, verification, manual-control, exposed-boss and resource protections. Optional upgrades are deferred while the combat area is dry. A read-only first-party render observer preserves original return values and exceptions while following fresh state, avoiding false uncertainty from a stale global cache.
+
+
+## Expose a seasonal raid without inventing game controls
+
+A seasonal controller already recognized a newly unlocked raid but lacked a clear inclusion preference and current fleet status. Added an explicit raid switch, ammunition and fleet readiness, and a firing-hunt estimate. The game fires its cannon during ordinary hunts; automation does not invent an extra fire button. Travel uses current unlock and owned ammunition, keeps an exposed boss ahead of a supply trip, and respects the existing map and manual rules.
+
+The owner explicitly expanded automatic consumable use to both combat areas. A new preference adds that behavior while preserving the earlier single-area option, reserve, boss and departure checks. Legacy settings normalize without silently rewriting storage. A supported settings save retains revision checks and duplicate no-op behavior.
