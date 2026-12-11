@@ -1870,3 +1870,11 @@ A private messaging controller gained a fixed command for accepting a pending co
 The implementation uses captured first-party read and accept semantics in the owned browser. Fresh account, document, invitation and membership checks precede a durable intent and a bounded request. A successful response alone is insufficient: fresh native membership establishes the result. Duplicate updates and later commands cannot replay an uncertain acceptance. Existing private identity, quiet-period and interaction guards remain.
 
 Candidate test setup initially selected an old import and lacked unchanged UI and relay fixtures. A concurrent older test process also contaminated a reused log destination. The dependencies and import roots were corrected, both processes were collected, and the unchanged checks passed with a unique clean log. Production guards were retained. The owner then issued a natural command; the durable action, sent reply and independent membership observation agreed that the join succeeded.
+
+## Automatic invitations authorized by the saved team
+
+The owner expanded a manual map-invitation command into a background rule: accept only invitations from saved teammates. The invitation display name was insufficient authority. The controller now previews the map, requires one verified captain, corroborates the displayed invitation owner, and compares the captain's numeric hunter identity with the saved roster. Missing, ambiguous or unrelated identities remain pending.
+
+Fresh roster revision, account, document and invitation checks precede durable intent. Roster saves invalidate prepared automatic input and share the browser lock with acceptance; a last native captain check protects against ownership changes. Existing membership, quiet periods, blocked dialogs, puzzles and recent interaction defer the action. Unknown outcomes cannot be replayed after another poll, restart or roster edit. The worker neither leaves a map nor buys, declines or sends invitations.
+
+A natural post-activation check found existing membership and correctly deferred. Native inspection confirmed the real captain identity shape. An eligible automatic join had not occurred at qualification; fixture acceptance and the predecessor's natural manual join remain separate evidence. The retained manual commands still provide explicit selection and status.

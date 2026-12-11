@@ -4305,3 +4305,7 @@ Separately, a user correction expanded an interim single-encounter resource fix 
 ## Add explicit pending-map acceptance
 
 Extended the private command channel with pending-invitation listing and explicit acceptance, including identifier selection when several invitations exist. Fresh identity and membership guards prevent replacement of an existing map; durable intents prevent uncertain joins from being repeated. Installed behavior tests passed, and a natural owner command was confirmed by both the reply record and independent membership inspection. The running hunt intent survived activation. Fixture-only branches and test-harness failures remain documented.
+
+## Expand manual invitation acceptance to trusted-team automation
+
+The owner authorized automatic acceptance from the saved teammate roster. Identity is verified from first-party captain data rather than a display name, and roster edits invalidate prepared joins under a shared lock. Existing-map and uncertain-action fences remain. Installed regressions and a natural background deferral passed while running automation state was preserved. A new eligible automatic join was not observed and is explicitly distinguished from the earlier manual-command qualification.
