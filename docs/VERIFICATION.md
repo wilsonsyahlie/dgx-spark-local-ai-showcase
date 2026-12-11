@@ -2706,3 +2706,8 @@ Twenty-two reward, native-request and handoff tests passed against candidate and
 The initial natural check failed because the scan was starved by an inherited busy-lock shortcut. That failure was preserved. A fair shared-lock queue and queued manual-invalidation regression fixed the measured cause; the original natural-execution requirement then passed. A real active-map scan advanced, reported no completed reward, retained a future check and created no claim record. The private inspection route was unavailable through the dashboard front door. A new real completed-map claim and subsequent invitation handoff remain fixture-qualified.
 
 Idle activation preserved running hunt intent, timing, authentication, preferences, private pairing and protected receipt/provider state, with loaded-source fingerprints verified. Both original and scheduling-correction source preimages and compared state backups support rollback without rewinding reward inventory or replaying unknown effects. No forced completion, real test claim, map purchase, chest opening or external test notification was performed.
+
+
+### Repair scratch qualification
+
+Identity and reference checks, exact surviving hardlink/recovery verification, native transfer relocation, controller/shell edge cases and a natural updated-worker run qualified scratch retirement. Static service settings and data boundaries were checked; an older runtime baseline discrepancy was retained explicitly. Future new import completion and full human playback remain unobserved. [Evidence boundaries](REPAIR-SCRATCH-RETIREMENT.md).

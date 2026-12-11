@@ -1899,3 +1899,8 @@ An existing private mapping worker could accept saved-team invitations but could
 A successful acknowledgment plus fresh membership removal confirms a claim. Unknown outcomes are held across restart; known rejected or discarded no-effect attempts have a guarded retry delay. Claim processing precedes invitation processing even with an empty teammate list. A confirmed claim returns that tick so a later fresh poll can apply the existing teammate-only invitation rule.
 
 Live qualification exposed a scheduling defect: frequent game reads could cause every scan to skip a busy browser lock. The enabled flag and parent timer advanced while the reward actor never ran. The worker was corrected to queue fairly, with regressions for manual invalidation while queued. A natural later scan then ran and correctly left the active map unclaimed. The first eligible reward claim remained unobserved and is not inferred from fixture success.
+
+
+## Retire filesystem scratch after verified use
+
+Stopping or removing a worker does not retire its filesystem scratch. Reference-aware namespace cleanup and post-terminal alias retirement preserved payloads and moved uncertain recovery outside exported content folders. [Retrospective](REPAIR-SCRATCH-RETIREMENT.md).

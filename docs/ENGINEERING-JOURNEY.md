@@ -4322,3 +4322,8 @@ Replaced indefinite terminal worker retention with evidence-first exact retireme
 ## Add automatic reward collection before the next team invitation
 
 Added a separate completed-map reward actor ahead of the existing invitation watcher. It requires explicit completion, durable intent and positive claim confirmation; it never buys another map or opens the awarded chest. Live verification caught and repaired scan starvation under frequent browser activity. Final natural polling and active-map suppression passed, while the first eligible real claim remains explicitly unobserved. Running automation and private receipts survived activation.
+
+
+### Repair scratch retirement
+
+Retired abandoned filesystem scratch after reference and hardlink checks, preserved registered payloads through native relocation and added post-import alias cleanup. [Case and explicit limits](REPAIR-SCRATCH-RETIREMENT.md).
