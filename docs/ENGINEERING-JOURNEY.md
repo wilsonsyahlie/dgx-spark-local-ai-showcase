@@ -4291,3 +4291,7 @@ Corrected a location-selection rule to activate only when one or two distinct go
 ## Extend an ordinary event preset while preserving its exception
 
 Expanded a separately controlled event equipment preset to additional event areas, preserving unspecified weapon and bait. The special exposed-boss preset remains limited to its original encounter. The existing journal schema and ambiguous-input safeguards were retained. Installed and retained tests passed; live dashboard and current-loadout checks passed, while the added-area transitions remain explicitly fixture-qualified.
+
+## Reduce dashboard clutter without changing behavior
+
+Moved repeated explanation and infrequently changed controls into labeled disclosures while keeping next action, encounter statistics and progress visible. Same-state desktop and phone layout checks showed a shorter panel, and a real deployed save proved hidden fields were retained. Static activation preserved the running automation and service processes.

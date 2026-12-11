@@ -1844,3 +1844,9 @@ Selection now requires a validated collection-wide count of one or two, then app
 An owner expanded a normal event equipment preset to three additional event areas while preserving a special exposed-boss loadout in its original encounter. The ordinary preset changes only base and consumable, preserving weapon and bait. A separate saved switch continues to control equipment independently of the broader event mode. Outside the event, the equipment controller remains inactive.
 
 The expansion retained the existing journal format and uncertainty fence. Region-bound normal episode keys allow setup on area entry while respecting later manual adjustments; ambiguous earlier input is neither reset nor repeated. Exact native browser fixtures exercised the two-slot request in every added area, including rejection of an area-change race. The live dashboard confirmed the saved switch, updated scope and existing normal loadout. No production transition into the three added areas was claimed.
+
+## Compact status with complete controls behind details
+
+A local automation dashboard accumulated repeated encounter prose, always-visible destination controls and long equipment explanations. The layout was reduced to everyday status and progress, with full reasons, collection breakdown, equipment rules and advanced settings available through labeled disclosures. Critical paused or uncertain states remain visible. No backend automation rule changed.
+
+The verification compared the same state before and after at desktop and phone widths, then exercised expansion, saved-state reload and a real no-op save through the deployed entrypoint. Hidden settings remained in the complete payload. Activation changed static assets without restarting the running game or services.

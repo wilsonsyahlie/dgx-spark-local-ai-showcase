@@ -2655,3 +2655,9 @@ Idle activation preserved authentication, preferences, protected uncertain input
 The installed equipment suite passed 36 cases, and 115 retained event cases passed. Coverage includes ordinary equipment in all supported event areas, the separate boss exception, exact slot preservation, entry and restart behavior, manual overrides, location-change races, missing inventory and uncertain-input preservation. The updated checkbox also retained loading, retry, error, duplicate, stale-response and deactivation coverage.
 
 Actual deployed dashboard checks confirmed the saved enabled preference, unchanged wider settings, exact assets, readable layouts at 320, 390 and 1440 pixels, and no page errors. The current ordinary encounter loadout and unchanged weapon were observed live; the three added locations remain fixture-qualified. Idle activation preserved authentication, running hunt intent and timing, protected journals and provider records. No forced hunt, travel or purchase was used to manufacture live transition evidence.
+
+## Compact control-panel verification
+
+Same-state fixture panel heights changed from 750 to 414 pixels at desktop width, from 1528 to 553 at a phone width and from 1764 to 651 at a narrower phone width. Deployed-page checks found no horizontal overflow or page errors at all three widths. Details expanded to reveal complete reasons, collection breakdown and every existing control; refresh recovered saved values.
+
+Four equipment UI tests and retained controller loading, save, duplicate, error, retry, stale-response and deactivation checks passed. The actual deployed no-op save preserved every hidden setting. Backend source fingerprints, service process identities and preferences were unchanged, with the hunt scheduler running. Video startup and physical-device interaction were not claimed.
