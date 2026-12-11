@@ -1850,3 +1850,15 @@ The expansion retained the existing journal format and uncertainty fence. Region
 A local automation dashboard accumulated repeated encounter prose, always-visible destination controls and long equipment explanations. The layout was reduced to everyday status and progress, with full reasons, collection breakdown, equipment rules and advanced settings available through labeled disclosures. Critical paused or uncertain states remain visible. No backend automation rule changed.
 
 The verification compared the same state before and after at desktop and phone widths, then exercised expansion, saved-state reload and a real no-op save through the deployed entrypoint. Hidden settings remained in the complete payload. Activation changed static assets without restarting the running game or services.
+
+## Private commands with reusable location controls
+
+A dedicated messaging bot was connected through a write-only dashboard field and paired to a pretrusted private recipient. Global map-opening and saved-roster invitation commands reuse an existing guarded action actor. A fixed registry adds event and chapter-area commands without introducing language-model execution or duplicating game decisions. Location checks run before an interaction pause and again under the shared lock before existing-controller updates.
+
+Durable update, action and reply intents prevent duplicate replay after uncertain delivery or restart. Credentials remain private and separate from the earlier notification channel. Initial activation exposed a root-owned private directory; strict ownership checks rejected it until the measured owner was corrected. The permission checks were retained. Natural owner commands then confirmed pairing, status and location help, including rejection of chapter-area status from the event area.
+
+A dense status reply also revealed a shared preview limit cutting outgoing text. Replies were separated from short journal previews, with escaped rich-text headings, labelled bullets, readable settings and whole-line overflow handling. A natural reply returned a rich-text acknowledgment and the owner confirmed the improved layout.
+
+## Boss resource exceptions before ordinary rules
+
+An event resource policy previously turned a boost off at bosses. The owner required it on for every event boss. The initial narrow encounter correction was superseded by a rule covering both exposed boss states before ordinary area, reserve and noncritical chore decisions. Overall manual modes, pause and blocked-interaction guards remain. Regressions exercise both boss types across ordinary settings, including a stock balance below the usual reserve. A natural encounter completed with the boost observed on; no causal reward claim was inferred.

@@ -4295,3 +4295,9 @@ Expanded a separately controlled event equipment preset to additional event area
 ## Reduce dashboard clutter without changing behavior
 
 Moved repeated explanation and infrequently changed controls into labeled disclosures while keeping next action, encounter statistics and progress visible. Same-state desktop and phone layout checks showed a shorter panel, and a real deployed save proved hidden fields were retained. Static activation preserved the running automation and service processes.
+
+## Add guarded messaging controls and repair boss resource priority
+
+Added a dedicated private command channel with global map actions and reusable location groups that delegate existing controllers. Durable intents fence duplicate or uncertain actions and replies; private setup remains write-only. Natural owner messages confirmed the connected workflow. A formatting correction replaced dense status text and clipped explanations with spaced headings and labelled details, verified in the owner's chat.
+
+Separately, a user correction expanded an interim single-encounter resource fix to all event bosses. The exception now precedes ordinary reserve and area rules while overall manual and safety guards remain. Tests and a natural encounter qualified the change; unobserved transitions and live chapter controls remain explicitly limited. The running hunt intent survived activation.
