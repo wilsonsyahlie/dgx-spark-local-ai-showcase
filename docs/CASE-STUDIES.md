@@ -1904,3 +1904,8 @@ Live qualification exposed a scheduling defect: frequent game reads could cause 
 ## Retire filesystem scratch after verified use
 
 Stopping or removing a worker does not retire its filesystem scratch. Reference-aware namespace cleanup and post-terminal alias retirement preserved payloads and moved uncertain recovery outside exported content folders. [Retrospective](REPAIR-SCRATCH-RETIREMENT.md).
+
+
+## Separate playback copies from retained source data
+
+Successful import can leave a separate source copy on fast storage. Full-content and ownership checks, explicit discard choices and exact transfer accounting reclaimed redundant data while keeping installed library files and pending work intact. [Retrospective](STORAGE-RECLAMATION.md).

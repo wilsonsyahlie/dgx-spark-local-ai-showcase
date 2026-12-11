@@ -2711,3 +2711,8 @@ Idle activation preserved running hunt intent, timing, authentication, preferenc
 ### Repair scratch qualification
 
 Identity and reference checks, exact surviving hardlink/recovery verification, native transfer relocation, controller/shell edge cases and a natural updated-worker run qualified scratch retirement. Static service settings and data boundaries were checked; an older runtime baseline discrepancy was retained explicitly. Future new import completion and full human playback remain unobserved. [Evidence boundaries](REPAIR-SCRATCH-RETIREMENT.md).
+
+
+### Storage reclamation qualification
+
+Full-byte comparisons, precise library bindings, native import replacement coverage, explicit owner exceptions, exact transfer accounting and allocated free-space measurements qualified the cleanup. Negative identity/scope cases passed; a health timeout and accounting correction were retained. Full playback and exact unique-asset reconstruction remain untested. [Evidence boundaries](STORAGE-RECLAMATION.md).

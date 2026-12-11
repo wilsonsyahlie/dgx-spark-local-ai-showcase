@@ -4327,3 +4327,8 @@ Added a separate completed-map reward actor ahead of the existing invitation wat
 ### Repair scratch retirement
 
 Retired abandoned filesystem scratch after reference and hardlink checks, preserved registered payloads through native relocation and added post-import alias cleanup. [Case and explicit limits](REPAIR-SCRATCH-RETIREMENT.md).
+
+
+### Physical storage reclamation
+
+Retired explicitly discarded experiments and validated redundant download sources, preserving installed library identity, pending work and rollback provenance. [Case and explicit limits](STORAGE-RECLAMATION.md).
