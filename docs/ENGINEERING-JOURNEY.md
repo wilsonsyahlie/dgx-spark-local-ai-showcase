@@ -4279,3 +4279,7 @@ A targeted service restart reduced an elevated memory footprint. Checks
 confirmed authorization still responded and active inference and alert
 services retained their processes. The immediate improvement and the
 unresolved cause were recorded separately.
+
+## Independent event equipment
+
+Added a location-scoped encounter equipment switch with distinct ordinary and exposed-boss loadouts, preserving unspecified slots and later manual adjustments. Exact inventory measurement resolved an ambiguous weapon variant with the owner. Durable phase records prevent repeated or uncertain equipment input. Installed and retained regression suites passed, and the actual dashboard proved the saved switch and absence of changes outside the target area. The unobserved production encounter transition remains explicitly separate from fixture evidence.
