@@ -1817,3 +1817,12 @@ Continuation requires the same account and season, existing event authority, pac
 A seasonal controller already recognized a newly unlocked raid but lacked a clear inclusion preference and current fleet status. Added an explicit raid switch, ammunition and fleet readiness, and a firing-hunt estimate. The game fires its cannon during ordinary hunts; automation does not invent an extra fire button. Travel uses current unlock and owned ammunition, keeps an exposed boss ahead of a supply trip, and respects the existing map and manual rules.
 
 The owner explicitly expanded automatic consumable use to both combat areas. A new preference adds that behavior while preserving the earlier single-area option, reserve, boss and departure checks. Legacy settings normalize without silently rewriting storage. A supported settings save retains revision checks and duplicate no-op behavior.
+
+
+## Keep purchase and invitations as separate explicit actions
+
+Added a saved teammate list and two independent controls: one buys and opens a specific game map, the other invites the saved list to the active owned map. Opening does not send invitations. Existing maps block a new purchase; current inventory, ownership, capacity, account and document checks constrain each stage. The server maps the typed public hunter identifier to the game provider identifier rather than treating the numbers as interchangeable.
+
+A confirmed purchase can resume opening without buying twice. Durable intent precedes every external action, duplicate request keys do not replay it, and an uncertain outcome requires positive observation rather than another send. Individual results distinguish existing members, pending invitations, sent invitations, rejection and uncertainty. The manual controls preserve independent hunting settings.
+
+Live inspection corrected two false fixture assumptions: provider identifiers are not always numeric, and the lookup response does not echo the requested public identifier. The final lookup was checked against a known current-map member. A real entrypoint check also exposed a metadata refresh being mistaken for an action in progress; reads now coalesce independently of action activity. An earlier seasonal settings feature needed its external relay schema completed, demonstrating why backend success alone was insufficient.

@@ -4258,3 +4258,10 @@ See [the independent continuation study](CASE-STUDIES.md#continue-independent-wo
 Added explicit raid inclusion, live fleet and ammunition status, and an owner-selected two-area consumable policy while keeping prior single-area semantics and manual intent. The deployed panel and restart recovery passed; full automatic battle progression remains a stated live-test limit.
 
 See [the seasonal raid study](CASE-STUDIES.md#expose-a-seasonal-raid-without-inventing-game-controls) and [qualification](VERIFICATION.md#seasonal-raid-controls-and-consumable-scope).
+
+
+## 2026-12-11 — Add explicit map opening and saved teammate invitations
+
+Added separate purchase/open and invite controls with saved identifiers, per-person outcomes and recovery that avoids repeating uncertain spending or invitations. Actual identity and external-entrypoint checks corrected synthetic assumptions and missing relay validation. Deployed UI and safe live checks passed; material map actions remain fixture-qualified.
+
+See [the explicit-action study](CASE-STUDIES.md#keep-purchase-and-invitations-as-separate-explicit-actions) and [qualification](VERIFICATION.md#explicit-map-controls-and-staged-effect-recovery).
