@@ -1949,3 +1949,8 @@ A seasonal equipment controller previously selected one fixed charm per phase an
 Handled phases continue bounded stock checks, with a newly observed depletion triggering a prompt check without causing inventory polling every tick. Availability changes target the charm only and preserve manual changes to other equipment. Every new gear intent receives a fresh confirmation identity; an older settled uncertainty cannot confirm a later action. Only a positively known pre-dispatch discard can replan, while uncertain submissions remain held.
 
 The live normal phase showed the preferred charm equipped through a charm-only receipt, with weapon and base unchanged. Future natural depletion and boss transitions remained fixture-qualified rather than being forced. Earlier fixed-charm and one-time-only lessons were explicitly marked superseded.
+
+
+## Bounded memory for long-lived history
+
+A wildcard scan allocated the entire history directory before selecting a small result. Streaming filtering corrected the memory scaling without increasing the service ceiling or erasing evidence. [Retrospective](MONITOR-HISTORY-MEMORY.md).

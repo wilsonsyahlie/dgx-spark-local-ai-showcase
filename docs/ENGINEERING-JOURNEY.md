@@ -4352,3 +4352,8 @@ Closed a stuck map panel at the owner's request and added a guarded invitation f
 ## Extend equipment preferences beyond initial setup
 
 Added an owner-selected stock priority within the seasonal controller, keeping unrelated location rules unchanged. Positive stock wins over phase defaults; depletion and later acquisitions are checked without resetting other manually chosen gear. Final dispatch enforces the same hierarchy, with separate confirmation identity for each action. Installed tests and the actual normal-phase charm-only change passed; natural depletion and boss transitions remain fixture-qualified.
+
+
+### Bounded monitoring over growing history
+
+Replaced eager history enumeration with streaming readers after repeated monitor memory kills. Resource limits and media ownership remain intact. [Failure, correction and verification boundaries](MONITOR-HISTORY-MEMORY.md).

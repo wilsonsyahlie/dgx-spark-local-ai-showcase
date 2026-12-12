@@ -1,0 +1,13 @@
+# A growing history directory exhausted a bounded monitor
+
+A scheduled media-health monitor reported that its executor was unavailable. Service and kernel logs showed repeated memory-cgroup kills while the host-side monitor retained its existing memory ceiling. This evidence concerned the monitor process, not a demonstrated storage-server outage.
+
+The history directory had grown to hundreds of thousands of entries. The runtime's wildcard directory implementation materialized every entry before filtering. Two monitor readers used that operation even when only the newest run or a few unfinished repair records were needed. A read-only reproduction of the original reader exhausted a bounded address space; the streaming successor completed against the same real history with substantially lower peak memory. The address-space experiment and service cgroup are different mechanisms, so no exact instruction at the historical kills was claimed.
+
+The correction filters directory entries as they arrive and selects the newest run without retaining every candidate. The unfinished-repair reader uses the same streaming helper. Matching and newest-file ordering remain equivalent, and missing history still fails visibly. The service memory ceiling, scheduler, notification ownership, unknown-action holds and media pipeline remain unchanged. No receipt history was deleted to hide the growth.
+
+Focused comparisons cover newest-run identity, timestamp ties, empty and missing directories, wildcard membership and unfinished versus verified terminal repairs. Live authenticated status and a natural scheduled execution provide deployment evidence. A brief initial startup-readiness failure is retained separately from the subsequent live check. Whole-library playback and forced importer recovery are outside this memory fix.
+
+Prevention: inspect enumeration behavior as well as the size of each matching file. A tiny selected result does not imply a bounded scan. Preserve the resource boundary and old receipts, replace eager enumeration, and validate both the original failure scale and the real scheduled path.
+
+The real scheduled health check completed without a restart, reached every expected service and correctly suppressed an empty notification. A stronger requirement that the historical selection journal advance did not pass: its existing short directory-scan deadline was reached at the enlarged history size. That held state and unadvanced backlog remain explicit, separate unfinished work; they were not cleared, hidden or represented as successful catch-up. Existing uncertain import actions likewise remain held.
