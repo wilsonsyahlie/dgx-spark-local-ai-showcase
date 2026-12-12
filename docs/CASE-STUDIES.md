@@ -1925,3 +1925,13 @@ A private assistant gained show, replace, add, remove and explicit-clear command
 The owner then requested readable in-game names beside identities. Bounded first-party lookups resolve display names without making them authorization data. Unknown names are labelled unavailable; a successful roster save remains confirmed if name lookup fails. Changed rosters are not displayed with stale lookup results. No cache or additional action endpoint was introduced.
 
 An unrelated status defect was reported and explicitly approved before repair. A previous broad replacement had corrupted a dictionary key in a branch with an existing action result. A targeted regression reproduced the failure before the one-line fix. Natural owner commands later confirmed both status and named roster delivery; changed-list mutations remain fixture-qualified.
+
+## Place the next explicit action beneath its confirmed result
+
+A mapping assistant initially put both open and invite buttons on the completion notice, leaving the opened-map instruction without its next action. The flow now attaches invite to the confirmed open result and an optional rarity-upgrade button to the invitation result, including individual invitation outcomes. Each button is bound to its source reply, paired owner and exact map. A separate upgrade actor uses fresh server eligibility, durable per-map intent and a positive response plus observed rarity change; uncertain effects are held rather than replayed. No upgrade purchase or automatic resource spending was introduced.
+
+An owner correction sharpened the migration: existing successful invitations should expose the next control without asking for another invite interaction. A one-time result-based follow-up does that without calling an invitation or upgrade actor. Native delivery was verified; an initial owner upgrade click was safely stopped when manual control changed before dispatch. A later explicit click succeeded: one applied receipt with a positive acknowledgment and an independent same-map rarity read confirmed the upgrade. Both outcomes are retained.
+
+## Honor extension removal across automatic browser recovery
+
+A copied browser helper kept returning after manual removal because startup loaded every surviving copied manifest. The owner had previously retained that helper, then explicitly rejected it; the historical retention rule was marked superseded. The loader now uninstalls only the removed identity or exact name and skips future copies, while its verified source bundle is quarantined outside the active loader. Uninstall failure is not hidden. Two real browser starts confirmed absence while retained extensions, running automation and authentication survived. Sync was not established as the cause.

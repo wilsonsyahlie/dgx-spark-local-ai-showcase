@@ -4340,3 +4340,7 @@ Introduced an owner-bound completion notice with open-map and team-invitation bu
 ## Manage the saved team through the existing private bot
 
 Added owner-only roster commands backed by the dashboard's canonical team list, with revision guards, private preimages and no-repeat command handling. First-party names improve readability while numeric identities remain authoritative. Reproduced and fixed an owner-approved status regression. Final installed checks, preserved running state, shared roster readback and natural named replies were verified; real mutation effects remain explicitly scoped fixture evidence.
+
+## Sequence controls and stop restoring a rejected helper
+
+Moved each next map action beneath its confirmed result and added an explicit, guarded rarity upgrade. Existing invitation results now supply the next control without another invite interaction. Normal delivery was confirmed; an initial attempted upgrade was correctly fenced during manual control change, and a later explicit click was positively confirmed by the game and independent same-map rarity state. A separate owner request exposed a copied-extension loader that undid removal. Targeted native uninstall, startup exclusion and verified source quarantine survived two actual starts without losing retained automation. Both changes retain distinct evidence limits and reversible state.
