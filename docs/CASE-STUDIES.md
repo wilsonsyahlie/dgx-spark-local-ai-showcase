@@ -1909,3 +1909,11 @@ Stopping or removing a worker does not retire its filesystem scratch. Reference-
 ## Separate playback copies from retained source data
 
 Successful import can leave a separate source copy on fast storage. Full-content and ownership checks, explicit discard choices and exact transfer accounting reclaimed redundant data while keeping installed library files and pending work intact. [Retrospective](STORAGE-RECLAMATION.md).
+
+## Follow a confirmed reward with explicit next-step buttons
+
+A private game assistant already claimed completed treasure-map rewards but did not notify its owner. A durable messaging outbox now consumes positively acknowledged claim receipts and offers two inline actions: open one new map, then invite the saved team. Already claimed historical maps form an activation baseline, so deployment does not broadcast old completions. Pending pairing, delivery intent, confirmed delivery and uncertain delivery remain distinct.
+
+Button authorization is bound to the paired owner, original private conversation, bot and exact notification message. Fresh account, membership and ownership checks precede the existing guarded actor. Invitation applies only to the map positively opened by that notification. Per-button intent survives repeated taps and restart independently of incoming update identifiers; uncertain sends or effects are never silently replayed.
+
+Live qualification proved that the installed scanner advances and excludes historical receipts. The next new completion and real client button effects remain explicitly unobserved; fixture coverage is not described as end-to-end delivery.

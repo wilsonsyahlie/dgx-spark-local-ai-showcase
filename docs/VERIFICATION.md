@@ -2716,3 +2716,9 @@ Identity and reference checks, exact surviving hardlink/recovery verification, n
 ### Storage reclamation qualification
 
 Full-byte comparisons, precise library bindings, native import replacement coverage, explicit owner exceptions, exact transfer accounting and allocated free-space measurements qualified the cleanup. Negative identity/scope cases passed; a health timeout and accounting correction were retained. Full playback and exact unique-asset reconstruction remain untested. [Evidence boundaries](STORAGE-RECLAMATION.md).
+
+## Durable completion notices and inline action qualification
+
+Sixty-four messaging checks passed against candidate and installed artifacts, alongside 102 candidate mapping, reward, native-request, invitation and route regressions and 15 lifecycle checks. Coverage includes confirmed-only notices, historical baseline exclusion, delayed pairing, uncertain delivery, repeated taps, restart, foreign senders and messages, stale accounts and maps, invitation before opening, expired controls and lost callback acknowledgment. Existing web layout and recovery regressions were retained; no web assets changed. Native client phone layout and actual new completion delivery remain unobserved.
+
+The activation preserved running hunt intent, timing preferences, authentication, private pairing and existing receipts. An initially strict provider-record-set check failed when normal background work created two new terminal records. The failure was retained and reconciled by proving old receipt fingerprints unchanged, the new terminal outcomes and their timing, unchanged independent processes and recovered running state. An early installed-test attempt overlapped restart and was superseded by post-activation checks. Natural notification scans advanced with no synthetic messages. Compared state backups, source preimages and durable action receipts support rollback without rewinding effects.

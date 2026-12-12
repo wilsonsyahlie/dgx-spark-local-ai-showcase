@@ -4332,3 +4332,7 @@ Retired abandoned filesystem scratch after reference and hardlink checks, preser
 ### Physical storage reclamation
 
 Retired explicitly discarded experiments and validated redundant download sources, preserving installed library identity, pending work and rollback provenance. [Case and explicit limits](STORAGE-RECLAMATION.md).
+
+## Add explicit next actions to confirmed completion notices
+
+Introduced an owner-bound completion notice with open-map and team-invitation buttons. Confirmation receipts, durable delivery state and per-button effect records keep notifications and purchases distinct. Historical completions are excluded at activation. Candidate and installed regressions plus natural scanner checks passed; actual future delivery and phone interaction remain clearly scoped live limits.
