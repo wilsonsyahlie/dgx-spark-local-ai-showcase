@@ -4336,3 +4336,7 @@ Retired explicitly discarded experiments and validated redundant download source
 ## Add explicit next actions to confirmed completion notices
 
 Introduced an owner-bound completion notice with open-map and team-invitation buttons. Confirmation receipts, durable delivery state and per-button effect records keep notifications and purchases distinct. Historical completions are excluded at activation. Candidate and installed regressions plus natural scanner checks passed; actual future delivery and phone interaction remain clearly scoped live limits.
+
+## Manage the saved team through the existing private bot
+
+Added owner-only roster commands backed by the dashboard's canonical team list, with revision guards, private preimages and no-repeat command handling. First-party names improve readability while numeric identities remain authoritative. Reproduced and fixed an owner-approved status regression. Final installed checks, preserved running state, shared roster readback and natural named replies were verified; real mutation effects remain explicitly scoped fixture evidence.

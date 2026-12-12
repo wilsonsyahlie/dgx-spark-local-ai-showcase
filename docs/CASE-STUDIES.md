@@ -1917,3 +1917,11 @@ A private game assistant already claimed completed treasure-map rewards but did 
 Button authorization is bound to the paired owner, original private conversation, bot and exact notification message. Fresh account, membership and ownership checks precede the existing guarded actor. Invitation applies only to the map positively opened by that notification. Per-button intent survives repeated taps and restart independently of incoming update identifiers; uncertain sends or effects are never silently replayed.
 
 Live qualification proved that the installed scanner advances and excludes historical receipts. The next new completion and real client button effects remain explicitly unobserved; fixture coverage is not described as end-to-end delivery.
+
+## Edit one canonical team roster from private messaging
+
+A private assistant gained show, replace, add, remove and explicit-clear commands for the same team roster used by its dashboard, invitations and trusted automatic acceptance. Strict numeric identities, bounded list size, stale-revision rejection and pending-action invalidation keep conversational edits consistent with the existing controls. A private preimage and command intent precede changed saves; duplicate updates and uncertain replies cannot repeat an edit.
+
+The owner then requested readable in-game names beside identities. Bounded first-party lookups resolve display names without making them authorization data. Unknown names are labelled unavailable; a successful roster save remains confirmed if name lookup fails. Changed rosters are not displayed with stale lookup results. No cache or additional action endpoint was introduced.
+
+An unrelated status defect was reported and explicitly approved before repair. A previous broad replacement had corrupted a dictionary key in a branch with an existing action result. A targeted regression reproduced the failure before the one-line fix. Natural owner commands later confirmed both status and named roster delivery; changed-list mutations remain fixture-qualified.
