@@ -1941,3 +1941,11 @@ A copied browser helper kept returning after manual removal because startup load
 A mapping assistant could process invitations but leave the game's map panel open afterward. The owner-requested immediate panel close was verified on the real display. The persistent invitation path now runs a targeted cleanup step in a finalizer, including already-invited and uncertain-result paths. It invokes only the native map controller when account, map, document and manual authority still match, with no puzzle or competing dialog. A bounded check also handles a slightly delayed panel render.
 
 Cleanup outcome is recorded separately from the invitation result. Failure to close adds a truthful warning and never reclassifies or repeats a material invitation. Manual activity or changed identity skips dismissal. The change does not leave maps, hide unrelated dialogs or alter other controls. Candidate and installed browser fixtures qualified the automatic path; the next natural invitation event was not forced.
+
+## Prefer owned stock without resetting the rest of a loadout
+
+A seasonal equipment controller previously selected one fixed charm per phase and stopped checking after setup was fulfilled. An explicit owner preference introduced a higher-priority owned charm, including the boss phase, while keeping another location's rules unchanged. Selection now uses positive inventory, phase-specific fallbacks and a final native inventory check before submission. Ambiguous or unknown preferred stock blocks a stale fallback rather than being treated as zero.
+
+Handled phases continue bounded stock checks, with a newly observed depletion triggering a prompt check without causing inventory polling every tick. Availability changes target the charm only and preserve manual changes to other equipment. Every new gear intent receives a fresh confirmation identity; an older settled uncertainty cannot confirm a later action. Only a positively known pre-dispatch discard can replan, while uncertain submissions remain held.
+
+The live normal phase showed the preferred charm equipped through a charm-only receipt, with weapon and base unchanged. Future natural depletion and boss transitions remained fixture-qualified rather than being forced. Earlier fixed-charm and one-time-only lessons were explicitly marked superseded.

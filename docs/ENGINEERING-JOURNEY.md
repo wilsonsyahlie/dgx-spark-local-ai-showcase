@@ -4348,3 +4348,7 @@ Moved each next map action beneath its confirmed result and added an explicit, g
 ## Finish invitations with scoped UI cleanup
 
 Closed a stuck map panel at the owner's request and added a guarded invitation finalizer that dismisses only the matching panel. Cleanup and material invitation receipts remain separate, so a display failure cannot cause duplicate invitations. Installed checks and actual closed-camp state passed; the next natural invitation trigger remains an explicit live limit. Running automation and private state survived activation.
+
+## Extend equipment preferences beyond initial setup
+
+Added an owner-selected stock priority within the seasonal controller, keeping unrelated location rules unchanged. Positive stock wins over phase defaults; depletion and later acquisitions are checked without resetting other manually chosen gear. Final dispatch enforces the same hierarchy, with separate confirmation identity for each action. Installed tests and the actual normal-phase charm-only change passed; natural depletion and boss transitions remain fixture-qualified.
