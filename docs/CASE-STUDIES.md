@@ -1954,3 +1954,9 @@ The live normal phase showed the preferred charm equipped through a charm-only r
 ## Bounded memory for long-lived history
 
 A wildcard scan allocated the entire history directory before selecting a small result. Streaming filtering corrected the memory scaling without increasing the service ceiling or erasing evidence. [Retrospective](MONITOR-HISTORY-MEMORY.md).
+
+## Change a seasonal weapon rule without resetting other equipment
+
+An owner chose a new weapon for ordinary seasonal encounters while retaining the separate boss loadout and owned-charm priority. The controller now corrects the ordinary weapon inside already-handled phases, targeting only the necessary slots and preserving manual base choices. Fresh native inventory must identify one exact owned item; unknown or ambiguous stock cannot authorize input. Existing quiet hours, direct-control holds and uncertain-action protections remain.
+
+The first live qualification exposed a canonical-name suffix absent from the request. The exact-name gate withheld input rather than guessing; the actual game name was then used in policy and native fixtures. A repeated live read confirmed the canonical weapon already equipped, positive ownership, preserved base and preferred charm, and a fulfilled controller. This proves live recognition and no redundant arm, rather than attributing an unobserved weapon change to deployment. Future boss transitions remain fixture-qualified.

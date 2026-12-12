@@ -4357,3 +4357,7 @@ Added an owner-selected stock priority within the seasonal controller, keeping u
 ### Bounded monitoring over growing history
 
 Replaced eager history enumeration with streaming readers after repeated monitor memory kills. Resource limits and media ownership remain intact. [Failure, correction and verification boundaries](MONITOR-HISTORY-MEMORY.md).
+
+## Respect encounter-specific weapon preferences
+
+Extended the ordinary seasonal setup with an explicitly chosen weapon while retaining the boss exception and charm priority. Already-handled phases can update the weapon without resetting other slots. Canonical names come from the game, and inventory ambiguity blocks input. Candidate and installed checks passed; live recognition of the already-equipped owned weapon was verified without a duplicate arm. Future natural encounter transitions remain an explicit verification limit.

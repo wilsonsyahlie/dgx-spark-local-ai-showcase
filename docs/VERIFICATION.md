@@ -2751,3 +2751,9 @@ Live inventory and an independent equipped-state read confirmed positive preferr
 ### Monitor history memory regression
 
 A bounded original-reader reproduction and same-history successor measurement accompany focused matching, ordering and failure tests. Authenticated live status and natural scheduler evidence qualify activation; forced recovery and full playback are outside scope. [Case](MONITOR-HISTORY-MEMORY.md).
+
+## Ordinary seasonal weapon qualification
+
+Fifty-one equipment, real-browser native and interface checks passed against candidate and installed code. Six new cases cover a fulfilled-phase weapon-only update despite charm priority and inventory delay, restart migration, missing or ambiguous stock, bounded backoff, known no-dispatch replanning and correction without resetting other slots. The broader seasonal suite passed 154 cases and overlaps these focused checks; totals are not additive unique coverage. Expanded help retained narrow-screen, stale-response, loading, error, retry and duplicate-action checks.
+
+The exact canonical owned weapon and currently equipped weapon matched in the live ordinary phase. The controller was fulfilled without a new equipment submission, and base and preferred charm were retained. Actual future boss-to-ordinary transitions were not forced. Measured idle activation preserved running hunt intent, authentication, timing, preferences, existing material-action receipts and unaffected services. The initial name mismatch was retained as evidence and fixed through another tested rollout; an initial unprivileged activation probe stopped before any service change. Rollback disables automatic equipment before using a prior validator incompatible with newer target records and never rewinds inventory or uncertain receipts.
