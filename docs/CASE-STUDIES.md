@@ -1935,3 +1935,9 @@ An owner correction sharpened the migration: existing successful invitations sho
 ## Honor extension removal across automatic browser recovery
 
 A copied browser helper kept returning after manual removal because startup loaded every surviving copied manifest. The owner had previously retained that helper, then explicitly rejected it; the historical retention rule was marked superseded. The loader now uninstalls only the removed identity or exact name and skips future copies, while its verified source bundle is quarantined outside the active loader. Uninstall failure is not hidden. Two real browser starts confirmed absence while retained extensions, running automation and authentication survived. Sync was not established as the cause.
+
+## Keep invitation effects separate from map-panel cleanup
+
+A mapping assistant could process invitations but leave the game's map panel open afterward. The owner-requested immediate panel close was verified on the real display. The persistent invitation path now runs a targeted cleanup step in a finalizer, including already-invited and uncertain-result paths. It invokes only the native map controller when account, map, document and manual authority still match, with no puzzle or competing dialog. A bounded check also handles a slightly delayed panel render.
+
+Cleanup outcome is recorded separately from the invitation result. Failure to close adds a truthful warning and never reclassifies or repeats a material invitation. Manual activity or changed identity skips dismissal. The change does not leave maps, hide unrelated dialogs or alter other controls. Candidate and installed browser fixtures qualified the automatic path; the next natural invitation event was not forced.

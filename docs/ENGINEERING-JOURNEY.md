@@ -4344,3 +4344,7 @@ Added owner-only roster commands backed by the dashboard's canonical team list, 
 ## Sequence controls and stop restoring a rejected helper
 
 Moved each next map action beneath its confirmed result and added an explicit, guarded rarity upgrade. Existing invitation results now supply the next control without another invite interaction. Normal delivery was confirmed; an initial attempted upgrade was correctly fenced during manual control change, and a later explicit click was positively confirmed by the game and independent same-map rarity state. A separate owner request exposed a copied-extension loader that undid removal. Targeted native uninstall, startup exclusion and verified source quarantine survived two actual starts without losing retained automation. Both changes retain distinct evidence limits and reversible state.
+
+## Finish invitations with scoped UI cleanup
+
+Closed a stuck map panel at the owner's request and added a guarded invitation finalizer that dismisses only the matching panel. Cleanup and material invitation receipts remain separate, so a display failure cannot cause duplicate invitations. Installed checks and actual closed-camp state passed; the next natural invitation trigger remains an explicit live limit. Running automation and private state survived activation.
