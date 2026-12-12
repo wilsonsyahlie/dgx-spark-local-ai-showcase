@@ -4361,3 +4361,7 @@ Replaced eager history enumeration with streaming readers after repeated monitor
 ## Respect encounter-specific weapon preferences
 
 Extended the ordinary seasonal setup with an explicitly chosen weapon while retaining the boss exception and charm priority. Already-handled phases can update the weapon without resetting other slots. Canonical names come from the game, and inventory ambiguity blocks input. Candidate and installed checks passed; live recognition of the already-equipped owned weapon was verified without a duplicate arm. Future natural encounter transitions remain an explicit verification limit.
+
+## Route to a map's one remaining location
+
+Added a second seasonal map trigger while preserving the existing whole-map threshold and resource guards. Unique-location proof is derived before area filtering and bound to fresh native travel validation. A real four-goal map qualified the positive route after activation; compact and expanded summaries expose why it was prioritized. Regression coverage includes unknown, shared and outside-area goals to prevent false concentration.
