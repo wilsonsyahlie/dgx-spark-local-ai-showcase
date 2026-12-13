@@ -2779,3 +2779,7 @@ Candidate and installed checks passed. The deployed shared handler performed one
 ### Natural refresh command now observed
 
 The owner issued the new command and confirmed the game reloaded and the formatted reply arrived. The matching command record is complete with a sent delivery acknowledgment. Together with the earlier native new-document and preserved-preference checks, this verifies the actual command path. The earlier unobserved transport limit is superseded.
+
+## Recovery during a performance change
+
+A readiness check caught a brief gap between process startup and availability. The previous version returned automatically. After the check was revised to wait within a deadline, the tests verified simultaneous replies, image interpretation, tool use and a generated program against independent tests.

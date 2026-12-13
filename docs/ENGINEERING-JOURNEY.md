@@ -4377,3 +4377,7 @@ Added one fixed owner command and help entry using existing authentication, pair
 ### Complete the remote-refresh delivery check
 
 The owner exercised the installed command, saw the reload and received the reply. A matching completed command and sent-delivery record corroborates that report; the earlier transport qualification limit is closed.
+
+## December 2026 — Measure the work that finishes
+
+Changing how a model generated text improved coding speed while keeping its learned weights. A small test also exposed a difference between correct content and exact formatting. The evaluation kept both scores so an answer that looked fine to a reader could still fail a parser.
