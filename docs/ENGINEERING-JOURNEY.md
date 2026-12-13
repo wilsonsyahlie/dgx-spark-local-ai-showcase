@@ -4365,3 +4365,7 @@ Extended the ordinary seasonal setup with an explicitly chosen weapon while reta
 ## Route to a map's one remaining location
 
 Added a second seasonal map trigger while preserving the existing whole-map threshold and resource guards. Unique-location proof is derived before area filtering and bound to fresh native travel validation. A real four-goal map qualified the positive route after activation; compact and expanded summaries expose why it was prioritized. Regression coverage includes unknown, shared and outside-area goals to prevent false concentration.
+
+## Replace a misleading cleanup fixture with native evidence
+
+Corrected recurring post-invitation window cleanup using the full map overlay's own close control. The previous test incorrectly modeled a different controller call as removing that window. Matching-target guards and no-replay invitation receipts remain separate from cleanup; final visibility prevents stale success. The actual existing map was closed without resending an invitation, and future new-invitation handling retains qualified fixture coverage.
