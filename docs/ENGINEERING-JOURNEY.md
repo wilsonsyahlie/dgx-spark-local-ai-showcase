@@ -4369,3 +4369,7 @@ Added a second seasonal map trigger while preserving the existing whole-map thre
 ## Replace a misleading cleanup fixture with native evidence
 
 Corrected recurring post-invitation window cleanup using the full map overlay's own close control. The previous test incorrectly modeled a different controller call as removing that window. Matching-target guards and no-replay invitation receipts remain separate from cleanup; final visibility prevents stale success. The actual existing map was closed without resending an invitation, and future new-invitation handling retains qualified fixture coverage.
+
+## Refresh the game from the private command chat
+
+Added one fixed owner command and help entry using existing authentication, pairing, cursor and no-replay journals. A shared bounded reload preserves hunt preferences and only touches the current signed-in game tab. Native live document change and retained state qualified the handler; command transport and uncertainty cases passed integration checks without sending an unsolicited test message.

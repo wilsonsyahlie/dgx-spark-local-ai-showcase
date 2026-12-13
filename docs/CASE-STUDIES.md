@@ -1972,3 +1972,9 @@ The proof participates in the existing map-content digest and fresh native trave
 A prior post-invitation cleanup was fixture-qualified but had not been observed on a real invitation. The next owner report exposed a failed cleanup receipt even though the invitations succeeded. The old test simulated a controller call removing the entire map, while the real controller managed a separate dialog and left the full overlay visible. The repair uses the actual native full-map close control, scoped to the matching map and verified as the topmost control.
 
 Invitation outcomes remain independent from window cleanup. Read-only inspection and a narrowly bound local recovery path allowed the existing successful invitation to be checked without resending it. Positive confirmation comes from the actual overlay disappearing, with map membership and earlier material receipts preserved. A panel that reopens before the final check cannot inherit an earlier closed result. The original fixture-only claim is explicitly superseded by measured native-window evidence.
+
+## Add remote refresh without replaying browser actions
+
+The owner wanted a chat command equivalent to refreshing the displayed game tab. The fixed command router now accepts the plain command and its slash form, passes the same private sender, pairing and message-age gates as existing controls, and records an action intent before one bounded reload. Duplicate or interrupted updates cannot replay the refresh.
+
+The reload targets only the one signed-in game tab in the owned browser. It invalidates pending automatic input, shares the browser lock, checks context identity and waits for a fresh signed-in document. It neither opens a closed browser nor changes hunt preferences. The shared handler was exercised on the actual game and a fresh document identity confirmed the reload while hunt state and settings stayed intact. An unsolicited external test reply was not sent.
