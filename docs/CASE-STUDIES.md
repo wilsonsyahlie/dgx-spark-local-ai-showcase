@@ -1978,3 +1978,7 @@ Invitation outcomes remain independent from window cleanup. Read-only inspection
 The owner wanted a chat command equivalent to refreshing the displayed game tab. The fixed command router now accepts the plain command and its slash form, passes the same private sender, pairing and message-age gates as existing controls, and records an action intent before one bounded reload. Duplicate or interrupted updates cannot replay the refresh.
 
 The reload targets only the one signed-in game tab in the owned browser. It invalidates pending automatic input, shares the browser lock, checks context identity and waits for a fresh signed-in document. It neither opens a closed browser nor changes hunt preferences. The shared handler was exercised on the actual game and a fresh document identity confirmed the reload while hunt state and settings stayed intact. An unsolicited external test reply was not sent.
+
+### Owner-confirmed remote-refresh delivery
+
+After installation, the owner sent the new refresh command and confirmed both the reload and reply. The matching durable command record completed with a sent reply after the earlier shared-handler check. This closes the previously unobserved natural command transport boundary without an agent-generated test message.

@@ -4373,3 +4373,7 @@ Corrected recurring post-invitation window cleanup using the full map overlay's 
 ## Refresh the game from the private command chat
 
 Added one fixed owner command and help entry using existing authentication, pairing, cursor and no-replay journals. A shared bounded reload preserves hunt preferences and only touches the current signed-in game tab. Native live document change and retained state qualified the handler; command transport and uncertainty cases passed integration checks without sending an unsolicited test message.
+
+### Complete the remote-refresh delivery check
+
+The owner exercised the installed command, saw the reload and received the reply. A matching completed command and sent-delivery record corroborates that report; the earlier transport qualification limit is closed.
