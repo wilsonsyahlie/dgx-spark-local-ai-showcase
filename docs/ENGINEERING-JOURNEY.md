@@ -4381,3 +4381,7 @@ The owner exercised the installed command, saw the reload and received the reply
 ## December 2026 — Measure the work that finishes
 
 Changing how a model generated text improved coding speed while keeping its learned weights. A small test also exposed a difference between correct content and exact formatting. The evaluation kept both scores so an answer that looked fine to a reader could still fail a parser.
+
+## December 2026 — Proving simultaneous work
+
+A capacity experiment raised the number of conversations a local model could serve at once. The test paired distinct answers with a live count of running requests. That combination ruled out a queue quietly processing the examples one at a time.

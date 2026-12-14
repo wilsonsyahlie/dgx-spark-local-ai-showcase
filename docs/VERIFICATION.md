@@ -2783,3 +2783,7 @@ The owner issued the new command and confirmed the game reloaded and the formatt
 ## Recovery during a performance change
 
 A readiness check caught a brief gap between process startup and availability. The previous version returned automatically. After the check was revised to wait within a deadline, the tests verified simultaneous replies, image interpretation, tool use and a generated program against independent tests.
+
+## Shared capacity
+
+The concurrency check verified each response independently and observed overlap during generation. Short prompts established a narrow result. Several long documents competing for the same memory would require a separate test.
