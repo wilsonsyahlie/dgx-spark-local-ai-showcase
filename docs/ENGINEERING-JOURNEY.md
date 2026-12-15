@@ -4435,3 +4435,7 @@ Replaced merge-only inventory refresh with a validated snapshot for the affected
 ## Measure the overlap
 
 Increasing concurrency raised a practical question. Would an individual reply slow down even when the service was quiet? Short, tagged requests established a baseline. After the change, the test repeated that workload before adding more requests. The engine reported simultaneous activity and the client checked each answer. Solo performance stayed similar in that sample. Total throughput increased under load while each active stream slowed. Long conversations still needed separate capacity planning.
+
+## Make unlimited upgrades explicit
+
+Added a genuine unlimited preference across both upgrade paths and existing controls, preserving game eligibility and owned-resource guards. Removed the owner's saved finite ceiling through the supported settings interface and verified a natural planner tick, running hunt automation and unchanged other preferences. Backward-compatible finite limits remain available. No level gain was forced or claimed.

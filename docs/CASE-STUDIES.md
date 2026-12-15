@@ -1994,3 +1994,9 @@ Regression expectations for the earlier optimization were explicitly superseded.
 A seasonal equipment planner attempted to equip a depleted preferred charm because its inventory helper merged newly returned rows while retaining omitted cached rows. A forced refresh therefore still reported old stock. The fix obtains a validated authoritative snapshot before replacing only the affected cache classification. Failed reads preserve the prior cache and cannot establish absence.
 
 A narrowly matched native missing-item dialog can close through its own Close control. A previously rejected preferred-charm-only action may recover after fresh stock confirms absence, using the existing phase fallback. Uncertain actions, other dialogs and mixed equipment requests remain held. No general retry or blanket dialog dismissal was added.
+
+## Remove an automation level ceiling without bypassing game rules
+
+An owner requested unlimited seasonal companion upgrades after a saved finite cap stopped progression. Both upgrade selection paths and the exposed controls required finite numeric values. A backward-compatible explicit zero value now means no automation-imposed level ceiling, while existing finite values remain available. The planner still requires current game permission, a positive exact cost, and enough owned upgrade supplies.
+
+The existing settings screen and messaging controls display the meaning plainly. The owner preference was saved through the revision-checked application interface, preserving other preferences and running hunt intent. A natural planner observation confirmed the new setting; no upgrade was forced or level gain claimed when the game did not permit one.
