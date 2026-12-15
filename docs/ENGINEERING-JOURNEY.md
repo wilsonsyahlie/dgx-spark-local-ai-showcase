@@ -4409,3 +4409,9 @@ Overlapping requests returned distinct results. A chart reading and a tool call 
 An ordinary chat generated more slowly than a short benchmark. The clue was a counter showing that the engine accepted no draft tokens when a request ran alone. A sampling default had taken that request down a different path.
 
 Holding the prompt fixed and changing that default restored the faster path. Checking a request that omitted the setting then verified what a client actually received. Reading long inputs still took time, and a separate evaluation would be needed to judge answer quality.
+
+## Follow the role when the model changes
+
+A dashboard made the main assistant look tiny after a model switch. It recognized the vision worker and missed the engine doing most of the work. Grouping processes by verified ownership kept the measurement useful across model changes.
+
+Token accounting followed a different path. Tracing the existing counters through to the displayed totals showed that the work already counted. Adding a second collector would have counted it twice.
