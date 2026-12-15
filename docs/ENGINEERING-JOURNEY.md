@@ -4391,3 +4391,9 @@ A capacity experiment raised the number of conversations a local model could ser
 An image request disappeared when it arrived behind a long document. A follow-up experiment used a shorter document and allowed more time for the image transfer. The answer arrived intact, but the image and an unrelated short request still finished almost together with the long read.
 
 That changed the acceptance test. Measure when a new request first gets a turn, alongside whether it eventually completes. Include requests that arrive after work has started. Starting every client together can hide a scheduling problem.
+
+## Let a late arrival take a turn
+
+A model server could advance conversations already in progress while reading a long document. A question arriving a moment later had to wait until the reading finished. An experiment preserved the reader’s position and checked for waiting work between sections. The short answers arrived first, and the long answer still contained both requested details.
+
+Two other responses failed strict answer checks, even when each was run alone. Keeping those failures in the report helped separate response quality from scheduling.
