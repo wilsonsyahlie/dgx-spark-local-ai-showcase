@@ -4427,3 +4427,7 @@ Repeated actions during a coding task prompted a return to a familiar runtime. T
 ## Undo changes without rewinding history
 
 An experimental reader competed with an existing service. Recovery traced the experiment’s writes and reversed only those changes. Checks compared the restored output with what the user could see and confirmed that earlier delivery records survived. A successful check could establish the current state, but could not reconstruct messages missed during the conflict.
+
+## Recover safely when preferred equipment runs out
+
+Replaced merge-only inventory refresh with a validated snapshot for the affected equipment category. Added exact missing-item dialog cleanup and confirmed-rejection-only fallback recovery. Actual fallback equipment, fulfilled receipt, clear screen and running hunt automation were verified. Uncertain effects remain held. Separate serving health and process identity were checked without host service-manager, model or network changes.

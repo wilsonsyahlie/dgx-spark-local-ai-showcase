@@ -1988,3 +1988,9 @@ After installation, the owner sent the new refresh command and confirmed both th
 A seasonal planner previously enabled only the lowest-stock part producer, normalized by the assembly recipe. The owner then requested simultaneous production. The narrow policy change now keeps all three producers enabled whenever owned fuel can fund them, with a deterministic affordable subset for scarce fuel and no activation at zero stock. Other travel, boss, assembly and manual-control rules remain unchanged.
 
 Regression expectations for the earlier optimization were explicitly superseded. A fresh native observation confirmed all three producers enabled and a positive applied receipt for the final switch, without forcing a hunt. Settings and running hunt intent were preserved. The change required only the isolated application to restart; dependency, resource-headroom and serving-health checks protected the separate continuously required assistant path. No host service-manager reload, model, network or accelerator operation was used.
+
+## Remove stale inventory before recovering a rejected equipment change
+
+A seasonal equipment planner attempted to equip a depleted preferred charm because its inventory helper merged newly returned rows while retaining omitted cached rows. A forced refresh therefore still reported old stock. The fix obtains a validated authoritative snapshot before replacing only the affected cache classification. Failed reads preserve the prior cache and cannot establish absence.
+
+A narrowly matched native missing-item dialog can close through its own Close control. A previously rejected preferred-charm-only action may recover after fresh stock confirms absence, using the existing phase fallback. Uncertain actions, other dialogs and mixed equipment requests remain held. No general retry or blanket dialog dismissal was added.
