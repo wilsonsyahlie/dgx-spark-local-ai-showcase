@@ -4403,3 +4403,9 @@ Two other responses failed strict answer checks, even when each was run alone. K
 A faster scheduler still left a question open. Would each client understand the replies? The replacement engine spoke a different streaming protocol, so the handover included a translation layer and checks through the same interfaces people use.
 
 Overlapping requests returned distinct results. A chart reading and a tool call also passed. The previous setup remained available for recovery. Those checks establish a working handover, while the earlier exact answer failures remain part of the record.
+
+## When a single request was slower than a pair
+
+An ordinary chat generated more slowly than a short benchmark. The clue was a counter showing that the engine accepted no draft tokens when a request ran alone. A sampling default had taken that request down a different path.
+
+Holding the prompt fixed and changing that default restored the faster path. Checking a request that omitted the setting then verified what a client actually received. Reading long inputs still took time, and a separate evaluation would be needed to judge answer quality.
