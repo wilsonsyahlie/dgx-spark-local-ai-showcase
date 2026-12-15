@@ -4423,3 +4423,7 @@ Replaced lowest-stock-only part production with all funded producers, keeping re
 ## What a rollback can prove
 
 Repeated actions during a coding task prompted a return to a familiar runtime. The recovery checks covered overlapping replies, image interpretation and structured tool requests. They showed the earlier runtime could serve clients again. Explaining the original behavior would require replaying the task under controlled conditions.
+
+## Undo changes without rewinding history
+
+An experimental reader competed with an existing service. Recovery traced the experiment’s writes and reversed only those changes. Checks compared the restored output with what the user could see and confirmed that earlier delivery records survived. A successful check could establish the current state, but could not reconstruct messages missed during the conflict.
