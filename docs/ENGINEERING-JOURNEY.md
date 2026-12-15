@@ -4385,3 +4385,9 @@ Changing how a model generated text improved coding speed while keeping its lear
 ## December 2026 — Proving simultaneous work
 
 A capacity experiment raised the number of conversations a local model could serve at once. The test paired distinct answers with a live count of running requests. That combination ruled out a queue quietly processing the examples one at a time.
+
+## A successful reply can still be late
+
+An image request disappeared when it arrived behind a long document. A follow-up experiment used a shorter document and allowed more time for the image transfer. The answer arrived intact, but the image and an unrelated short request still finished almost together with the long read.
+
+That changed the acceptance test. Measure when a new request first gets a turn, alongside whether it eventually completes. Include requests that arrive after work has started. Starting every client together can hide a scheduling problem.
