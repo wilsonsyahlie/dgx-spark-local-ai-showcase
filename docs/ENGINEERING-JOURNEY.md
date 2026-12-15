@@ -4431,3 +4431,7 @@ An experimental reader competed with an existing service. Recovery traced the ex
 ## Recover safely when preferred equipment runs out
 
 Replaced merge-only inventory refresh with a validated snapshot for the affected equipment category. Added exact missing-item dialog cleanup and confirmed-rejection-only fallback recovery. Actual fallback equipment, fulfilled receipt, clear screen and running hunt automation were verified. Uncertain effects remain held. Separate serving health and process identity were checked without host service-manager, model or network changes.
+
+## Measure the overlap
+
+Increasing concurrency raised a practical question. Would an individual reply slow down even when the service was quiet? Short, tagged requests established a baseline. After the change, the test repeated that workload before adding more requests. The engine reported simultaneous activity and the client checked each answer. Solo performance stayed similar in that sample. Total throughput increased under load while each active stream slowed. Long conversations still needed separate capacity planning.
