@@ -4397,3 +4397,9 @@ That changed the acceptance test. Measure when a new request first gets a turn, 
 A model server could advance conversations already in progress while reading a long document. A question arriving a moment later had to wait until the reading finished. An experiment preserved the reader’s position and checked for waiting work between sections. The short answers arrived first, and the long answer still contained both requested details.
 
 Two other responses failed strict answer checks, even when each was run alone. Keeping those failures in the report helped separate response quality from scheduling.
+
+## Prove the switch from the client side
+
+A faster scheduler still left a question open. Would each client understand the replies? The replacement engine spoke a different streaming protocol, so the handover included a translation layer and checks through the same interfaces people use.
+
+Overlapping requests returned distinct results. A chart reading and a tool call also passed. The previous setup remained available for recovery. Those checks establish a working handover, while the earlier exact answer failures remain part of the record.
