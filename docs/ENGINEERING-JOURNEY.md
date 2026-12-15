@@ -4419,3 +4419,7 @@ Token accounting followed a different path. Tracing the existing counters throug
 ## Follow an explicit simultaneous-production preference
 
 Replaced lowest-stock-only part production with all funded producers, keeping resource and authority guards. Actual native switches and final all-enabled state were verified alongside running hunt intent. Prior optimization lessons were marked superseded. Dependency and resource checks allowed an isolated application restart while leaving the required assistant serving path untouched; health probes and process identity were rechecked.
+
+## What a rollback can prove
+
+Repeated actions during a coding task prompted a return to a familiar runtime. The recovery checks covered overlapping replies, image interpretation and structured tool requests. They showed the earlier runtime could serve clients again. Explaining the original behavior would require replaying the task under controlled conditions.
