@@ -1982,3 +1982,9 @@ The reload targets only the one signed-in game tab in the owned browser. It inva
 ### Owner-confirmed remote-refresh delivery
 
 After installation, the owner sent the new refresh command and confirmed both the reload and reply. The matching durable command record completed with a sent reply after the earlier shared-handler check. This closes the previously unobserved natural command transport boundary without an agent-generated test message.
+
+## Replace stock balancing with the owner's production objective
+
+A seasonal planner previously enabled only the lowest-stock part producer, normalized by the assembly recipe. The owner then requested simultaneous production. The narrow policy change now keeps all three producers enabled whenever owned fuel can fund them, with a deterministic affordable subset for scarce fuel and no activation at zero stock. Other travel, boss, assembly and manual-control rules remain unchanged.
+
+Regression expectations for the earlier optimization were explicitly superseded. A fresh native observation confirmed all three producers enabled and a positive applied receipt for the final switch, without forcing a hunt. Settings and running hunt intent were preserved. The change required only the isolated application to restart; dependency, resource-headroom and serving-health checks protected the separate continuously required assistant path. No host service-manager reload, model, network or accelerator operation was used.

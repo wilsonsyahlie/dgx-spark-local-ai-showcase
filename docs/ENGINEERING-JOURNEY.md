@@ -4415,3 +4415,7 @@ Holding the prompt fixed and changing that default restored the faster path. Che
 A dashboard made the main assistant look tiny after a model switch. It recognized the vision worker and missed the engine doing most of the work. Grouping processes by verified ownership kept the measurement useful across model changes.
 
 Token accounting followed a different path. Tracing the existing counters through to the displayed totals showed that the work already counted. Adding a second collector would have counted it twice.
+
+## Follow an explicit simultaneous-production preference
+
+Replaced lowest-stock-only part production with all funded producers, keeping resource and authority guards. Actual native switches and final all-enabled state were verified alongside running hunt intent. Prior optimization lessons were marked superseded. Dependency and resource checks allowed an isolated application restart while leaving the required assistant serving path untouched; health probes and process identity were rechecked.

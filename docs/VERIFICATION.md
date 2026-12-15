@@ -2787,3 +2787,9 @@ A readiness check caught a brief gap between process startup and availability. T
 ## Shared capacity
 
 The concurrency check verified each response independently and observed overlap during generation. Short prompts established a narrow result. Several long documents competing for the same memory would require a separate test.
+
+## Simultaneous producer qualification
+
+Seventy-two candidate and installed policy checks and forty-eight retained checks passed. Coverage includes unequal and large stocks, simultaneous production, scarce and zero fuel, unchanged already-correct state, missing data, manual holds, map-driven stays, existing travel and priority rules. The former stock-balancing assertions now verify the owner's new objective rather than silently retaining the old behavior.
+
+Live native state showed all three producers enabled, a positive final action receipt, unchanged preferences and running hunt automation. A future harvest was not forced or attributed to the change. Activation preserved authentication, earlier material-action receipts and unaffected service processes, with compared backups and exact loaded-source verification. Host and in-caller serving health probes passed before and after the isolated application restart, with unchanged serving-container identity and epoch; these are discrete continuity checks rather than a continuous latency claim. Rollback restores only the compatible application policy and retains current game progress and uncertain receipts.
