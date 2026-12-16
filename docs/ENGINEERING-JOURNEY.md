@@ -4443,3 +4443,7 @@ Added a genuine unlimited preference across both upgrade paths and existing cont
 ## Separate historical receipts from current equipment authority
 
 Updated one boss-specific loadout and its explicit charm priority, retaining the normal seasonal setup. A versioned equipment context migrates settled old presets without discarding uncertainty. Historical names remain readable but cannot authorize new dispatch. Live inventory and the current normal setup were verified; the future boss transition remains integration-qualified until it occurs naturally.
+
+## Check a conversation boundary without disrupting work
+
+A longer conversation allowance required changing how much space the client reserves. Testing the decision function on both sides of the boundary showed exactly when summarization would start. The running service reported the new setting while an active session stayed available.
