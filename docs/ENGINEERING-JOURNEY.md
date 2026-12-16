@@ -4447,3 +4447,7 @@ Updated one boss-specific loadout and its explicit charm priority, retaining the
 ## Check a conversation boundary without disrupting work
 
 A longer conversation allowance required changing how much space the client reserves. Testing the decision function on both sides of the boundary showed exactly when summarization would start. The running service reported the new setting while an active session stayed available.
+
+## Check the reply people actually see
+
+A greeting exposed a gap between a display preference and the text an assistant produced. A short test compared visible replies with separate reasoning enabled and disabled. The first wording change still produced a long greeting. A more direct instruction passed the follow-up checks. The sample was small, so future replies can still vary.
