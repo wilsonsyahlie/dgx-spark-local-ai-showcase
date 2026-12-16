@@ -4451,3 +4451,7 @@ A longer conversation allowance required changing how much space the client rese
 ## Check the reply people actually see
 
 A greeting exposed a gap between a display preference and the text an assistant produced. A short test compared visible replies with separate reasoning enabled and disabled. The first wording change still produced a long greeting. A more direct instruction passed the follow-up checks. The sample was small, so future replies can still vary.
+
+## Give delegated work a different reasoning setting
+
+An assistant can keep routine replies brief while assigning more reasoning effort to delegated work. A small test followed a task from the main conversation to each worker and checked which settings took effect. That distinction matters because a valid configuration alone cannot prove a worker used it.
