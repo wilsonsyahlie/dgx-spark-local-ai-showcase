@@ -4439,3 +4439,7 @@ Increasing concurrency raised a practical question. Would an individual reply sl
 ## Make unlimited upgrades explicit
 
 Added a genuine unlimited preference across both upgrade paths and existing controls, preserving game eligibility and owned-resource guards. Removed the owner's saved finite ceiling through the supported settings interface and verified a natural planner tick, running hunt automation and unchanged other preferences. Backward-compatible finite limits remain available. No level gain was forced or claimed.
+
+## Separate historical receipts from current equipment authority
+
+Updated one boss-specific loadout and its explicit charm priority, retaining the normal seasonal setup. A versioned equipment context migrates settled old presets without discarding uncertainty. Historical names remain readable but cannot authorize new dispatch. Live inventory and the current normal setup were verified; the future boss transition remains integration-qualified until it occurs naturally.

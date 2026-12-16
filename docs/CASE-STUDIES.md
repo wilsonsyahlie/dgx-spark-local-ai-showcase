@@ -2000,3 +2000,9 @@ A narrowly matched native missing-item dialog can close through its own Close co
 An owner requested unlimited seasonal companion upgrades after a saved finite cap stopped progression. Both upgrade selection paths and the exposed controls required finite numeric values. A backward-compatible explicit zero value now means no automation-imposed level ceiling, while existing finite values remain available. The planner still requires current game permission, a positive exact cost, and enough owned upgrade supplies.
 
 The existing settings screen and messaging controls display the meaning plainly. The owner preference was saved through the revision-checked application interface, preserving other preferences and running hunt intent. A natural planner observation confirmed the new setting; no upgrade was forced or level gain claimed when the game did not permit one.
+
+## Change a boss loadout without replaying old equipment requests
+
+An owner replaced a boss-specific weapon and charm while keeping the normal seasonal loadout. Changing the desired item list alone would have left an already-settled old setup untouched or made historical equipment receipts unreadable. The new preset therefore versions only its equipment context. Settled older episodes can transition once to the new setup, while uncertain requests remain held until their existing outcome can be established.
+
+Historical item names are accepted only when reading receipts; new equipment dispatch accepts only the current exact preset. The boss uses the newly requested charm even when the normal preferred charm is stocked. Missing stock causes a truthful wait instead of partial equipment changes or an old fallback. The normal seasonal priority remains intact.
