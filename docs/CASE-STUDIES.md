@@ -2006,3 +2006,13 @@ The existing settings screen and messaging controls display the meaning plainly.
 An owner replaced a boss-specific weapon and charm while keeping the normal seasonal loadout. Changing the desired item list alone would have left an already-settled old setup untouched or made historical equipment receipts unreadable. The new preset therefore versions only its equipment context. Settled older episodes can transition once to the new setup, while uncertain requests remain held until their existing outcome can be established.
 
 Historical item names are accepted only when reading receipts; new equipment dispatch accepts only the current exact preset. The boss uses the newly requested charm even when the normal preferred charm is stocked. Missing stock causes a truthful wait instead of partial equipment changes or an old fallback. The normal seasonal priority remains intact.
+
+## Leave an exhausted area without replaying an uncertain toggle
+
+A seasonal game workflow remained in an area with no ammunition because an earlier resource-toggle request had an uncertain outcome. The prior recovery covered uncertain companion actions but stopped at this different action class. The fix adds an independently recorded travel-only escape under fresh area, ammunition, boss and authority checks. It preserves the original uncertain request and prohibits every further fuel mutation while unrelated work continues. An uncertain travel or fuel operation still blocks another exit; only disjoint resource operations may coexist.
+
+The live character left for a productive area, the exit was recorded as applied, and the original toggle record remained byte-identical. The resource flag was still on. This distinction matters: confirming the safe exit does not prove the earlier request succeeded. No toggle was blindly repeated.
+
+## Keep planning and dispatch aligned across three preference tiers
+
+The owner separately inserted an intermediate charm between the existing preferred and final fallback tiers. Both planning and the final native dispatch now scan the same ordered choices, rejecting unknown higher-priority stock rather than treating it as empty. New intermediate stock can replace a managed lower tier, while unrelated manual equipment choices retain their existing boundary. The separate boss preset is unchanged. Fresh live inventory showed the first tier empty, and an exact charm-only fulfilled effect confirmed the intermediate choice equipped without changing the weapon or base.

@@ -4455,3 +4455,7 @@ A greeting exposed a gap between a display preference and the text an assistant 
 ## Give delegated work a different reasoning setting
 
 An assistant can keep routine replies brief while assigning more reasoning effort to delegated work. A small test followed a task from the main conversation to each worker and checked which settings took effect. That distinction matters because a valid configuration alone cannot prove a worker used it.
+
+## Recover useful work while preserving uncertainty
+
+Added a narrowly guarded exit around an uncertain resource-off request, keeping that original request unreplayed and allowing disjoint work to continue. The live exit succeeded, but the resource flag remained on and was reported honestly. A separately requested intermediate equipment tier was added at both planning and final dispatch; live inventory and a fulfilled single-slot effect confirmed it in use. Both changes preserved existing settings and the separate boss preset.
