@@ -4459,3 +4459,7 @@ An assistant can keep routine replies brief while assigning more reasoning effor
 ## Recover useful work while preserving uncertainty
 
 Added a narrowly guarded exit around an uncertain resource-off request, keeping that original request unreplayed and allowing disjoint work to continue. The live exit succeeded, but the resource flag remained on and was reported honestly. A separately requested intermediate equipment tier was added at both planning and final dispatch; live inventory and a fulfilled single-slot effect confirmed it in use. Both changes preserved existing settings and the separate boss preset.
+
+## Recover invitations without repeating uncertain actions
+
+Added explicit dispatch-boundary tracking, bounded retries only for positively unsent attempts, and read-only reconciliation from current membership. An approved native retry joined the intended team; a subsequent natural watcher check resolved the stale record without another join. Retained history distinguishes present membership from an unproven earlier request outcome.

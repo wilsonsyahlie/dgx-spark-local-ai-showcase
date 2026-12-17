@@ -2016,3 +2016,9 @@ The live character left for a productive area, the exit was recorded as applied,
 ## Keep planning and dispatch aligned across three preference tiers
 
 The owner separately inserted an intermediate charm between the existing preferred and final fallback tiers. Both planning and the final native dispatch now scan the same ordered choices, rejecting unknown higher-priority stock rather than treating it as empty. New intermediate stock can replace a managed lower tier, while unrelated manual equipment choices retain their existing boundary. The separate boss preset is unchanged. Fresh live inventory showed the first tier empty, and an exact charm-only fulfilled effect confirmed the intermediate choice equipped without changing the weapon or base.
+
+## Separate an unsent preflight from an uncertain action
+
+A trusted invitation stalled behind an uncertain join record. Inspection found two recoverability gaps: an exception in a read-only ownership check could be labeled as a sent join, and the watcher never reconciled a later positive membership. The historical record did not prove which failure caused the stall. An explicitly approved single native retry joined the intended team, and the map window was closed.
+
+The correction tracks the material dispatch boundary. Only attempts positively known to be unsent can retry on normal watcher checks, with a small durable limit and preserved attempt history. Unknown actions and legacy records without proof remain held. A fresh check of the same account and exact active map can settle current membership without repeating a join or claiming which old request caused it.
