@@ -2833,3 +2833,7 @@ An isolated application activation used compared backups, exact loaded-source ch
 ## Confirm arrival and bound retries across restarts
 
 Tests covered late arrival, replenished stock, a delayed display, interrupted control and an uncertain retry followed by restart. The live recovery used one owner-directed move. Two observations confirmed arrival and ordinary planning resumed. The new retry path was tested with simulated failures. No live failure was forced. The earlier resource switch remained uncertain.
+
+## Replay intermittent map visibility
+
+A six-step replay produced three unwanted departures under the previous policy and none with the revised planner. Historical decision records lacked individual map read statuses, so this reproduced a plausible cause without attributing every move to a failed read. Two obsolete tests explicitly required the unwanted destination. Updated checks cover productive work and travel when supplies return. The installed planner was observed at the workshop with empty ammunition. No live outage was induced.

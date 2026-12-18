@@ -2026,3 +2026,7 @@ The correction tracks the material dispatch boundary. Only attempts positively k
 ## Recover an interrupted exit from a depleted area
 
 A game assistant chose the right destination but stopped when it could not confirm arrival. A separate travel route was missing from its response checks. The available evidence could not establish why that particular move failed. A manual trip restored progress. The owner then authorized one automatic retry limited to free exits from an empty area with an intact shield. The controller checks the actual travel response and records its recovery allowance before refreshing. It rechecks the account, season, supplies, shield and intended destination before acting. Spending and resource switches stay outside this exception.
+
+## Treat an empty resource as a location constraint
+
+A seasonal assistant moved six times between a workshop and a supply area. A missing resource at a third location was being interpreted as an instruction to leave the workshop. The planner now excludes the depleted objective and evaluates the remaining priorities. Ordinary travel and recovery share the same destination rules. Temporary map uncertainty preserves a productive location.

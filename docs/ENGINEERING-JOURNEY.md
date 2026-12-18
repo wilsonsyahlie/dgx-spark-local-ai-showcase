@@ -4467,3 +4467,7 @@ Added explicit dispatch-boundary tracking, bounded retries only for positively u
 ## Restore progress after a missed travel confirmation
 
 A missing response check and a conservative stop left a game assistant in a depleted area. A narrowly approved free travel retry now requires a fresh game view and persists its limit across restarts.
+
+## Keep location selection consistent during recovery
+
+Shared destination rules removed an unconditional supply detour. Tests now cover missing and restored map information, late stock changes and destination checks before recovery.
