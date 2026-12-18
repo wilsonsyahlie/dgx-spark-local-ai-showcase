@@ -2030,3 +2030,7 @@ A game assistant chose the right destination but stopped when it could not confi
 ## Treat an empty resource as a location constraint
 
 A seasonal assistant moved six times between a workshop and a supply area. A missing resource at a third location was being interpreted as an instruction to leave the workshop. The planner now excludes the depleted objective and evaluates the remaining priorities. Ordinary travel and recovery share the same destination rules. Temporary map uncertainty preserves a productive location.
+
+## When a failed read looked like a lost invitation
+
+A button reported an uncertain invitation and a typed command fell silent. Both stopped before dispatch. The assistant now retries a failed read once and distinguishes an unsent invitation from one whose outcome is unknown. Only a fresh user action can start a new attempt.

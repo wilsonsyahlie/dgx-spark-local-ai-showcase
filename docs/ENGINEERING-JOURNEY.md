@@ -4471,3 +4471,7 @@ A missing response check and a conservative stop left a game assistant in a depl
 ## Keep location selection consistent during recovery
 
 Shared destination rules removed an unconditional supply detour. Tests now cover missing and restored map information, late stock changes and destination checks before recovery.
+
+## Reliable invitation feedback
+
+Separated read failures from uncertain sends and kept duplicate protection in place.

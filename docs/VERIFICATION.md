@@ -2837,3 +2837,7 @@ Tests covered late arrival, replenished stock, a delayed display, interrupted co
 ## Replay intermittent map visibility
 
 A six-step replay produced three unwanted departures under the previous policy and none with the revised planner. Historical decision records lacked individual map read statuses, so this reproduced a plausible cause without attributing every move to a failed read. Two obsolete tests explicitly required the unwanted destination. Updated checks cover productive work and travel when supplies return. The installed planner was observed at the workshop with empty ammunition. No live outage was induced.
+
+## Invitation recovery
+
+Browser fixtures simulated transient and persistent read failures. Command tests checked replies, duplicate updates and lost acknowledgements. A subsequent user action confirmed the full path. Each invitation appeared in the live membership or pending list, and the result reply was acknowledged.
