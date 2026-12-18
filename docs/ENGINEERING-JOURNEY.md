@@ -4463,3 +4463,7 @@ Added a narrowly guarded exit around an uncertain resource-off request, keeping 
 ## Recover invitations without repeating uncertain actions
 
 Added explicit dispatch-boundary tracking, bounded retries only for positively unsent attempts, and read-only reconciliation from current membership. An approved native retry joined the intended team; a subsequent natural watcher check resolved the stale record without another join. Retained history distinguishes present membership from an unproven earlier request outcome.
+
+## Restore progress after a missed travel confirmation
+
+A missing response check and a conservative stop left a game assistant in a depleted area. A narrowly approved free travel retry now requires a fresh game view and persists its limit across restarts.

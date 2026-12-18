@@ -2829,3 +2829,7 @@ Thirty-four focused candidate and installed checks and seventy-seven retained ma
 The actual character joined the intended team following one owner-approved native confirmation. Active-map identity, captain, roster and journal provided positive evidence; the stored intent is not an independent network submission counter. A natural post-activation watcher check reconciled the older uncertain receipt to observed membership while retaining its former stage and message. No extra invitation or synthetic external notification was forced. The initial unknown cause and a future real preflight failure remain unproven and fixture-qualified respectively.
 
 An isolated application activation used compared backups, exact loaded-source checks and preserved authentication, hunt intent, settings, older effects and other services. Protected serving health and unchanged owner identity were checked through discrete probes. Rollback retains current game state and all uncertain, attempt-history and reconciliation records.
+
+## Confirm arrival and bound retries across restarts
+
+Tests covered late arrival, replenished stock, a delayed display, interrupted control and an uncertain retry followed by restart. The live recovery used one owner-directed move. Two observations confirmed arrival and ordinary planning resumed. The new retry path was tested with simulated failures. No live failure was forced. The earlier resource switch remained uncertain.
