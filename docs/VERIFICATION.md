@@ -2849,3 +2849,7 @@ Tests covered delayed confirmation, changed accounts, settings, location evidenc
 ### Testing a partly finished list
 
 A sample collection contained complete, partial and empty rows. Tests moved it to a new page, reopened it and compared each count. Narrow and wide screens kept the same selection through a resize. The checks used browser viewports. Physical phones remained untested.
+
+### Replaying an uncertain edit
+
+A browser lost the reply after an edit had been saved. Repeating the request left the quantity unchanged. Another test delayed an older read until the newer result was visible. Comparing the two browser views caught errors that a single successful save could miss.

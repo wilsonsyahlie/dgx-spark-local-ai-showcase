@@ -4489,3 +4489,7 @@ The notebook keeps sources beside excerpts and preserves the history of correcti
 ### Keeping progress when a checklist moves
 
 A familiar checklist gained a library of related lists. The browser that held the original entries treated the new page as a separate place. A preview let the reader see how many items would carry over before confirming. Keeping the higher count for each item made importing the same progress again harmless.
+
+### Sharing items across lists
+
+A transfer feature made it easier to move a checklist, but the copies could still drift apart. The next iteration treated each item as part of a single collection. A short list could show a requirement as complete while a longer list still showed the missing quantity. Opening an older checklist also had to respect a deliberate reduction made elsewhere.
