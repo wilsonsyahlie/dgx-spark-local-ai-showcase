@@ -2845,3 +2845,7 @@ Browser fixtures simulated transient and persistent read failures. Command tests
 ## Resource use after travel
 
 Tests covered delayed confirmation, changed accounts, settings, location evidence and restart protection. A live correction preserved the remaining stock through restart. The uncertain travel sequence was exercised in simulation.
+
+### Testing a partly finished list
+
+A sample collection contained complete, partial and empty rows. Tests moved it to a new page, reopened it and compared each count. Narrow and wide screens kept the same selection through a resize. The checks used browser viewports. Physical phones remained untested.

@@ -4485,3 +4485,7 @@ A destination check restored automatic resource control after a missed acknowled
 A fresh report looked like proof that an assistant remembered its work. The writer and reader had resolved different locations. The useful test was to start a separate conversation and ask for a saved decision without supplying the answer. It returned the original reference.
 
 The notebook keeps sources beside excerpts and preserves the history of corrections. A small maintenance pass handles selected material. A successful lookup establishes that recall is possible. Whether an assistant remembers to look remains a separate question.
+
+### Keeping progress when a checklist moves
+
+A familiar checklist gained a library of related lists. The browser that held the original entries treated the new page as a separate place. A preview let the reader see how many items would carry over before confirming. Keeping the higher count for each item made importing the same progress again harmless.
