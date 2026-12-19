@@ -4479,3 +4479,9 @@ Separated read failures from uncertain sends and kept duplicate protection in pl
 ## Check consumable use on arrival
 
 A destination check restored automatic resource control after a missed acknowledgement while retaining duplicate protection.
+
+### Testing a memory by asking it later
+
+A fresh report looked like proof that an assistant remembered its work. The writer and reader had resolved different locations. The useful test was to start a separate conversation and ask for a saved decision without supplying the answer. It returned the original reference.
+
+The notebook keeps sources beside excerpts and preserves the history of corrections. A small maintenance pass handles selected material. A successful lookup establishes that recall is possible. Whether an assistant remembers to look remains a separate question.
