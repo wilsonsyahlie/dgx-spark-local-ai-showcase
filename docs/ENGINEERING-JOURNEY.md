@@ -4493,3 +4493,7 @@ A familiar checklist gained a library of related lists. The browser that held th
 ### Sharing items across lists
 
 A transfer feature made it easier to move a checklist, but the copies could still drift apart. The next iteration treated each item as part of a single collection. A short list could show a requirement as complete while a longer list still showed the missing quantity. Opening an older checklist also had to respect a deliberate reduction made elsewhere.
+
+### Recognizing the right item and the right state
+
+An empty checklist could mean that someone owned nothing or that the preview could no longer find its saved progress. A better check was to open a separate copy and compare it with a known populated collection. The same attention to ambiguity improved the list itself. A picture identified each item, and an amber dash distinguished a partial set from a green check for completion.

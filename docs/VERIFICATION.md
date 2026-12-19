@@ -2853,3 +2853,7 @@ A sample collection contained complete, partial and empty rows. Tests moved it t
 ### Replaying an uncertain edit
 
 A browser lost the reply after an edit had been saved. Repeating the request left the quantity unchanged. Another test delayed an older read until the newer result was visible. Comparing the two browser views caught errors that a single successful save could miss.
+
+### Testing the collection from a reader’s perspective
+
+The recovery exercise opened a separate copy and checked that earlier quantities survived a later edit. The display checks covered long names, portrait and landscape pictures, and a failed image request. Enlarging a picture had to leave the quantity unchanged.
