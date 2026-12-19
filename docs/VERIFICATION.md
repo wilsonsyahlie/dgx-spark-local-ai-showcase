@@ -2857,3 +2857,7 @@ A browser lost the reply after an edit had been saved. Repeating the request lef
 ### Testing the collection from a reader’s perspective
 
 The recovery exercise opened a separate copy and checked that earlier quantities survived a later edit. The display checks covered long names, portrait and landscape pictures, and a failed image request. Enlarging a picture had to leave the quantity unchanged.
+
+### Keeping quantities independent of prices
+
+One test changed a reference price while the reader was looking at a partially completed list. The remaining cost changed, the search stayed in place and the quantities remained the same. Another test returned only part of a price list and confirmed that the last complete list remained available.

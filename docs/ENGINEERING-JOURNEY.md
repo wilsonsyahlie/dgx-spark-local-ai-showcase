@@ -4497,3 +4497,7 @@ A transfer feature made it easier to move a checklist, but the copies could stil
 ### Recognizing the right item and the right state
 
 An empty checklist could mean that someone owned nothing or that the preview could no longer find its saved progress. A better check was to open a separate copy and compare it with a known populated collection. The same attention to ambiguity improved the list itself. A picture identified each item, and an amber dash distinguished a partial set from a green check for completion.
+
+### Showing the age of a price
+
+A collection could stay in sync while the cost to complete it quietly went out of date. The display now separates when a market observed a price from when the application checked for changes. A reader can see how old an estimate is even if the most recent check succeeded.
