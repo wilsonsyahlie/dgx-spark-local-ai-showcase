@@ -4515,3 +4515,9 @@ A changing recommendation can affect what someone still needs without changing w
 A seemingly idle model still powered memory search. Another application shared its lifetime with a preview. Checking those relationships before shutdown made it possible to keep the dependency and preserve the workspace.
 
 Stopping a worker and preventing its return at boot required separate checks. A saved request also needed a replay warning so that a future restart would not silently repeat old work.
+
+### The hidden cost of a short history
+
+A browser monitor kept only a few recent events, yet the automation library retained objects for unrelated requests. Reloading the page left those objects in place. The first alternative reduced memory in the controller while increasing it in the renderer.
+
+Measuring both processes revealed the tradeoff. A smaller diagnostic buffer preserved full responses for the application and reduced memory use in repeated synthetic tests. The active session stayed untouched. Measuring the benefit in everyday use had to wait for a normal restart.
