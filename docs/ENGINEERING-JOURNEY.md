@@ -4509,3 +4509,9 @@ A slow queue taught me to measure the time between an item finishing and someone
 ### When a list disappears
 
 A changing recommendation can affect what someone still needs without changing what they already own. A checklist once relied on the current recommendations to decide which saved quantities were valid. Keeping earlier item identities and quantities valid meant a list could now disappear and return with the reader’s progress intact.
+
+### Retiring a service without losing its work
+
+A seemingly idle model still powered memory search. Another application shared its lifetime with a preview. Checking those relationships before shutdown made it possible to keep the dependency and preserve the workspace.
+
+Stopping a worker and preventing its return at boot required separate checks. A saved request also needed a replay warning so that a future restart would not silently repeat old work.
