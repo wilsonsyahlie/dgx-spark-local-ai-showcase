@@ -4501,3 +4501,7 @@ An empty checklist could mean that someone owned nothing or that the preview cou
 ### Showing the age of a price
 
 A collection could stay in sync while the cost to complete it quietly went out of date. The display now separates when a market observed a price from when the application checked for changes. A reader can see how old an estimate is even if the most recent check succeeded.
+
+### Giving new arrivals a fair turn
+
+A slow queue taught me to measure the time between an item finishing and someone being able to use it. [The queue experiment](CASE-STUDIES.md#the-delay-after-completion) explored how to shorten that gap without abandoning older work.

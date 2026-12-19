@@ -2038,3 +2038,9 @@ A button reported an uncertain invitation and a typed command fell silent. Both 
 ## Arrival needs its own resource check
 
 An unconfirmed switch left a consumable active after travel. The assistant had protected against duplicate clicks but carried that hold into a different location. A confirmed trip and two consistent readings now allow a new decision under the destination rules. The attempt is recorded before acting.
+
+### The delay after completion
+
+A transfer could finish quickly and then wait behind many older items for inspection. Sorting everything newest first would create the opposite problem on a busy day. Older work could wait indefinitely.
+
+I tried alternating between recent arrivals and the entire queue. Each list remembered where it had stopped. When there were no recent arrivals, the full queue kept moving. Every item still had to pass the same checks before anyone could use it.

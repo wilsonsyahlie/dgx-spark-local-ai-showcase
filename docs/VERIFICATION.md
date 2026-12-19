@@ -2861,3 +2861,7 @@ The recovery exercise opened a separate copy and checked that earlier quantities
 ### Keeping quantities independent of prices
 
 One test changed a reference price while the reader was looking at a partially completed list. The remaining cost changed, the search stayed in place and the quantities remained the same. Another test returned only part of a price list and confirmed that the last complete list remained available.
+
+### Checking fairness across restarts
+
+In a small simulation, two new arrivals took turns while the full queue advanced through every entry. Reloading the saved positions between decisions tested whether an interruption would send the same item back to the front. The simulation also checked that expired timestamps lost priority and previously submitted work stayed out of the queue.
