@@ -2034,3 +2034,7 @@ A seasonal assistant moved six times between a workshop and a supply area. A mis
 ## When a failed read looked like a lost invitation
 
 A button reported an uncertain invitation and a typed command fell silent. Both stopped before dispatch. The assistant now retries a failed read once and distinguishes an unsent invitation from one whose outcome is unknown. Only a fresh user action can start a new attempt.
+
+## Arrival needs its own resource check
+
+An unconfirmed switch left a consumable active after travel. The assistant had protected against duplicate clicks but carried that hold into a different location. A confirmed trip and two consistent readings now allow a new decision under the destination rules. The attempt is recorded before acting.

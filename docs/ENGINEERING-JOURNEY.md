@@ -4475,3 +4475,7 @@ Shared destination rules removed an unconditional supply detour. Tests now cover
 ## Reliable invitation feedback
 
 Separated read failures from uncertain sends and kept duplicate protection in place.
+
+## Check consumable use on arrival
+
+A destination check restored automatic resource control after a missed acknowledgement while retaining duplicate protection.

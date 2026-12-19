@@ -2841,3 +2841,7 @@ A six-step replay produced three unwanted departures under the previous policy a
 ## Invitation recovery
 
 Browser fixtures simulated transient and persistent read failures. Command tests checked replies, duplicate updates and lost acknowledgements. A subsequent user action confirmed the full path. Each invitation appeared in the live membership or pending list, and the result reply was acknowledged.
+
+## Resource use after travel
+
+Tests covered delayed confirmation, changed accounts, settings, location evidence and restart protection. A live correction preserved the remaining stock through restart. The uncertain travel sequence was exercised in simulation.
