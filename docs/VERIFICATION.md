@@ -2865,3 +2865,7 @@ One test changed a reference price while the reader was looking at a partially c
 ### Checking fairness across restarts
 
 In a small simulation, two new arrivals took turns while the full queue advanced through every entry. Reloading the saved positions between decisions tested whether an interruption would send the same item back to the front. The simulation also checked that expired timestamps lost priority and previously submitted work stayed out of the queue.
+
+### Changing a list during an edit
+
+One exercise moved an item out of view and brought it back. Another offered an updated list while the reader was still editing the old one. The original item kept its quantity, and an interrupted edit was applied only once.

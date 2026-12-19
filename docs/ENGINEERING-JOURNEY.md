@@ -4505,3 +4505,7 @@ A collection could stay in sync while the cost to complete it quietly went out o
 ### Giving new arrivals a fair turn
 
 A slow queue taught me to measure the time between an item finishing and someone being able to use it. [The queue experiment](CASE-STUDIES.md#the-delay-after-completion) explored how to shorten that gap without abandoning older work.
+
+### When a list disappears
+
+A changing recommendation can affect what someone still needs without changing what they already own. A checklist once relied on the current recommendations to decide which saved quantities were valid. Keeping earlier item identities and quantities valid meant a list could now disappear and return with the reader’s progress intact.
