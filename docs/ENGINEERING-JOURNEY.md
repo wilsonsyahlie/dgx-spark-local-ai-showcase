@@ -4573,3 +4573,9 @@ Both systems answered the sensitive prompts in this small comparison. One still 
 Drafting shortened a repeated workload while preserving the answers exactly. It accelerated an incorrect accounting routine just as readily as a correct one. A broader test separated choosing a tool, reading its result and calculating the right amount. Success on the first task said little about success on the others.
 
 The comparison also caught a scoring issue. A shared text prefix put a data extraction exercise into the programming category. Testing the category boundaries with both correct and deliberately incorrect answers let us verify the fix before comparing the systems.
+
+#### When a model loads but cannot answer
+
+I made part of a large model reclaimable by backing selected weights with local files. The accelerator read the samples correctly and the server listed the model. The first question still failed before it produced a word.
+
+The prompt processor lacked support for a weight format present throughout the model. I restored the previous service and checked that it could answer. I now test the range of formats a checkpoint actually uses against the code that will process the prompt.
