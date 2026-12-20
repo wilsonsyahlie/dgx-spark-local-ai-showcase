@@ -4581,3 +4581,5 @@ I made part of a large model reclaimable by backing selected weights with local 
 The prompt processor lacked support for a weight format present throughout the model. I restored the previous service and checked that it could answer. I now test the range of formats a checkpoint actually uses against the code that will process the prompt.
 
 I checked the rebuilt prompt processor against every expert projection, then checked the executable itself for the new accelerator code. Both checks passed. The remaining proof is a successful answer to the question that exposed the problem.
+
+The question that once failed finally got an answer. During longer use, weight pages kept moving in and out of memory. The candidate took longer on every matched request. It passed more whole programming tasks, yet both systems passed the same number of individual checks. The difference was where the mistakes landed. I kept the existing service and verified it could answer again.
