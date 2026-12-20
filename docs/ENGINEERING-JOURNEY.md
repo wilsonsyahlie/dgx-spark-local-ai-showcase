@@ -4521,3 +4521,9 @@ Stopping a worker and preventing its return at boot required separate checks. A 
 A browser monitor kept only a few recent events, yet the automation library retained objects for unrelated requests. Reloading the page left those objects in place. The first alternative reduced memory in the controller while increasing it in the renderer.
 
 Measuring both processes revealed the tradeoff. A smaller diagnostic buffer preserved full responses for the application and reduced memory use in repeated synthetic tests. The active session stayed untouched. Measuring the benefit in everyday use had to wait for a normal restart.
+
+### Testing a move without moving an account
+
+A browser workload looked portable until the new environment assigned an old numeric identity to a different user. Testing both an accepted and a rejected connection exposed the mismatch before any real account was involved.
+
+Blocking outbound traffic also revealed a gap in the test setup. One browser tab used simulated pages while a second tried to navigate outside the lab. Applying the simulation to every tab kept the test honest. A separate viewer could reconnect, while the original session remained in place. Real account continuity and recovery after a host restart still need independent proof.
