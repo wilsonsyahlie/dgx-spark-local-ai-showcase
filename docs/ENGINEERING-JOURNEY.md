@@ -4533,3 +4533,9 @@ Blocking outbound traffic also revealed a gap in the test setup. One browser tab
 A useful recovery test began with the operator turning automation off. After the test process restarted, the browser remembered the choice and left a ready action alone.
 
 A simulated delivery raised a related question. What if a reply arrives but fails to confirm the intended recipient? Repeating the report check left the outcome uncertain and avoided a duplicate send. Both experiments used synthetic data. Live account continuity still needs separate evidence.
+
+### A handover has to preserve decisions
+
+Moving a browser session involved more than keeping a user signed in. The application also had to remember which commands it had already handled and which reports it had already delivered. A rehearsal found that a backup could be readable to the administrator while remaining inaccessible to the worker that needed it.
+
+After the old worker stopped, the transferred files matched, the viewer reconnected and command polling resumed. The previous copy was kept out of the launch path. A later scheduled report still needed its own receipt before anyone could call that part verified.
