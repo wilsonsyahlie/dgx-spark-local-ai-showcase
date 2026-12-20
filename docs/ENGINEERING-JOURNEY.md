@@ -4527,3 +4527,9 @@ Measuring both processes revealed the tradeoff. A smaller diagnostic buffer pres
 A browser workload looked portable until the new environment assigned an old numeric identity to a different user. Testing both an accepted and a rejected connection exposed the mismatch before any real account was involved.
 
 Blocking outbound traffic also revealed a gap in the test setup. One browser tab used simulated pages while a second tried to navigate outside the lab. Applying the simulation to every tab kept the test honest. A separate viewer could reconnect, while the original session remained in place. Real account continuity and recovery after a host restart still need independent proof.
+
+### Testing whether a stop stays stopped
+
+A useful recovery test began with the operator turning automation off. After the test process restarted, the browser remembered the choice and left a ready action alone.
+
+A simulated delivery raised a related question. What if a reply arrives but fails to confirm the intended recipient? Repeating the report check left the outcome uncertain and avoided a duplicate send. Both experiments used synthetic data. Live account continuity still needs separate evidence.
