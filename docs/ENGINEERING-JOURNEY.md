@@ -4553,3 +4553,11 @@ Two idle tools held work worth keeping. We checked for active jobs before closin
 ### Why a valid choice failed to save
 
 A manual switch kept failing because the form also sent an unchanged setting. The interface and application agreed that zero meant unlimited. A check between them still required a positive number. Aligning that single rule let the choice through while preserving the checks against invalid values and stale updates.
+
+#### Comparing models without disturbing live work
+
+A heavily compressed model still needed substantial temporary memory while loading. Reading weight files sequentially reduced the size of the staging buffers. Comparing untouched regions byte by byte helped separate deliberate edits from accidental changes.
+
+Replaying the reference answers through the scoring pipeline checked whether the comparison would be fair. Only a separate run with the candidate could establish its performance.
+
+The storage review also exposed a difference between a folder's size and the space its removal would free. Counting shared files and checking dormant recovery paths helped identify which downloads could be retired, and which previous versions would need downloading again.
