@@ -4545,3 +4545,7 @@ After the old worker stopped, the transferred files matched, the viewer reconnec
 A monitoring move raised a deceptively simple question. How could we tell whether a missing reading was new? We recorded which sources answered before the move and repeated a query for the same moment afterward. The readings matched. The silent source had already been silent.
 
 An early transfer also failed because a helper was unavailable in the execution environment. Restoring the earlier service gave us time to correct the transfer. The exercise showed why a recovery plan and a precise comparison belong together.
+
+### A reversible shutdown
+
+Two idle tools held work worth keeping. We checked for active jobs before closing the interface and checked again before stopping its controller. We also found an unrelated listener using the same port number on another address. Checking ownership let us stop only the intended processes and verify that the saved work remained intact.
