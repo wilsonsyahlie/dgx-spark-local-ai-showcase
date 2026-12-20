@@ -4561,3 +4561,9 @@ A heavily compressed model still needed substantial temporary memory while loadi
 Replaying the reference answers through the scoring pipeline checked whether the comparison would be fair. Only a separate run with the candidate could establish its performance.
 
 The storage review also exposed a difference between a folder's size and the space its removal would free. Counting shared files and checking dormant recovery paths helped identify which downloads could be retired, and which previous versions would need downloading again.
+
+#### The tie that hid a regression
+
+A compressed candidate tied the incumbent on complete programming tasks. Looking at individual examples changed the decision. One solution handled interval boundaries better but another crashed when a cancellation was followed by a revision. Keeping the original test alongside a separate per-example check showed exactly where the risk moved.
+
+Both systems answered the sensitive prompts in this small comparison. One still left part of a translation in the wrong language. Measuring response quality separately from willingness to answer helped explain why the slower candidate was set aside.
