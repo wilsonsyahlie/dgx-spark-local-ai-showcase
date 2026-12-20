@@ -4539,3 +4539,9 @@ A simulated delivery raised a related question. What if a reply arrives but fail
 Moving a browser session involved more than keeping a user signed in. The application also had to remember which commands it had already handled and which reports it had already delivered. A rehearsal found that a backup could be readable to the administrator while remaining inaccessible to the worker that needed it.
 
 After the old worker stopped, the transferred files matched, the viewer reconnected and command polling resumed. The previous copy was kept out of the launch path. A later scheduled report still needed its own receipt before anyone could call that part verified.
+
+### Checking a move against the original evidence
+
+A monitoring move raised a deceptively simple question. How could we tell whether a missing reading was new? We recorded which sources answered before the move and repeated a query for the same moment afterward. The readings matched. The silent source had already been silent.
+
+An early transfer also failed because a helper was unavailable in the execution environment. Restoring the earlier service gave us time to correct the transfer. The exercise showed why a recovery plan and a precise comparison belong together.
