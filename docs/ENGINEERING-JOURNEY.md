@@ -4567,3 +4567,9 @@ The storage review also exposed a difference between a folder's size and the spa
 A compressed candidate tied the incumbent on complete programming tasks. Looking at individual examples changed the decision. One solution handled interval boundaries better but another crashed when a cancellation was followed by a revision. Keeping the original test alongside a separate per-example check showed exactly where the risk moved.
 
 Both systems answered the sensitive prompts in this small comparison. One still left part of a translation in the wrong language. Measuring response quality separately from willingness to answer helped explain why the slower candidate was set aside.
+
+#### Faster generation and the same mistake
+
+Drafting shortened a repeated workload while preserving the answers exactly. It accelerated an incorrect accounting routine just as readily as a correct one. A broader test separated choosing a tool, reading its result and calculating the right amount. Success on the first task said little about success on the others.
+
+The comparison also caught a scoring issue. A shared text prefix put a data extraction exercise into the programming category. Testing the category boundaries with both correct and deliberately incorrect answers let us verify the fix before comparing the systems.
