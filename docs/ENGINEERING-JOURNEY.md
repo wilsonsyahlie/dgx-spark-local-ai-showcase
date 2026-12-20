@@ -4579,3 +4579,5 @@ The comparison also caught a scoring issue. A shared text prefix put a data extr
 I made part of a large model reclaimable by backing selected weights with local files. The accelerator read the samples correctly and the server listed the model. The first question still failed before it produced a word.
 
 The prompt processor lacked support for a weight format present throughout the model. I restored the previous service and checked that it could answer. I now test the range of formats a checkpoint actually uses against the code that will process the prompt.
+
+I checked the rebuilt prompt processor against every expert projection, then checked the executable itself for the new accelerator code. Both checks passed. The remaining proof is a successful answer to the question that exposed the problem.
