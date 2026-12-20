@@ -4549,3 +4549,7 @@ An early transfer also failed because a helper was unavailable in the execution 
 ### A reversible shutdown
 
 Two idle tools held work worth keeping. We checked for active jobs before closing the interface and checked again before stopping its controller. We also found an unrelated listener using the same port number on another address. Checking ownership let us stop only the intended processes and verify that the saved work remained intact.
+
+### Why a valid choice failed to save
+
+A manual switch kept failing because the form also sent an unchanged setting. The interface and application agreed that zero meant unlimited. A check between them still required a positive number. Aligning that single rule let the choice through while preserving the checks against invalid values and stale updates.
