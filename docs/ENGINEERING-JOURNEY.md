@@ -4585,3 +4585,7 @@ I checked the rebuilt prompt processor against every expert projection, then che
 The question that once failed finally got an answer. During longer use, weight pages kept moving in and out of memory. The candidate took longer on every matched request. It passed more whole programming tasks, yet both systems passed the same number of individual checks. The difference was where the mistakes landed. I kept the existing service and verified it could answer again.
 
 The weights fit until the server needed room to answer. I also tried keeping a lookup table on disk. Every sampled row matched, but startup ran out of safe working space before the engine could confirm the change. Neither experiment produced a reply. The next useful measurement is how much memory the loader needs while it converts each part.
+
+### Checking what travels with a change
+
+A file review can miss information that travels with a change. I learned to check the author and committer fields as well as the text. Moving that check ahead of publication lets me catch mistakes while they are still local.

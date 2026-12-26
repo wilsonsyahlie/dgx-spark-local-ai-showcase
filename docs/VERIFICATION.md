@@ -2869,3 +2869,7 @@ In a small simulation, two new arrivals took turns while the full queue advanced
 ### Changing a list during an edit
 
 One exercise moved an item out of view and brought it back. Another offered an updated list while the reader was still editing the old one. The original item kept its quantity, and an interrupted edit was applied only once.
+
+### A rehearsal before publishing
+
+I used a disposable destination to check that an ordinary edit went through and that a clean final edit could not hide an earlier mistake. I also tried a file, a message and a tag with invented contact details. The check stopped each example before transfer.
