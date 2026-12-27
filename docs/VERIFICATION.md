@@ -2885,3 +2885,7 @@ In a controlled test a worker exited early and its replacement sent a single con
 ### Checking the answer as well as the error
 
 The first exercise got past the rejection but described the wrong starting color. We kept the starting reference visible alongside recent details in a large upload. The next exercise identified both ends correctly and continued in the same conversation. A separate test opened another picture after a long sequence and checked its color. Earlier descriptions can still miss detail.
+
+### Testing mixed image formats
+
+We compared the decoded colors pixel by pixel and tested the new format after a long sequence of other images. We also checked a follow-up answer in the same conversation. Both the visual content and the flow of work mattered. The conversion has limits, especially for animation where a still frame can only tell part of the story.
