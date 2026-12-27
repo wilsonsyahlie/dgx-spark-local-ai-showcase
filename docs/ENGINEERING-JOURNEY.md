@@ -4629,3 +4629,7 @@ A stalled task exposed two different reasons for missing confirmation. A cancell
 ### When retrying wastes work
 
 The client kept giving up while a long input was still being read. An earlier fix looked for progress, but a busy queue made it hard to tell which task was advancing. We simplified the decision by letting the component doing the work reach its own deadline first. This removed the need for the client to guess which task it was watching.
+
+### When saved settings and live behavior disagree
+
+A phone showed a computer as offline while its owner had left access enabled. Looking at the running process explained why the connection was unavailable. The evidence could not explain what had changed it. We limited recovery to that specific mismatch and checked for changes in consent before acting.

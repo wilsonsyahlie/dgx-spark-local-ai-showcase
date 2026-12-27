@@ -2913,3 +2913,7 @@ A browser fixture replaced a control between validation and activation. The stal
 ### Testing the queue case
 
 A controlled delayed response exposed the difference between a quiet connection and a failed one. We checked that the response arrived once when the delay was expected and that the client could still cancel and retry if the wait exceeded a test deadline. We also checked that unrelated settings stayed the same. The tradeoff is that a genuine stall can take longer to surface.
+
+### When to leave a connection alone
+
+We simulated a user signing out, changing workspaces and deliberately turning access off. Each case stopped the repair. A scheduled check also left a healthy connection alone. We preserved the distinction between a successful simulation and a real interruption that has yet to recur.
