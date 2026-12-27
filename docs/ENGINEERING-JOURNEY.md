@@ -4625,3 +4625,7 @@ A fallback change exposed the difference between recognizing a previous choice a
 ## Giving an idle workflow a path to recovery
 
 A stalled task exposed two different reasons for missing confirmation. A cancelled click can safely prompt a fresh check. A request with an unknown result needs reconciliation before another attempt. The distinction restored progress while preserving duplicate protection.
+
+### When retrying wastes work
+
+The client kept giving up while a long input was still being read. An earlier fix looked for progress, but a busy queue made it hard to tell which task was advancing. We simplified the decision by letting the component doing the work reach its own deadline first. This removed the need for the client to guess which task it was watching.

@@ -2909,3 +2909,7 @@ Tests covered every availability combination, a completed setup, missing stock a
 ## Testing a cancelled click
 
 A browser fixture replaced a control between validation and activation. The stale control received no click. Another test held progress constant through a restart and checked that the retry limit survived. A live run confirmed one successful action and the expected inventory change.
+
+### Testing the queue case
+
+A controlled delayed response exposed the difference between a quiet connection and a failed one. We checked that the response arrived once when the delay was expected and that the client could still cancel and retry if the wait exceeded a test deadline. We also checked that unrelated settings stayed the same. The tradeoff is that a genuine stall can take longer to surface.
