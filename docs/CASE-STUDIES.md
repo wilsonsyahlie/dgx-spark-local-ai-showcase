@@ -2044,3 +2044,7 @@ An unconfirmed switch left a consumable active after travel. The assistant had p
 A transfer could finish quickly and then wait behind many older items for inspection. Sorting everything newest first would create the opposite problem on a busy day. Older work could wait indefinitely.
 
 I tried alternating between recent arrivals and the entire queue. Each list remembered where it had stopped. When there were no recent arrivals, the full queue kept moving. Every item still had to pass the same checks before anyone could use it.
+
+## Updating an active fallback
+
+An ordered preference changed while the previous selection was still available. The controller had already recorded the setup as complete. It needed to recognize the retired choice and reconsider that one field without disturbing the rest of the setup.

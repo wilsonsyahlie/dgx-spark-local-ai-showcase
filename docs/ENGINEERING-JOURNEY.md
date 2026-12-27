@@ -4617,3 +4617,7 @@ A stale ranking page stopped the library from looking for newer tournament lists
 ### Waiting for the right reason
 
 A long conversation sometimes seemed to stop just after a successful command. The assistant was still reading the input for its next answer when the client gave up and tried again. We taught the client to look for evidence that this particular request was moving forward before extending the wait.
+
+## Retiring a default without losing history
+
+A fallback change exposed the difference between recognizing a previous choice and offering it again. Keeping those decisions separate let a running workflow adopt a new preference without replaying past actions.

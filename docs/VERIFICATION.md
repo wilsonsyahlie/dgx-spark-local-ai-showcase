@@ -2901,3 +2901,7 @@ I compared a finished deck with a later tournament entry. Both remained availabl
 ### Testing patience and recovery together
 
 We used a controlled reply to check that slow progress could keep a request alive. We then froze the progress counter and confirmed the usual recovery still worked. Other tests checked that a busy neighbor could not keep a stuck task alive and that cancelling the request also stopped the extra checks. A normal reply still reached the conversation unchanged.
+
+## Checking a preference transition
+
+Tests covered every availability combination, a completed setup, missing stock and an earlier action with an uncertain outcome. The installed controller changed the intended field and retained the other equipment.
