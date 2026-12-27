@@ -2917,3 +2917,7 @@ A controlled delayed response exposed the difference between a quiet connection 
 ### When to leave a connection alone
 
 We simulated a user signing out, changing workspaces and deliberately turning access off. Each case stopped the repair. A scheduled check also left a healthy connection alone. We preserved the distinction between a successful simulation and a real interruption that has yet to recur.
+
+### Testing without watching someone work
+
+A generated rectangle provided a known answer without exposing a real desktop. The assistant identified its color. Separate checks exercised startup with hardware interactions suppressed and rejected unauthenticated connections. Voice recognition in a real room and pointer control remain outside that evidence.

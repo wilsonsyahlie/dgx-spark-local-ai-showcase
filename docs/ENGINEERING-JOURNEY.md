@@ -4633,3 +4633,7 @@ The client kept giving up while a long input was still being read. An earlier fi
 ### When saved settings and live behavior disagree
 
 A phone showed a computer as offline while its owner had left access enabled. Looking at the running process explained why the connection was unavailable. The evidence could not explain what had changed it. We limited recovery to that specific mismatch and checked for changes in consent before acting.
+
+### A quieter handover between desktop assistants
+
+An assistant that watches a screen and listens to speech has an unusual testing problem. A normal trial can interrupt the person using the computer. We kept the new assistant asleep and separated the connection test from the question of whether it could interpret an image. The previous application stayed recoverable throughout the switch.
