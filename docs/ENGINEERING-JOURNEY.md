@@ -4593,3 +4593,7 @@ A file review can miss information that travels with a change. I learned to chec
 ### Untangling two memory decisions
 
 An old setting coupled the amount of working memory a task could use with permission to page data to disk. We separated those decisions so the assistant could draw on available memory while keeping the original restriction on paging. A rehearsal showed that the two choices could coexist.
+
+### When a retry is safe
+
+A failed start once looked like a rejected request. We traced when work could actually begin and limited recovery to the interval before that point. Each fresh attempt has to meet the same safety checks. After work can begin, the system leaves the decision to repeat it with the user.

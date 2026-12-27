@@ -2877,3 +2877,7 @@ I used a disposable destination to check that an ordinary edit went through and 
 ### Proving what changed
 
 We tested the new behavior in isolation and checked that the previous limit would be detected if it returned. The first live attempt failed during loading. We returned to the prior setup and checked that it answered. On the next attempt, we verified both the new settings and a reply through the usual route while other work stayed online. Since the earlier workload had never reached the limit, we made no claim of a speed improvement.
+
+### Testing the handoff
+
+In a controlled test a worker exited early and its replacement sent a single confirmation. Disconnecting during the delay prevented a second attempt. We also checked that diagnostic records excluded sample private data. The active session stayed available throughout the change. The original fault remains unexplained and the next ordinary cold start will supply the remaining evidence.
