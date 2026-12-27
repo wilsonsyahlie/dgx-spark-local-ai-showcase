@@ -2873,3 +2873,7 @@ One exercise moved an item out of view and brought it back. Another offered an u
 ### A rehearsal before publishing
 
 I used a disposable destination to check that an ordinary edit went through and that a clean final edit could not hide an earlier mistake. I also tried a file, a message and a tag with invented contact details. The check stopped each example before transfer.
+
+### Proving what changed
+
+We tested the new behavior in isolation and checked that the previous limit would be detected if it returned. The first live attempt failed during loading. We returned to the prior setup and checked that it answered. On the next attempt, we verified both the new settings and a reply through the usual route while other work stayed online. Since the earlier workload had never reached the limit, we made no claim of a speed improvement.

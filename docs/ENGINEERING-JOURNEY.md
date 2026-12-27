@@ -4589,3 +4589,7 @@ The weights fit until the server needed room to answer. I also tried keeping a l
 ### Checking what travels with a change
 
 A file review can miss information that travels with a change. I learned to check the author and committer fields as well as the text. Moving that check ahead of publication lets me catch mistakes while they are still local.
+
+### Untangling two memory decisions
+
+An old setting coupled the amount of working memory a task could use with permission to page data to disk. We separated those decisions so the assistant could draw on available memory while keeping the original restriction on paging. A rehearsal showed that the two choices could coexist.
