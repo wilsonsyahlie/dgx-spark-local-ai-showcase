@@ -2897,3 +2897,7 @@ We mixed older image formats with synthetic phone image formats and an unreadabl
 ### A completed list and a new result
 
 I compared a finished deck with a later tournament entry. Both remained available, with links in each direction. I repeated the refresh to check for duplicates and tested what happens if the final card arrives while the refresh is running. I also checked that a change in rank would leave the finished list accessible.
+
+### Testing patience and recovery together
+
+We used a controlled reply to check that slow progress could keep a request alive. We then froze the progress counter and confirmed the usual recovery still worked. Other tests checked that a busy neighbor could not keep a stuck task alive and that cancelling the request also stopped the extra checks. A normal reply still reached the conversation unchanged.

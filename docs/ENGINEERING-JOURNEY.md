@@ -4613,3 +4613,7 @@ A fix for a single picture format left other valid pictures behind. We changed t
 ### Keeping the deck someone finished
 
 A stale ranking page stopped the library from looking for newer tournament lists. I separated the two checks so the library could show the date of the last trusted ranking and continue looking for new lists. Once a collector finishes a deck, the library keeps that exact list and links it to a newer version.
+
+### Waiting for the right reason
+
+A long conversation sometimes seemed to stop just after a successful command. The assistant was still reading the input for its next answer when the client gave up and tried again. We taught the client to look for evidence that this particular request was moving forward before extending the wait.
