@@ -2889,3 +2889,7 @@ The first exercise got past the rejection but described the wrong starting color
 ### Testing mixed image formats
 
 We compared the decoded colors pixel by pixel and tested the new format after a long sequence of other images. We also checked a follow-up answer in the same conversation. Both the visual content and the flow of work mattered. The conversion has limits, especially for animation where a still frame can only tell part of the story.
+
+### Keeping evidence in the right order
+
+We mixed older image formats with synthetic phone image formats and an unreadable file. We checked that the remaining descriptions stayed beside the right pictures and that a recalled picture still matched its original. A comparison also caught unnecessary changes to photographs that the reader already understood. Images with multiple frames still need care because a single frame can miss a change over time.

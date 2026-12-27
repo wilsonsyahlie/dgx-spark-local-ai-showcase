@@ -4605,3 +4605,7 @@ A long series of visual checks could stop a task even though each screenshot was
 ### When a single picture was enough to fail
 
 A long visual task continued past its earlier stopping point and then failed on the next image. Trying just that picture format exposed the cause. The reader could handle the same colors in a different encoding. Preparing a compatible copy in memory let the original stay exactly as it was.
+
+### Looking inside the picture
+
+A fix for a single picture format left other valid pictures behind. We changed the reader to inspect the image content even when the label was misleading. It can prepare a compatible copy while keeping the original intact. A damaged file no longer hides the rest of the pictures beside it.
