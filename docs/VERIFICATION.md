@@ -2893,3 +2893,7 @@ We compared the decoded colors pixel by pixel and tested the new format after a 
 ### Keeping evidence in the right order
 
 We mixed older image formats with synthetic phone image formats and an unreadable file. We checked that the remaining descriptions stayed beside the right pictures and that a recalled picture still matched its original. A comparison also caught unnecessary changes to photographs that the reader already understood. Images with multiple frames still need care because a single frame can miss a change over time.
+
+### A completed list and a new result
+
+I compared a finished deck with a later tournament entry. Both remained available, with links in each direction. I repeated the refresh to check for duplicates and tested what happens if the final card arrives while the refresh is running. I also checked that a change in rank would leave the finished list accessible.

@@ -4609,3 +4609,7 @@ A long visual task continued past its earlier stopping point and then failed on 
 ### Looking inside the picture
 
 A fix for a single picture format left other valid pictures behind. We changed the reader to inspect the image content even when the label was misleading. It can prepare a compatible copy while keeping the original intact. A damaged file no longer hides the rest of the pictures beside it.
+
+### Keeping the deck someone finished
+
+A stale ranking page stopped the library from looking for newer tournament lists. I separated the two checks so the library could show the date of the last trusted ranking and continue looking for new lists. Once a collector finishes a deck, the library keeps that exact list and links it to a newer version.
