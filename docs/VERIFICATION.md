@@ -2881,3 +2881,7 @@ We tested the new behavior in isolation and checked that the previous limit woul
 ### Testing the handoff
 
 In a controlled test a worker exited early and its replacement sent a single confirmation. Disconnecting during the delay prevented a second attempt. We also checked that diagnostic records excluded sample private data. The active session stayed available throughout the change. The original fault remains unexplained and the next ordinary cold start will supply the remaining evidence.
+
+### Checking the answer as well as the error
+
+The first exercise got past the rejection but described the wrong starting color. We kept the starting reference visible alongside recent details in a large upload. The next exercise identified both ends correctly and continued in the same conversation. A separate test opened another picture after a long sequence and checked its color. Earlier descriptions can still miss detail.

@@ -4597,3 +4597,7 @@ An old setting coupled the amount of working memory a task could use with permis
 ### When a retry is safe
 
 A failed start once looked like a rejected request. We traced when work could actually begin and limited recovery to the interval before that point. Each fresh attempt has to meet the same safety checks. After work can begin, the system leaves the decision to repeat it with the user.
+
+### Seeing a long task through
+
+A long series of visual checks could stop a task even though each screenshot was valid. An earlier improvement covered a single project. Moving that behavior into the shared client made it available across projects. The conversation keeps the original images while the assistant works with recent visuals and descriptions of earlier ones.
