@@ -2048,3 +2048,7 @@ I tried alternating between recent arrivals and the entire queue. Each list reme
 ## Updating an active fallback
 
 An ordered preference changed while the previous selection was still available. The controller had already recorded the setup as complete. It needed to recognize the retired choice and reconsider that one field without disturbing the rest of the setup.
+
+## Recovering a cancelled action
+
+A changing interface could invalidate a control just before activation. The safety check stopped the click, but the controller waited indefinitely for new information. A limited number of fresh checks now gives the workflow a way to recover even when the screen stays unchanged.

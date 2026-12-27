@@ -4621,3 +4621,7 @@ A long conversation sometimes seemed to stop just after a successful command. Th
 ## Retiring a default without losing history
 
 A fallback change exposed the difference between recognizing a previous choice and offering it again. Keeping those decisions separate let a running workflow adopt a new preference without replaying past actions.
+
+## Giving an idle workflow a path to recovery
+
+A stalled task exposed two different reasons for missing confirmation. A cancelled click can safely prompt a fresh check. A request with an unknown result needs reconciliation before another attempt. The distinction restored progress while preserving duplicate protection.

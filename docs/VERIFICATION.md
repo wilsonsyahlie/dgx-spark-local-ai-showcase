@@ -2905,3 +2905,7 @@ We used a controlled reply to check that slow progress could keep a request aliv
 ## Checking a preference transition
 
 Tests covered every availability combination, a completed setup, missing stock and an earlier action with an uncertain outcome. The installed controller changed the intended field and retained the other equipment.
+
+## Testing a cancelled click
+
+A browser fixture replaced a control between validation and activation. The stale control received no click. Another test held progress constant through a restart and checked that the retry limit survived. A live run confirmed one successful action and the expected inventory change.
