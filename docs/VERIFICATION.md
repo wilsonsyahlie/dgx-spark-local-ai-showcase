@@ -2979,3 +2979,7 @@ We added later replies and reloaded the page before looking for the button. The 
 ### Opening the archive
 
 We gave fictional projects the same number of files. Counting them would have missed a mix-up, so we opened the archives and compared each name and every byte. We also changed the available files while the page was open and checked that a stale click transferred nothing. The exercise showed why a successful click alone proves very little.
+
+### What should come back
+
+We hid one fictional packet and kept another visible. Then we hid both, reopened the page and checked that the reader still had a way to bring them back. Replacing a file under the same name made the revised packet visible again. The preference belongs to a particular edition of the work.

@@ -4689,3 +4689,7 @@ The download passed its first test, yet a reader could no longer find it after t
 ### The right file behind the button
 
 A download button worked perfectly and delivered the wrong revision. An earlier set still looked complete when evidence for a newer set went missing. We changed the reader to check which set the person selected and stop when it could no longer verify the choice. Separate projects in the same reply also gained separate downloads.
+
+### Letting the reader clear the desk
+
+Keeping the latest documents close to the writing area solved a discovery problem. It also left a prominent reminder in the way long after the reader had finished. We added a small close control to each group. A compact link brings the shortcuts back, while the original files remain in the conversation.
