@@ -2971,3 +2971,7 @@ A fictional packet held different clues in reports, a spreadsheet, a presentatio
 ### Checking the packet
 
 The test opened the downloaded archive and compared every entry against its original. It covered shared filenames, different writing systems and a transfer interrupted partway through. Signing out and returning checked that the link still led to the right packet after sign-in.
+
+### Testing what the reader sees
+
+We added later replies and reloaded the page before looking for the button. The revised test checked that the button was visible and clickable on small and large screens. It then opened the resulting archive and compared the contents with the originals.

@@ -4681,3 +4681,7 @@ A successful upload once produced an inventory when the reader needed the actual
 ### A delivery is more than a list of links
 
 Readers wanted to save a complete packet in one step. The browser could already retrieve each approved document, so it gained a way to collect the documents from a single reply. Earlier responses benefited too. When names collided, each file kept its own place in the packet.
+
+### When scrolling hid a working download
+
+The download passed its first test, yet a reader could no longer find it after the conversation continued. A visible action beside the message box kept the latest set within reach. A short list also let the reader save individual files.
