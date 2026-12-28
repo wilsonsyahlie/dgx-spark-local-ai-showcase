@@ -4685,3 +4685,7 @@ Readers wanted to save a complete packet in one step. The browser could already 
 ### When scrolling hid a working download
 
 The download passed its first test, yet a reader could no longer find it after the conversation continued. A visible action beside the message box kept the latest set within reach. A short list also let the reader save individual files.
+
+### The right file behind the button
+
+A download button worked perfectly and delivered the wrong revision. An earlier set still looked complete when evidence for a newer set went missing. We changed the reader to check which set the person selected and stop when it could no longer verify the choice. Separate projects in the same reply also gained separate downloads.
