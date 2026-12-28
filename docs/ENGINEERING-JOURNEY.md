@@ -4653,3 +4653,7 @@ The first version verified the person and stopped. The privacy question was real
 ### Following the work between screens
 
 An attachment could leave someone staring at a quiet page for minutes. Showing which tool was active helped answer a simple question. Was the work still moving? A speed estimate gave immediate feedback, while completed counts gave a firmer basis for comparison later. A second screen needed to continue the same conversation without asking the person to copy their request.
+
+### A correction while work continues
+
+A person who forgot an attachment once had to choose between waiting and stopping the task. We kept the file picker available and showed when a follow up was still waiting to be read. We also gave each conversation its own effort choice. A change takes effect at the next step, so the controls explain when a correction can be used.

@@ -2943,3 +2943,7 @@ We sent an image and a text file with a fresh random value. The assistant had to
 ### The return trip
 
 A refresh during a test exposed a history lookup error. After correcting it, the tester submitted a picture and a note together, continued from another view and returned to the first. The first view picked up the answer and remembered it through a refresh. The next reply depended on information supplied from the other view. This checked continuity as well as appearance.
+
+### Verifying the correction
+
+During a timed exercise the tester submitted a picture and a short note while another action ran. The tester pressed send twice, refreshed the page and checked whether the answer identified the picture and repeated a fresh value from the note. It did both with only one follow up. A separate trial verified that stopping the task withdrew a pending correction.
