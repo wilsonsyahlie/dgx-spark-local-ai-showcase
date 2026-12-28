@@ -2963,3 +2963,7 @@ A test conversation continued across a refresh and kept both replies in order. S
 ### An attachment across an upgrade
 
 A fictional slide deck with a unique title helped distinguish a routing error from a reading error. The older page reproduced the refusal and the updated page returned the title. Changing the recipient elsewhere paused a later transfer until the choice was confirmed.
+
+### Checking the contents
+
+A fictional packet held different clues in reports, a spreadsheet, a presentation and a portable document. Separate conversations recovered the clues. Additional cases covered repeated names, scanned pages and a locked entry beside a readable one.

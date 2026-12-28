@@ -4673,3 +4673,7 @@ During a long reply, a reader could still adjust reasoning but could no longer c
 ### Check the recipient before moving the file
 
 An older page kept showing a familiar assistant name even after the conversation moved on. The message was declined, but only after the attachment had travelled. The repair checked the recipient early and kept the draft ready for a deliberate choice if the conversation changed.
+
+### Reading the documents inside a folder
+
+A successful upload once produced an inventory when the reader needed the actual contents. We kept the path of each document alongside the text and gave every member a separate working name. Two reports with matching filenames could then be distinguished by folder, and a damaged document could be named without dropping its neighbours.
