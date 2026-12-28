@@ -2967,3 +2967,7 @@ A fictional slide deck with a unique title helped distinguish a routing error fr
 ### Checking the contents
 
 A fictional packet held different clues in reports, a spreadsheet, a presentation and a portable document. Separate conversations recovered the clues. Additional cases covered repeated names, scanned pages and a locked entry beside a readable one.
+
+### Checking the packet
+
+The test opened the downloaded archive and compared every entry against its original. It covered shared filenames, different writing systems and a transfer interrupted partway through. Signing out and returning checked that the link still led to the right packet after sign-in.

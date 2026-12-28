@@ -4677,3 +4677,7 @@ An older page kept showing a familiar assistant name even after the conversation
 ### Reading the documents inside a folder
 
 A successful upload once produced an inventory when the reader needed the actual contents. We kept the path of each document alongside the text and gave every member a separate working name. Two reports with matching filenames could then be distinguished by folder, and a damaged document could be named without dropping its neighbours.
+
+### A delivery is more than a list of links
+
+Readers wanted to save a complete packet in one step. The browser could already retrieve each approved document, so it gained a way to collect the documents from a single reply. Earlier responses benefited too. When names collided, each file kept its own place in the packet.
