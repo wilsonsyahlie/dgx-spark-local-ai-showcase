@@ -2991,3 +2991,7 @@ A short reply can hide a missing middle. We gave the writer a longer passage wit
 ### What a review can prove
 
 We tried a small assignment with different writers. We checked who opened the files and what came back to the original conversation. We also tried withholding evidence of a read. The workflow reported the missing review. Reading code and running it answer different questions, so the review report says which checks actually took place.
+
+### Reading what the camera would see
+
+We decoded the symbol from browser screenshots after the layout had resized it. That let us test whether the code was still legible on a narrow screen. We also tried reopening the page when a separate status request failed. These checks covered the handoff up to the camera. A real phone still has to complete the connection.

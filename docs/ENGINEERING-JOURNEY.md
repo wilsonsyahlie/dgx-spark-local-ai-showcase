@@ -4701,3 +4701,7 @@ An assistant said it could divide a task between a writer and a reviewer. A dire
 ### When a successful demo hid a missing handoff
 
 A team of assistants looked convincing in a demonstration. A later request stalled before a writer ever picked it up. We changed the workflow to look for evidence that the writer had saved a file and the reviewers had opened it. That made a missed handoff visible to the person who asked for the work.
+
+### How the phone reads a pairing address
+
+A pairing address looked like something a browser could open. The mobile app read it only through its own scanner. That detail changed the design. We gave the person holding the phone a code to scan on another screen and a manual path for the times they had only the phone.
