@@ -4649,3 +4649,7 @@ Copying a familiar interface looked straightforward. The harder requirement was 
 ### A sign-in screen needs somewhere to go
 
 The first version verified the person and stopped. The privacy question was real, but the result left the user staring at a close button. After the owner decided who could administer the environment, the next version opened a separate conversation space. We kept the distinction between sharing a machine and sharing a conversation explicit.
+
+### Following the work between screens
+
+An attachment could leave someone staring at a quiet page for minutes. Showing which tool was active helped answer a simple question. Was the work still moving? A speed estimate gave immediate feedback, while completed counts gave a firmer basis for comparison later. A second screen needed to continue the same conversation without asking the person to copy their request.

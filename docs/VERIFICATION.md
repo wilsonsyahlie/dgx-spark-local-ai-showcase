@@ -2939,3 +2939,7 @@ A disposable identity let us test the successful path through a restart without 
 ### A better test than a greeting
 
 We sent an image and a text file with a fresh random value. The assistant had to identify the color, read the value and recall it in a follow-up. Refreshing the page while it worked also checked that the conversation survived a reload. The test used a disposable identity, so the owner could keep their sign-in details private.
+
+### The return trip
+
+A refresh during a test exposed a history lookup error. After correcting it, the tester submitted a picture and a note together, continued from another view and returned to the first. The first view picked up the answer and remembered it through a refresh. The next reply depended on information supplied from the other view. This checked continuity as well as appearance.
