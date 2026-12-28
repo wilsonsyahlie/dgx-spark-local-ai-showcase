@@ -2925,3 +2925,7 @@ A generated rectangle provided a known answer without exposing a real desktop. T
 ### Testing beyond the greeting
 
 A browser at phone width submitted a long message with images and files. The reply came back after the page refreshed. We checked that a repeated tap did not duplicate the job and tested how the application handled an altered message. The privacy review also recorded a limit of browser encryption. The party delivering the page still has to be trusted to deliver the intended code.
+
+### Testing what stays closed
+
+We used a temporary identity to test a repeated tap, a refresh and a restart. We also checked that the original sign-in code could no longer be used after replacement. The most important test asked whether the page could accept a document before the privacy requirement was met. That action remained unavailable.

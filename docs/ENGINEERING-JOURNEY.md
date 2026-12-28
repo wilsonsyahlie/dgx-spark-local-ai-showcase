@@ -4641,3 +4641,7 @@ An assistant that watches a screen and listens to speech has an unusual testing 
 ### A phone conversation that can finish a task
 
 A greeting was a poor test of a new chat interface. It proved that the assistant could reply but said nothing about whether it could do the same work as the desktop client. We switched to the existing coding workflow and tested a file edit, then asked the assistant to read a short value from an attachment.
+
+### When sign-in is only the first step
+
+Copying a familiar interface looked straightforward. The harder requirement was deciding who could read material while it was being processed. A separate name and a fresh sign-in page could not answer that question. We kept sensitive functions unavailable and made the limitation visible before anyone could submit content.
