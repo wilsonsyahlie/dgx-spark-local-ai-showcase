@@ -2921,3 +2921,7 @@ We simulated a user signing out, changing workspaces and deliberately turning ac
 ### Testing without watching someone work
 
 A generated rectangle provided a known answer without exposing a real desktop. The assistant identified its color. Separate checks exercised startup with hardware interactions suppressed and rejected unauthenticated connections. Voice recognition in a real room and pointer control remain outside that evidence.
+
+### Testing beyond the greeting
+
+A browser at phone width submitted a long message with images and files. The reply came back after the page refreshed. We checked that a repeated tap did not duplicate the job and tested how the application handled an altered message. The privacy review also recorded a limit of browser encryption. The party delivering the page still has to be trusted to deliver the intended code.
