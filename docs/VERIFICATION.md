@@ -2929,3 +2929,9 @@ A browser at phone width submitted a long message with images and files. The rep
 ### Testing what stays closed
 
 We used a temporary identity to test a repeated tap, a refresh and a restart. We also checked that the original sign-in code could no longer be used after replacement. The most important test asked whether the page could accept a document before the privacy requirement was met. That action remained unavailable.
+
+### A small change with two edges
+
+A form displayed a minimum length. To verify a change, we tried a value just below the boundary and another exactly on it. We checked the shorter example directly against the receiving application too. That extra check matters because a browser can stop an invalid submission before the receiving application ever sees it.
+
+A disposable identity let us test the successful path through a restart without using the owner's real sign-in details. We then refreshed the real page at phone width to verify the updated guidance.
