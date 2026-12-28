@@ -2987,3 +2987,7 @@ We hid one fictional packet and kept another visible. Then we hid both, reopened
 ### Checking what arrived
 
 A short reply can hide a missing middle. We gave the writer a longer passage with numbered lines and distinct markers at both ends. The returned passage matched the original exactly. We also compared a downloaded example against the saved file. These checks cover the examples we tried. They do not guarantee that every future assignment will be complete.
+
+### What a review can prove
+
+We tried a small assignment with different writers. We checked who opened the files and what came back to the original conversation. We also tried withholding evidence of a read. The workflow reported the missing review. Reading code and running it answer different questions, so the review report says which checks actually took place.

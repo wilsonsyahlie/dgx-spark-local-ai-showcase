@@ -4697,3 +4697,7 @@ Keeping the latest documents close to the writing area solved a discovery proble
 ### Seeing who did the work
 
 An assistant said it could divide a task between a writer and a reviewer. A direct test worked, yet a new chat opened with delegation turned off. We fixed the starting choice in the composer and tried an ordinary request. Watching the writer finish and the reviewer pick up the same file gave us evidence that the handoff happened.
+
+### When a successful demo hid a missing handoff
+
+A team of assistants looked convincing in a demonstration. A later request stalled before a writer ever picked it up. We changed the workflow to look for evidence that the writer had saved a file and the reviewers had opened it. That made a missed handoff visible to the person who asked for the work.
