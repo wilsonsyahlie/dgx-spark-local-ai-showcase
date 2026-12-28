@@ -2983,3 +2983,7 @@ We gave fictional projects the same number of files. Counting them would have mi
 ### What should come back
 
 We hid one fictional packet and kept another visible. Then we hid both, reopened the page and checked that the reader still had a way to bring them back. Replacing a file under the same name made the revised packet visible again. The preference belongs to a particular edition of the work.
+
+### Checking what arrived
+
+A short reply can hide a missing middle. We gave the writer a longer passage with numbered lines and distinct markers at both ends. The returned passage matched the original exactly. We also compared a downloaded example against the saved file. These checks cover the examples we tried. They do not guarantee that every future assignment will be complete.

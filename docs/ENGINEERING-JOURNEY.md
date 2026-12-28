@@ -4693,3 +4693,7 @@ A download button worked perfectly and delivered the wrong revision. An earlier 
 ### Letting the reader clear the desk
 
 Keeping the latest documents close to the writing area solved a discovery problem. It also left a prominent reminder in the way long after the reader had finished. We added a small close control to each group. A compact link brings the shortcuts back, while the original files remain in the conversation.
+
+### Seeing who did the work
+
+An assistant said it could divide a task between a writer and a reviewer. A direct test worked, yet a new chat opened with delegation turned off. We fixed the starting choice in the composer and tried an ordinary request. Watching the writer finish and the reviewer pick up the same file gave us evidence that the handoff happened.
