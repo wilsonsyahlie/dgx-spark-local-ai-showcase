@@ -4661,3 +4661,7 @@ A person who forgot an attachment once had to choose between waiting and stoppin
 ### A spreadsheet is not just a filename
 
 A reader kept trying to open a workbook with the wrong tool. The useful diagnosis came from looking at the file format and recognising when an unlocked copy was necessary. We also tested the other end of the task. A short request for a report had to produce an editable document, a legible table and a clear recommendation.
+
+### The handoff should feel ordinary
+
+A helper produced a useful file and then told its reader the filename. That left the person looking for a way to open it. We changed the handoff so a finished document comes with a link that asks the reader to sign in. We also gave the writer a visible choice of assistant while keeping the familiar default.

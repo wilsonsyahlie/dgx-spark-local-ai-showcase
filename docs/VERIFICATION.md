@@ -2951,3 +2951,7 @@ During a timed exercise the tester submitted a picture and a short note while an
 ### Read the result as a recipient would
 
 We followed a fictional workbook into a finished report and checked the totals against the original sheets. We inspected the rendered page and compared downloaded files with the originals. A deliberately broken formula showed why a workbook that opens successfully can still give the wrong answer.
+
+### Keep the draft through a change
+
+We used fictional figures to test a report, a workbook and a slide deck. We checked the contents after downloading each file. We also changed assistants from another screen with an unsent draft open. The writer could confirm the change before sharing that draft.
