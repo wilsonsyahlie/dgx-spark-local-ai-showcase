@@ -4657,3 +4657,7 @@ An attachment could leave someone staring at a quiet page for minutes. Showing w
 ### A correction while work continues
 
 A person who forgot an attachment once had to choose between waiting and stopping the task. We kept the file picker available and showed when a follow up was still waiting to be read. We also gave each conversation its own effort choice. A change takes effect at the next step, so the controls explain when a correction can be used.
+
+### A spreadsheet is not just a filename
+
+A reader kept trying to open a workbook with the wrong tool. The useful diagnosis came from looking at the file format and recognising when an unlocked copy was necessary. We also tested the other end of the task. A short request for a report had to produce an editable document, a legible table and a clear recommendation.

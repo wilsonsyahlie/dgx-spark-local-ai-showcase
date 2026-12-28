@@ -2947,3 +2947,7 @@ A refresh during a test exposed a history lookup error. After correcting it, the
 ### Verifying the correction
 
 During a timed exercise the tester submitted a picture and a short note while another action ran. The tester pressed send twice, refreshed the page and checked whether the answer identified the picture and repeated a fresh value from the note. It did both with only one follow up. A separate trial verified that stopping the task withdrew a pending correction.
+
+### Read the result as a recipient would
+
+We followed a fictional workbook into a finished report and checked the totals against the original sheets. We inspected the rendered page and compared downloaded files with the originals. A deliberately broken formula showed why a workbook that opens successfully can still give the wrong answer.
