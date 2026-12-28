@@ -2955,3 +2955,7 @@ We followed a fictional workbook into a finished report and checked the totals a
 ### Keep the draft through a change
 
 We used fictional figures to test a report, a workbook and a slide deck. We checked the contents after downloading each file. We also changed assistants from another screen with an unsent draft open. The writer could confirm the change before sharing that draft.
+
+### A switch in the middle of a conversation
+
+A test conversation continued across a refresh and kept both replies in order. Small and large screens showed the same choices. Simulated failures kept an unsent draft available and required a deliberate choice before sending it again.

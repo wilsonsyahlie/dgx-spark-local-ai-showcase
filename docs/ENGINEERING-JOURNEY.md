@@ -4665,3 +4665,7 @@ A reader kept trying to open a workbook with the wrong tool. The useful diagnosi
 ### The handoff should feel ordinary
 
 A helper produced a useful file and then told its reader the filename. That left the person looking for a way to open it. We changed the handoff so a finished document comes with a link that asks the reader to sign in. We also gave the writer a visible choice of assistant while keeping the familiar default.
+
+### Who answers next?
+
+During a long reply, a reader could still adjust reasoning but could no longer choose who would answer next. We made both choices visible and explained when a change would take effect. Steering stayed with the assistant already working. A separate cancel action let the reader withdraw the change without interrupting the answer.
