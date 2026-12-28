@@ -4669,3 +4669,7 @@ A helper produced a useful file and then told its reader the filename. That left
 ### Who answers next?
 
 During a long reply, a reader could still adjust reasoning but could no longer choose who would answer next. We made both choices visible and explained when a change would take effect. Steering stayed with the assistant already working. A separate cancel action let the reader withdraw the change without interrupting the answer.
+
+### Check the recipient before moving the file
+
+An older page kept showing a familiar assistant name even after the conversation moved on. The message was declined, but only after the attachment had travelled. The repair checked the recipient early and kept the draft ready for a deliberate choice if the conversation changed.

@@ -2959,3 +2959,7 @@ We used fictional figures to test a report, a workbook and a slide deck. We chec
 ### A switch in the middle of a conversation
 
 A test conversation continued across a refresh and kept both replies in order. Small and large screens showed the same choices. Simulated failures kept an unsent draft available and required a deliberate choice before sending it again.
+
+### An attachment across an upgrade
+
+A fictional slide deck with a unique title helped distinguish a routing error from a reading error. The older page reproduced the refusal and the updated page returned the title. Changing the recipient elsewhere paused a later transfer until the choice was confirmed.
