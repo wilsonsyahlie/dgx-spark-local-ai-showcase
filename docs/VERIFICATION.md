@@ -2935,3 +2935,7 @@ We used a temporary identity to test a repeated tap, a refresh and a restart. We
 A form displayed a minimum length. To verify a change, we tried a value just below the boundary and another exactly on it. We checked the shorter example directly against the receiving application too. That extra check matters because a browser can stop an invalid submission before the receiving application ever sees it.
 
 A disposable identity let us test the successful path through a restart without using the owner's real sign-in details. We then refreshed the real page at phone width to verify the updated guidance.
+
+### A better test than a greeting
+
+We sent an image and a text file with a fresh random value. The assistant had to identify the color, read the value and recall it in a follow-up. Refreshing the page while it worked also checked that the conversation survived a reload. The test used a disposable identity, so the owner could keep their sign-in details private.

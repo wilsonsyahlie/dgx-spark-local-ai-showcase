@@ -4645,3 +4645,7 @@ A greeting was a poor test of a new chat interface. It proved that the assistant
 ### When sign-in is only the first step
 
 Copying a familiar interface looked straightforward. The harder requirement was deciding who could read material while it was being processed. A separate name and a fresh sign-in page could not answer that question. We kept sensitive functions unavailable and made the limitation visible before anyone could submit content.
+
+### A sign-in screen needs somewhere to go
+
+The first version verified the person and stopped. The privacy question was real, but the result left the user staring at a close button. After the owner decided who could administer the environment, the next version opened a separate conversation space. We kept the distinction between sharing a machine and sharing a conversation explicit.
