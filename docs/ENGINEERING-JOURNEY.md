@@ -4713,3 +4713,7 @@ The job list said a run had finished. The reviewers had asked for changes. A rul
 ### A reply can still mean try again
 
 We retired a collaboration experiment after too many requests needed manual attention. The useful part was a question that fit the existing coding workflow. What would convince a reviewer that a proposed fix was wrong? Separating correctness from regression testing made it easier to give the author a concrete example and to explain when another attempt would simply repeat a mistake.
+
+### Looking past a running process
+
+A program seemed responsive until I checked the window a user would see. An error dialog had taken the place of the opening screen. I added a check for the intended window under an ordinary account.

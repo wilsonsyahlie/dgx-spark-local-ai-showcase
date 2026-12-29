@@ -3003,3 +3003,7 @@ Two readers can notice the same defect at the same time. We treated that as agre
 ### Follow the work into the saved file
 
 A small exercise traced a suggestion through review into a saved file and checked its behavior across a range of inputs. A separate deliberately wrong answer tested whether reviewers would object. That second exercise caught a formatting problem in the handoff itself. Preserving line breaks let ordinary code travel through the same checks that protect private information.
+
+### Testing motion with color
+
+A still frame can make a frozen preview look healthy. I used a repeating sequence of colors and checked that the pixels changed as playback time advanced. That let me test motion without collecting an image of a real desktop.
