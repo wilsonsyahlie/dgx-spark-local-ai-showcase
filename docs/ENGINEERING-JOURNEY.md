@@ -4725,3 +4725,7 @@ A reader can have a large collection in view while owning only a small catalogue
 ### When a running computer appears to be off
 
 A new virtual desktop was already displaying a setup screen while its management page reported that the guest was down. The page relied on a helper inside the operating system to populate a list of addresses. That helper was unavailable during installation. We checked the actual display before deciding whether to intervene.
+
+### Retiring a completed experiment
+
+A long finished experiment still started automatically. A quiet application alone would have been a poor reason to discard its data. The owner confirmed the retirement and chose to keep no backup. We first checked that the storage belonged exclusively to that experiment.

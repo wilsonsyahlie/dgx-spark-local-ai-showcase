@@ -3015,3 +3015,7 @@ We checked for unfinished work and compared the saved copy against the original 
 ### What a first boot proves
 
 We checked that the installer was genuine and that the other virtual computers kept their settings. Watching the correct edition reach its licence screen established that the new machine could boot. It left several separate questions open, including sign in, speech input and how the desktop would behave after a viewer disconnected.
+
+### Verifying the neighbors
+
+Retirement had two outcomes to check. The old entry and temporary copies had to be gone. The remaining guests had to keep their original settings and continue running. We checked both, including the difference between memory assigned to a guest and what it had actually occupied.
