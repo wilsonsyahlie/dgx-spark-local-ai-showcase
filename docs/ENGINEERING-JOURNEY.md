@@ -4757,3 +4757,7 @@ A desktop assistant offered a person a choice between approving and rejecting a 
 ### Keeping a familiar name visible
 
 A replacement desktop app had a new name, but the computer still appeared under the old one. A shortcut that mentioned only the new name left people guessing what to select. We put the name they would see next beside the action they needed to take. The final choice stayed in the familiar console menu.
+
+## Keeping a seasonal switch consistent
+
+A new event reward was visible before its corresponding product appeared in the shop. This made it important to check availability separately from the active selection and keep the previous product out of the purchase path.

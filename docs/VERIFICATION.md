@@ -3047,3 +3047,7 @@ A visible shortcut was only one way the old assistant could start. We found a se
 ### Testing a shortcut when the dashboard is slow
 
 We tried opening the shortcut while the dashboard was still waiting for a status update, then tried again after the update failed. We repeated the check on narrow screens and after a refresh. A clean browser reached the sign-in screen. We recorded that boundary so nobody would mistake the check for a full desktop session.
+
+## Checking seasonal catalog changes
+
+Isolated browser and command tests covered a missing listing, a changed price, duplicate requests and interrupted operations. The live catalog lacked the requested item. Verification covered the current selection and purchase guard without spending resources.

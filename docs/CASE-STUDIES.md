@@ -2052,3 +2052,7 @@ An ordered preference changed while the previous selection was still available. 
 ## Recovering a cancelled action
 
 A changing interface could invalidate a control just before activation. The safety check stopped the click, but the controller waited indefinitely for new information. A limited number of fresh checks now gives the workflow a way to recover even when the screen stays unchanged.
+
+## A product change across two controls
+
+A dashboard and a chat command shared a purchase workflow. Changing the label alone would have left both controls buying the previous item. The updated workflow checks the catalog identity, the inventory change and the resulting item together. An unavailable listing stops the purchase.
