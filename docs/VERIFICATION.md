@@ -3011,3 +3011,7 @@ A still frame can make a frozen preview look healthy. I used a repeating sequenc
 ### Check both sides of a retirement
 
 We checked for unfinished work and compared the saved copy against the original after the application stopped. We also checked that the old access path closed and nearby work continued. Those checks answered different questions. A missing shortcut alone would have told us little about what was still running.
+
+### What a first boot proves
+
+We checked that the installer was genuine and that the other virtual computers kept their settings. Watching the correct edition reach its licence screen established that the new machine could boot. It left several separate questions open, including sign in, speech input and how the desktop would behave after a viewer disconnected.

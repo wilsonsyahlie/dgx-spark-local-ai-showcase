@@ -4721,3 +4721,7 @@ A program seemed responsive until I checked the window a user would see. An erro
 ### Retiring a library tool
 
 A reader can have a large collection in view while owning only a small catalogue. When we retired a library tool, the first question was which records it actually owned. That distinction let us preserve the collection in place and keep a separate recovery copy of the catalogue.
+
+### When a running computer appears to be off
+
+A new virtual desktop was already displaying a setup screen while its management page reported that the guest was down. The page relied on a helper inside the operating system to populate a list of addresses. That helper was unavailable during installation. We checked the actual display before deciding whether to intervene.
