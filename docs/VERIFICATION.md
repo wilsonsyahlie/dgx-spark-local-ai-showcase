@@ -3073,3 +3073,7 @@ A player can repeat the same mistake often enough to make it look like a lesson.
 ### Resuming the right game
 
 A restored screen is an incomplete test. The player had to load the same point in the game, retain the lessons it had already learned and record new actions. A separate probe advanced a copy of the saved device before the player took control. A deliberate pause had to remain a pause, even with a perfectly readable save.
+
+### Breaking the example on purpose
+
+We froze the light, hid it on a black field and disconnected the controls in separate trials. Each fault failed the check. We also compared the restart images and found a small difference near a rounded corner after a simulated tap. Checking the position and colour of the light gave us a way to tell whether the player had actually returned to the starting state.

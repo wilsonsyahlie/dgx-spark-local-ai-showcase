@@ -4781,3 +4781,7 @@ A player that could pick a destination still had a hidden advantage. Someone els
 ### When the player vanished overnight
 
 An experiment left running overnight looked dead in the morning. The browser showed a connection error. The last recorded move, game snapshot and learning history were still there. The computer had restarted and the player had never been told to start again. The repair distinguished an interrupted game from one the player had deliberately paused.
+
+### Can the player see what changed?
+
+A score can go up while the play area stays black. We tried a tiny game where pressing a key or tapping a surface moves a light. We captured the board before the action, after it and after restarting. Looking just at the board kept the changing score from fooling the test.
