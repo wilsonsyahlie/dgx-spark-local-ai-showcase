@@ -4737,3 +4737,7 @@ A welcome screen can be a misleading finish line. In a new desktop experiment we
 ### Giving a voice interface a keyboard
 
 A remote desktop had no microphone. Its assistant had a text panel, but that panel only displayed messages. A small input field could reuse the same request handling as speech. The new control keeps a draft when the connection is missing and gives a clear indication when the assistant is asleep.
+
+### A precise question before an action
+
+A desktop assistant could describe an action before it had actually run. Remote use made that gap particularly confusing. The new conversation flow separates the proposed steps from the result. A person sees what would happen and can accept or reject that specific proposal. A casual yes in the conversation cannot authorize a change.

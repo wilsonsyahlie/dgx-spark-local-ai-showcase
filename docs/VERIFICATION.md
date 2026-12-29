@@ -3027,3 +3027,7 @@ Two independent observations helped close the task. The new user was enabled and
 ### Testing the whole conversation
 
 A text box that clears when someone presses Enter can give a false impression of success. We supplied a synthetic image and asked a question about it through the new control. The reply appeared in the client and correctly described the image. Putting the assistant back to sleep disabled sending again. No personal desktop content was needed for that check.
+
+### An old button should stay old
+
+We tested a second click on a button that had already been used, then tried the same button while a different question was open. Neither attempt granted permission. A separate exercise used a synthetic picture to check the answer path without sending a personal desktop image. These tests leave the live conversation for the owner to confirm.
