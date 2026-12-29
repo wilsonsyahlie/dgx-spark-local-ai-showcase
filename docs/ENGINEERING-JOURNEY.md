@@ -4765,3 +4765,7 @@ A new event reward was visible before its corresponding product appeared in the 
 ### Watching a game agent make choices
 
 An animated screen made a poor test of decision making. A scene could move while the player did nothing. An existing game viewer already showed a history of choices. Adapting that history to the new player made it possible to compare a choice with the next visible change in the game.
+
+### Who found the route?
+
+A player that picked destinations still relied on software to plan the walk. A follow-up experiment gave the player nearby terrain, game text and access to a reference collection. It had to select its reading, write a guide and choose the buttons itself. The display separated the guide from the record of what actually happened.

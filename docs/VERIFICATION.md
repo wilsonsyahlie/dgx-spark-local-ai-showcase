@@ -3055,3 +3055,7 @@ Isolated browser and command tests covered a missing listing, a changed price, d
 ### What the opening minutes proved
 
 The player left the starting room and reached a new location. The record showed a sequence of choices and a save event along the way. In a separate test the controller rejected a choice outside the available menu. The opening minutes gave evidence of control. They could not tell us whether the player would finish the game.
+
+### A useful wrong turn
+
+A test changed the destination while keeping the starting position fixed. The player once repeated its earlier direction and missed the new target. Recording the proposed controls alongside the actual movement made that error visible. The test was useful precisely because the controller did not quietly correct the direction.
