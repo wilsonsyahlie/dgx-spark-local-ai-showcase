@@ -4785,3 +4785,7 @@ An experiment left running overnight looked dead in the morning. The browser sho
 ### Can the player see what changed?
 
 A score can go up while the play area stays black. We tried a tiny game where pressing a key or tapping a surface moves a light. We captured the board before the action, after it and after restarting. Looking just at the board kept the changing score from fooling the test.
+
+### A finished game needs more than a count
+
+Our editing guide let a developer use a fixed number of attempts to improve a game. The same choice appeared in the helper that saves progress. Changing only the guide could leave the player with an unfinished feature when work resumed. We aligned both defaults with the goal of delivering a playable result.

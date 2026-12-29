@@ -3077,3 +3077,7 @@ A restored screen is an incomplete test. The player had to load the same point i
 ### Breaking the example on purpose
 
 We froze the light, hid it on a black field and disconnected the controls in separate trials. Each fault failed the check. We also compared the restart images and found a small difference near a rounded corner after a simulated tap. Checking the position and colour of the light gave us a way to tell whether the player had actually returned to the starting state.
+
+### Reopen the work midway
+
+We made a sample journal, took it past the old stopping point and reopened it. The next action still called for improvement. We then tried a deliberately short assignment and confirmed that its own stopping point held. Keeping both cases in the test made the distinction between an inherited default and a deliberate choice observable.
