@@ -3039,3 +3039,7 @@ A test that supplied its own headers had missed the problem. A small browser win
 ### A button can move
 
 A link looked harmless on the page we checked. A scroll earlier in the same sequence could move another button into that position. A test now compares a direct click with one that follows a change of view. The second case needs a fresh decision. A separate check made sure that typing into an editor and submitting a dialog were treated differently.
+
+### Looking beyond the visible icon
+
+A visible shortcut was only one way the old assistant could start. We found a separate listener that could come back when someone signed in. We checked both paths and kept a recovery copy. We also learned to check hearing and speaking separately. A quiet assistant can still be configured to listen.

@@ -4749,3 +4749,7 @@ A setup page loaded correctly and refused the person who opened it. The browser 
 ### Keeping meaningful questions visible
 
 Repeated requests for permission to navigate can make the important requests harder to recognize. The assistant can now take common browsing steps on its own and still pause when an action may send something, spend money or remove data. Uncertain actions remain a question for the person in control.
+
+### When a question gives no context
+
+A desktop assistant offered a person a choice between approving and rejecting a click. It showed the point on the screen and left out what the choice meant. The missing detail was a request for permission to use personal data. The experience led us to replace that interaction with a simpler way to work directly from the keyboard.
