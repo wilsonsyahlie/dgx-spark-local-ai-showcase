@@ -3069,3 +3069,7 @@ A conversation could finish while the immediate goal still said to keep talking.
 ### Testing a lesson on unfamiliar screens
 
 A player can repeat the same mistake often enough to make it look like a lesson. We separated observations by screen signature and tested the new action scores on a different group. The player could keep acting when the evidence was weak. A better prediction score would still leave the most important question open. Could the player use what it had learned in a different game?
+
+### Resuming the right game
+
+A restored screen is an incomplete test. The player had to load the same point in the game, retain the lessons it had already learned and record new actions. A separate probe advanced a copy of the saved device before the player took control. A deliberate pause had to remain a pause, even with a perfectly readable save.

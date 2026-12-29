@@ -4777,3 +4777,7 @@ A player kept visiting a character for a reward. The objective sounded plausible
 ### Taking away the answer key
 
 A player that could pick a destination still had a hidden advantage. Someone else had marked the doors. In the next experiment the player started with a screen and a controller. It predicted what would happen when it tried an action and compared the result with the prediction. Sometimes the only thing that changed was an animation. Learning to distinguish motion from progress became part of the exercise.
+
+### When the player vanished overnight
+
+An experiment left running overnight looked dead in the morning. The browser showed a connection error. The last recorded move, game snapshot and learning history were still there. The computer had restarted and the player had never been told to start again. The repair distinguished an interrupted game from one the player had deliberately paused.
