@@ -4769,3 +4769,7 @@ An animated screen made a poor test of decision making. A scene could move while
 ### Who found the route?
 
 A player that picked destinations still relied on software to plan the walk. A follow-up experiment gave the player nearby terrain, game text and access to a reference collection. It had to select its reading, write a guide and choose the buttons itself. The display separated the guide from the record of what actually happened.
+
+### Remembering a wrong turn
+
+A player kept visiting a character for a reward. The objective sounded plausible, but an earlier summary had changed the source of the reward. The player needed to keep its guesses separate from what it had read. It also needed a record of which doors it had actually taken.

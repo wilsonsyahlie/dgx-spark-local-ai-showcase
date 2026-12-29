@@ -3059,3 +3059,9 @@ The player left the starting room and reached a new location. The record showed 
 ### A useful wrong turn
 
 A test changed the destination while keeping the starting position fixed. The player once repeated its earlier direction and missed the new target. Recording the proposed controls alongside the actual movement made that error visible. The test was useful precisely because the controller did not quietly correct the direction.
+
+### Returning to the same spot
+
+An exercise alternated between nearby tiles. Another returned to a familiar conversation after several screens of text. The player received a record of earlier attempts when the scene recurred. A change of inventory or health could distinguish genuine progress from a repeated scene. The next move still belonged to the player.
+
+A conversation could finish while the immediate goal still said to keep talking. A follow-up check distinguished an open dialogue from a return to field controls. The player then proposed a different action but still misread an obstacle in a simulated room.
