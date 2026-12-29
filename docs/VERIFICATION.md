@@ -2995,3 +2995,7 @@ We tried a small assignment with different writers. We checked who opened the fi
 ### Reading what the camera would see
 
 We decoded the symbol from browser screenshots after the layout had resized it. That let us test whether the code was still legible on a narrow screen. We also tried reopening the page when a separate status request failed. These checks covered the handoff up to the camera. A real phone still has to complete the connection.
+
+### Counting rounds fairly
+
+Two readers can notice the same defect at the same time. We treated that as agreement in a single review. Then we tried changing the wording of an explanation while keeping the issue label intact. That still counted as a repeat across rounds. A separate exercise checked that new findings could lead to another revision before the readers agreed.
