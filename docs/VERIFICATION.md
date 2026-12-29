@@ -3031,3 +3031,7 @@ A text box that clears when someone presses Enter can give a false impression of
 ### An old button should stay old
 
 We tested a second click on a button that had already been used, then tried the same button while a different question was open. Neither attempt granted permission. A separate exercise used a synthetic picture to check the answer path without sending a personal desktop image. These tests leave the live conversation for the owner to confirm.
+
+### Exercise the real submit button
+
+A test that supplied its own headers had missed the problem. A small browser window reproduced it with invented input. The corrected form could submit to itself while requests from elsewhere still failed. We also tried an incorrect setup code to check that the next safeguard remained in place.

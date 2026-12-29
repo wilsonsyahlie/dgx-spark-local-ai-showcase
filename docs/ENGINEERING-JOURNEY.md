@@ -4741,3 +4741,7 @@ A remote desktop had no microphone. Its assistant had a text panel, but that pan
 ### A precise question before an action
 
 A desktop assistant could describe an action before it had actually run. Remote use made that gap particularly confusing. The new conversation flow separates the proposed steps from the result. A person sees what would happen and can accept or reject that specific proposal. A casual yes in the conversation cannot authorize a change.
+
+### When a form rejects its own submission
+
+A setup page loaded correctly and refused the person who opened it. The browser had been asked to hide where requests came from, even on a submission back to the same page. The receiving side needed that information to check the request. We changed what the page shared with itself and kept the check.
