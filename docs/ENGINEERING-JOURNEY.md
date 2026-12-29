@@ -4745,3 +4745,7 @@ A desktop assistant could describe an action before it had actually run. Remote 
 ### When a form rejects its own submission
 
 A setup page loaded correctly and refused the person who opened it. The browser had been asked to hide where requests came from, even on a submission back to the same page. The receiving side needed that information to check the request. We changed what the page shared with itself and kept the check.
+
+### Keeping meaningful questions visible
+
+Repeated requests for permission to navigate can make the important requests harder to recognize. The assistant can now take common browsing steps on its own and still pause when an action may send something, spend money or remove data. Uncertain actions remain a question for the person in control.

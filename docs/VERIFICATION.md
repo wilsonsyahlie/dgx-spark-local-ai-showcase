@@ -3035,3 +3035,7 @@ We tested a second click on a button that had already been used, then tried the 
 ### Exercise the real submit button
 
 A test that supplied its own headers had missed the problem. A small browser window reproduced it with invented input. The corrected form could submit to itself while requests from elsewhere still failed. We also tried an incorrect setup code to check that the next safeguard remained in place.
+
+### A button can move
+
+A link looked harmless on the page we checked. A scroll earlier in the same sequence could move another button into that position. A test now compares a direct click with one that follows a change of view. The second case needs a fresh decision. A separate check made sure that typing into an editor and submitting a dialog were treated differently.
