@@ -3065,3 +3065,7 @@ A test changed the destination while keeping the starting position fixed. The pl
 An exercise alternated between nearby tiles. Another returned to a familiar conversation after several screens of text. The player received a record of earlier attempts when the scene recurred. A change of inventory or health could distinguish genuine progress from a repeated scene. The next move still belonged to the player.
 
 A conversation could finish while the immediate goal still said to keep talking. A follow-up check distinguished an open dialogue from a return to field controls. The player then proposed a different action but still misread an obstacle in a simulated room.
+
+### Testing a lesson on unfamiliar screens
+
+A player can repeat the same mistake often enough to make it look like a lesson. We separated observations by screen signature and tested the new action scores on a different group. The player could keep acting when the evidence was weak. A better prediction score would still leave the most important question open. Could the player use what it had learned in a different game?

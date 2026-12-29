@@ -4773,3 +4773,7 @@ A player that picked destinations still relied on software to plan the walk. A f
 ### Remembering a wrong turn
 
 A player kept visiting a character for a reward. The objective sounded plausible, but an earlier summary had changed the source of the reward. The player needed to keep its guesses separate from what it had read. It also needed a record of which doors it had actually taken.
+
+### Taking away the answer key
+
+A player that could pick a destination still had a hidden advantage. Someone else had marked the doors. In the next experiment the player started with a screen and a controller. It predicted what would happen when it tried an action and compared the result with the prediction. Sometimes the only thing that changed was an animation. Learning to distinguish motion from progress became part of the exercise.
