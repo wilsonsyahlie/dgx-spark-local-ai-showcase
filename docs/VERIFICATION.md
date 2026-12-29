@@ -3081,3 +3081,7 @@ We froze the light, hid it on a black field and disconnected the controls in sep
 ### Reopen the work midway
 
 We made a sample journal, took it past the old stopping point and reopened it. The next action still called for improvement. We then tried a deliberately short assignment and confirmed that its own stopping point held. Keeping both cases in the test made the distinction between an inherited default and a deliberate choice observable.
+
+### When the map disagrees
+
+A draft note confidently placed an exit the text had never located. Checking a second source exposed the assumption before play began. We also tested what happens when a picture changes under the same link. The player could still consult its notes without treating an unfamiliar picture as verified. The next question is whether those habits lead to better choices over time.

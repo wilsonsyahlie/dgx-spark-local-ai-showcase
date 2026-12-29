@@ -4789,3 +4789,7 @@ A score can go up while the play area stays black. We tried a tiny game where pr
 ### A finished game needs more than a count
 
 Our editing guide let a developer use a fixed number of attempts to improve a game. The same choice appeared in the helper that saves progress. Changing only the guide could leave the player with an unfinished feature when work resumed. We aligned both defaults with the goal of delivering a playable result.
+
+### A notebook for a new player
+
+What if a player could study a guide before touching the controls? We kept the notes separate from the player and let it choose what to look up. A picture from the guide can help the player recognize a landmark. Only the current screen can tell it whether it has arrived.
