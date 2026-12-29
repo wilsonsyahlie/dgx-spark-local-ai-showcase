@@ -3085,3 +3085,7 @@ We made a sample journal, took it past the old stopping point and reopened it. T
 ### When the map disagrees
 
 A draft note confidently placed an exit the text had never located. Checking a second source exposed the assumption before play began. We also tested what happens when a picture changes under the same link. The player could still consult its notes without treating an unfamiliar picture as verified. The next question is whether those habits lead to better choices over time.
+
+### Try a keyboard and a smaller screen
+
+A simple control changed its label after a keypress or tap. We inspected the focus indicator and captured the screen before and after activation. Then we deliberately let a transition keep running when the viewer preferred less motion. The narrow screen check flagged it even though the label was correct.

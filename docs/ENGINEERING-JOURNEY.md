@@ -4793,3 +4793,7 @@ Our editing guide let a developer use a fixed number of attempts to improve a ga
 ### A notebook for a new player
 
 What if a player could study a guide before touching the controls? We kept the notes separate from the player and let it choose what to look up. A picture from the guide can help the player recognize a landmark. Only the current screen can tell it whether it has arrived.
+
+### Decide what the motion should explain
+
+A changing total and a drawer opening over a page serve different purposes. The total needs a stable place for every digit. The drawer needs to show what moved while keeping the controls reachable. We wrote guidance that starts with the action a person needs to follow and checks whether the product already has a suitable component.
