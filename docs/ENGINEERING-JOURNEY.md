@@ -4709,3 +4709,7 @@ A pairing address looked like something a browser could open. The mobile app rea
 ### When a finished job still needs work
 
 The job list said a run had finished. The reviewers had asked for changes. A rule meant to prevent loops had also stopped useful progress. We made the next decision depend on the unresolved finding. A new problem deserved another attempt. The same problem coming back after a revision deserved a pause and an explanation.
+
+### A reply can still mean try again
+
+We retired a collaboration experiment after too many requests needed manual attention. The useful part was a question that fit the existing coding workflow. What would convince a reviewer that a proposed fix was wrong? Separating correctness from regression testing made it easier to give the author a concrete example and to explain when another attempt would simply repeat a mistake.

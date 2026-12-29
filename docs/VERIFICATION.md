@@ -2999,3 +2999,7 @@ We decoded the symbol from browser screenshots after the layout had resized it. 
 ### Counting rounds fairly
 
 Two readers can notice the same defect at the same time. We treated that as agreement in a single review. Then we tried changing the wording of an explanation while keeping the issue label intact. That still counted as a repeat across rounds. A separate exercise checked that new findings could lead to another revision before the readers agreed.
+
+### Follow the work into the saved file
+
+A small exercise traced a suggestion through review into a saved file and checked its behavior across a range of inputs. A separate deliberately wrong answer tested whether reviewers would object. That second exercise caught a formatting problem in the handoff itself. Preserving line breaks let ordinary code travel through the same checks that protect private information.
