@@ -4797,3 +4797,7 @@ What if a player could study a guide before touching the controls? We kept the n
 ### Decide what the motion should explain
 
 A changing total and a drawer opening over a page serve different purposes. The total needs a stable place for every digit. The drawer needs to show what moved while keeping the controls reachable. We wrote guidance that starts with the action a person needs to follow and checks whether the product already has a suitable component.
+
+### What would make you take another turn?
+
+Imagine a diver deciding whether to surface with a small haul or stay down for more. The next dive could be a personal challenge or a chance to try a different route. We built a creative guide that asks what would change the decision, how a player might exploit the rules and which idea is worth trying first. A chosen design stays in place when work resumes.

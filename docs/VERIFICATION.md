@@ -3089,3 +3089,7 @@ A draft note confidently placed an exit the text had never located. Checking a s
 ### Try a keyboard and a smaller screen
 
 A simple control changed its label after a keypress or tap. We inspected the focus indicator and captured the screen before and after activation. Then we deliberately let a transition keep running when the viewer preferred less motion. The narrow screen check flagged it even though the label was correct.
+
+### A correct score can hide a broken picture
+
+Our tiny exercise recognised a safe return, a bigger haul and a loss. A retry cleared the previous result. The automated checks passed, yet a glance at the pictures showed garbled shapes. We corrected the text encoding and replayed the same choices with keys and taps. The pictures finally matched the outcomes. Whether players enjoy the risk is still a question for people.
