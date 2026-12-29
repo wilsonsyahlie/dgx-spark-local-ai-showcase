@@ -3007,3 +3007,7 @@ A small exercise traced a suggestion through review into a saved file and checke
 ### Testing motion with color
 
 A still frame can make a frozen preview look healthy. I used a repeating sequence of colors and checked that the pixels changed as playback time advanced. That let me test motion without collecting an image of a real desktop.
+
+### Check both sides of a retirement
+
+We checked for unfinished work and compared the saved copy against the original after the application stopped. We also checked that the old access path closed and nearby work continued. Those checks answered different questions. A missing shortcut alone would have told us little about what was still running.

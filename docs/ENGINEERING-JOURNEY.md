@@ -4717,3 +4717,7 @@ We retired a collaboration experiment after too many requests needed manual atte
 ### Looking past a running process
 
 A program seemed responsive until I checked the window a user would see. An error dialog had taken the place of the opening screen. I added a check for the intended window under an ordinary account.
+
+### Retiring a library tool
+
+A reader can have a large collection in view while owning only a small catalogue. When we retired a library tool, the first question was which records it actually owned. That distinction let us preserve the collection in place and keep a separate recovery copy of the catalogue.
