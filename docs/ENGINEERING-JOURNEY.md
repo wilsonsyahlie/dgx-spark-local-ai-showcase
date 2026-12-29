@@ -4733,3 +4733,7 @@ A long finished experiment still started automatically. A quiet application alon
 ### The desktop behind the welcome screen
 
 A welcome screen can be a misleading finish line. In a new desktop experiment we watched the focus move while an input window was opening. Checking the target again prevented us from relying on keystrokes that had gone to the wrong window.
+
+### Giving a voice interface a keyboard
+
+A remote desktop had no microphone. Its assistant had a text panel, but that panel only displayed messages. A small input field could reuse the same request handling as speech. The new control keeps a draft when the connection is missing and gives a clear indication when the assistant is asleep.

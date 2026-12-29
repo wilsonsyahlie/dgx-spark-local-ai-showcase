@@ -3023,3 +3023,7 @@ Retirement had two outcomes to check. The old entry and temporary copies had to 
 ### Looking beyond the welcome screen
 
 Two independent observations helped close the task. The new user was enabled and the active desktop belonged to that user. We closed the test window and left the desktop ready. This still left a future sign in and application behavior to be tested separately.
+
+### Testing the whole conversation
+
+A text box that clears when someone presses Enter can give a false impression of success. We supplied a synthetic image and asked a question about it through the new control. The reply appeared in the client and correctly described the image. Putting the assistant back to sleep disabled sending again. No personal desktop content was needed for that check.
