@@ -3043,3 +3043,7 @@ A link looked harmless on the page we checked. A scroll earlier in the same sequ
 ### Looking beyond the visible icon
 
 A visible shortcut was only one way the old assistant could start. We found a separate listener that could come back when someone signed in. We checked both paths and kept a recovery copy. We also learned to check hearing and speaking separately. A quiet assistant can still be configured to listen.
+
+### Testing a shortcut when the dashboard is slow
+
+We tried opening the shortcut while the dashboard was still waiting for a status update, then tried again after the update failed. We repeated the check on narrow screens and after a refresh. A clean browser reached the sign-in screen. We recorded that boundary so nobody would mistake the check for a full desktop session.

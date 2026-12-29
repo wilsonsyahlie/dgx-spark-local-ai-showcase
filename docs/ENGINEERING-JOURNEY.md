@@ -4753,3 +4753,7 @@ Repeated requests for permission to navigate can make the important requests har
 ### When a question gives no context
 
 A desktop assistant offered a person a choice between approving and rejecting a click. It showed the point on the screen and left out what the choice meant. The missing detail was a request for permission to use personal data. The experience led us to replace that interaction with a simpler way to work directly from the keyboard.
+
+### Keeping a familiar name visible
+
+A replacement desktop app had a new name, but the computer still appeared under the old one. A shortcut that mentioned only the new name left people guessing what to select. We put the name they would see next beside the action they needed to take. The final choice stayed in the familiar console menu.
