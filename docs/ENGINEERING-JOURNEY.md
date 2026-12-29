@@ -4729,3 +4729,7 @@ A new virtual desktop was already displaying a setup screen while its management
 ### Retiring a completed experiment
 
 A long finished experiment still started automatically. A quiet application alone would have been a poor reason to discard its data. The owner confirmed the retirement and chose to keep no backup. We first checked that the storage belonged exclusively to that experiment.
+
+### The desktop behind the welcome screen
+
+A welcome screen can be a misleading finish line. In a new desktop experiment we watched the focus move while an input window was opening. Checking the target again prevented us from relying on keystrokes that had gone to the wrong window.

@@ -3019,3 +3019,7 @@ We checked that the installer was genuine and that the other virtual computers k
 ### Verifying the neighbors
 
 Retirement had two outcomes to check. The old entry and temporary copies had to be gone. The remaining guests had to keep their original settings and continue running. We checked both, including the difference between memory assigned to a guest and what it had actually occupied.
+
+### Looking beyond the welcome screen
+
+Two independent observations helped close the task. The new user was enabled and the active desktop belonged to that user. We closed the test window and left the desktop ready. This still left a future sign in and application behavior to be tested separately.
