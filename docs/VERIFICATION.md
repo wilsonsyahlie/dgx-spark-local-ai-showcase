@@ -3051,3 +3051,7 @@ We tried opening the shortcut while the dashboard was still waiting for a status
 ## Checking seasonal catalog changes
 
 Isolated browser and command tests covered a missing listing, a changed price, duplicate requests and interrupted operations. The live catalog lacked the requested item. Verification covered the current selection and purchase guard without spending resources.
+
+### What the opening minutes proved
+
+The player left the starting room and reached a new location. The record showed a sequence of choices and a save event along the way. In a separate test the controller rejected a choice outside the available menu. The opening minutes gave evidence of control. They could not tell us whether the player would finish the game.

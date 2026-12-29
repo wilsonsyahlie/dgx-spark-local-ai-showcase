@@ -4761,3 +4761,7 @@ A replacement desktop app had a new name, but the computer still appeared under 
 ## Keeping a seasonal switch consistent
 
 A new event reward was visible before its corresponding product appeared in the shop. This made it important to check availability separately from the active selection and keep the previous product out of the purchase path.
+
+### Watching a game agent make choices
+
+An animated screen made a poor test of decision making. A scene could move while the player did nothing. An existing game viewer already showed a history of choices. Adapting that history to the new player made it possible to compare a choice with the next visible change in the game.
