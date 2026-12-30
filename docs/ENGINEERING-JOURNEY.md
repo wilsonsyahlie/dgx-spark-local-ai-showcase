@@ -4907,3 +4907,7 @@ A training dashboard needed to answer both “Which computer did I choose?” an
 ### Which address belongs to the device?
 
 A connection map used to tell you which devices were online but left you searching for their addresses. Selecting a device now reveals the addresses it reports. A virtual guest showed why this distinction matters. Traffic reached the guest through another machine, and displaying that machine’s address would have sent the reader to the wrong place.
+
+### Practising the difficult part
+
+A player could answer familiar questions correctly and still lose a game it had won before. A better exercise was to return to a place it had reached on its own, try different decisions and compare the consequences. We kept whole games in practice and gave the final exam a separate set of starting positions.

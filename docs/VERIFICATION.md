@@ -3199,3 +3199,7 @@ The exercise covered repeated taps, competing edits and a page refresh on small 
 ### Checking the map on a small screen
 
 We tapped each device on a phone layout, repeated the checks on a wider screen and tried keyboard selection. We also checked what happens when readings disappear during a refresh. The map clears unrelated details and labels an older report so the reader can tell how much to trust it.
+
+### Where the evidence ends
+
+Several attempts from a common save count as practice. A shortcut cannot earn a pass. We checked that earlier work stayed intact and used simulated games to test which parts of the learning method could travel. Proving transfer still requires playing another game.
