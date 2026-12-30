@@ -4899,3 +4899,7 @@ A player beat a difficult opponent and the training set gained dozens of useful 
 ### The familiar floor with a different exit
 
 A player found the way out of a cave several times. Each time, the learning system quietly discarded the useful move. It recognised the floor and assumed that returning there meant going backwards. We followed the player through the next door. That short stretch of the journey distinguished a real shortcut from a loop.
+
+### Two answers to a simple question
+
+A training dashboard needed to answer both “Which computer did I choose?” and “Which one is playing now?” The answers can differ while a game finishes. Showing both let the player request a change without losing a round or guessing whether the change had taken effect.

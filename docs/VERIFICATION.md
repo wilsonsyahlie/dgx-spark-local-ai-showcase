@@ -3191,3 +3191,7 @@ We kept a distinction between a victory during practice and a win on an independ
 ### Keeping the starting line fixed
 
 We gave a simulated player a shrinking group of games. Most of the survivors won, yet too few of the original starters reached the goal. The check correctly refused to advance the player. A separate exercise interrupted the run and verified that resuming kept the same starting games.
+
+### Checking an interrupted handoff
+
+The exercise covered repeated taps, competing edits and a page refresh on small and large screens. The preferred computer completed a learning round and then made decisions. A return trip was simulated separately so the live player could keep practising.
