@@ -4933,3 +4933,7 @@ Two workloads needed the same graphics hardware. Before changing ownership, the 
 ### What a wrong turn can teach
 
 An early player kept walking in circles. A failed journey might still contain a useful decision, and a winning journey might contain a detour. We changed the way the player learns so it can give credit to a useful step and discourage a repeated mistake when separate attempts tell the same story. The earlier player stays available for comparison.
+
+### A narrower way to reach a desktop
+
+Opening a desktop for remote use can unintentionally widen who can reach it. A small change limited access to selected devices and preserved the original settings for recovery. The work also separated two questions that often look like a single problem to the person connecting. Can the client reach the right destination, and can the person sign in?

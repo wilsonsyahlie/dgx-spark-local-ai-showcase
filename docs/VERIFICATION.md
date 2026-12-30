@@ -3223,3 +3223,7 @@ A desktop returned after a restart and its private administration channel follow
 ### Testing the next attempt
 
 We chose a difficult section from the earlier attempts before looking at the new results. We then compared progress from matching starts and kept interrupted journeys separate. This lets us ask whether the player escaped a familiar trap without mistaking a promising turn for a repeatable win.
+
+### Checking both directions
+
+The intended route returned the expected certificate on repeated checks. Alternate routes did not answer. These observations supported a limited claim about reachability. A successful interactive session still needs confirmation from the person using the desktop.
