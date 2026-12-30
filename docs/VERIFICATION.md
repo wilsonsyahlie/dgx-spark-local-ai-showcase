@@ -3139,3 +3139,7 @@ We replayed a failed exercise and checked the moment just before the outcome bec
 ### Separate practice from the exam
 
 We checked that preparing the examples in advance preserved every input and every word that counted toward the score. A short practice run can reveal a poor choice quickly. Only an independent play session can show whether the learner has earned its next milestone.
+
+### Replaying the near misses
+
+Our first rule would have ended some successful journeys. We replayed wins alongside failures and revised the rule until it spared every clean win in the sample. We also checked whether later lessons could still draw from earlier successes. Unseen routes will be the next test.

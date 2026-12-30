@@ -4845,3 +4845,7 @@ Two games kept going long after the group had lost its chance to pass. The fix w
 ### Faster practice and better play
 
 A larger batch can process more examples each second while giving the learner fewer opportunities to correct itself. We kept the example order fixed and measured both speed and mistakes on unfamiliar examples. We also let the existing run finish with its original settings so its result would remain meaningful.
+
+### Winning battles while walking in circles
+
+A learner looked busy because it kept winning fights. The destination stayed out of reach. We gave navigation its own measure of progress and let the learner spend extra time on deliberate practice. When a group could no longer pass, the coach kept the evidence and started another lesson from separate saves.
