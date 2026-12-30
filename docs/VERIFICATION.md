@@ -3155,3 +3155,7 @@ We paired the same questions, checked which replies reached the writing budget, 
 ### Check the work people expect to keep doing
 
 A greeting showed that a reply could get through. A picture and a structured tool request checked different parts of the experience. A small editing task went further. The assistant had to repair a failing example, preserve the test, and remember a handoff after a conversation summary. That gave us a practical check on continuity without using private conversations.
+
+### Following the brief through delivery
+
+We tried an unavailable source and a second attempt to issue the same edition. We also checked that a reader could edit an archived note without losing those edits on a retry. For the reviewed edition, we matched the delivered text to the prepared brief using its fingerprint. A delivery receipt still leaves open whether anyone read it.

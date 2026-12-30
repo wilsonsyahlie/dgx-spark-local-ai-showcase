@@ -4861,3 +4861,7 @@ A reader wanted to know if switching assistants would prevent refusals. In a con
 ### The name stayed the same
 
 A familiar assistant can greet someone after a switch even when the old engine is still answering. We kept the familiar name and checked a different detail behind the scenes. The running process had to point to the exact file we had tested. We also kept the earlier version with the information needed to bring it back.
+
+### When a headline loses its context
+
+A research brief made a speed improvement sound useful for everyday conversation. The biggest gain actually came from generating structured data under specific conditions. We kept the original reference beside the finding and gave a suggested comparison its own line. Readers could then decide whether the result applied to their work.
