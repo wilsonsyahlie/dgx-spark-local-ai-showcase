@@ -3215,3 +3215,7 @@ The test clip advanced on the remote display. Its tone appeared at the expected 
 ### A useful negative test
 
 We checked that the former download was unavailable and the old shortcut stayed gone after a refresh on wide and narrow screens. The connection that mattered stayed active. We recorded the next startup as untested.
+
+### What a successful restart proves
+
+A desktop returned after a restart and its private administration channel followed automatically. That established recoverability for the desktop. The underlying machine stayed up throughout the exercise. The playback experience needs its own test because a healthy device alone says little about which work an application actually sends to it.

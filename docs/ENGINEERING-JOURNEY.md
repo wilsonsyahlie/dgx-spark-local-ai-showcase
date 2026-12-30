@@ -4925,3 +4925,7 @@ We checked the pitch, muted it, then brought it back. That sequence made a much 
 ### When a shortcut goes away
 
 Removing a button leaves a question for anyone who bookmarked the old destination. Can they still get in? We tried the previous viewer before and after removing access. The first attempt drew the desktop. The second gave a clear denial. The owner kept working through the chosen viewer throughout the change.
+
+### Sharing a scarce resource
+
+Two workloads needed the same graphics hardware. Before changing ownership, the team made a recovery copy and measured a small, repeatable video conversion. Sharing a narrow slice left the existing workload in place. Repeating the conversion verified that the original user could still get useful work from the hardware.
