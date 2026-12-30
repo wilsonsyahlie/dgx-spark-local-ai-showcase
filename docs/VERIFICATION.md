@@ -3143,3 +3143,7 @@ We checked that preparing the examples in advance preserved every input and ever
 ### Replaying the near misses
 
 Our first rule would have ended some successful journeys. We replayed wins alongside failures and revised the rule until it spared every clean win in the sample. We also checked whether later lessons could still draw from earlier successes. Unseen routes will be the next test.
+
+### Checking which answers changed
+
+We replayed the same situations before and after the change, including uneven groups and retries with fixed seeds. Every decision matched. In a separate learning experiment the total score improved slightly, yet some situations that the learner used to handle correctly began to fail. We kept the faster decision path and the original learning schedule. A replay cannot tell us how an entire journey will unfold.

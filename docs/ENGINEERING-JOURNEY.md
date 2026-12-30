@@ -4849,3 +4849,7 @@ A larger batch can process more examples each second while giving the learner fe
 ### Winning battles while walking in circles
 
 A learner looked busy because it kept winning fights. The destination stayed out of reach. We gave navigation its own measure of progress and let the learner spend extra time on deliberate practice. When a group could no longer pass, the coach kept the evidence and started another lesson from separate saves.
+
+### A faster decision is different from a bigger lesson
+
+A group of players kept waiting for decisions even though they could think in parallel. We gathered compatible requests together and sent a small description of legal moves instead of moving every score back and forth. The learner posed a different question. A bigger lesson changed how often it could correct itself. We kept that experiment separate.
