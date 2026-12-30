@@ -3227,3 +3227,11 @@ We chose a difficult section from the earlier attempts before looking at the new
 ### Checking both directions
 
 The intended route returned the expected certificate on repeated checks. Alternate routes did not answer. These observations supported a limited claim about reachability. A successful interactive session still needs confirmation from the person using the desktop.
+
+### Swap the endings
+
+We kept the opening choices fixed and changed which path eventually won. The learner changed its preference in the expected direction. This small experiment showed that an outcome could affect an earlier choice.
+
+The harder question is whether the player can make better decisions when the situation changes. Separate games test that question, and an earlier winner stays available if a new attempt loses ground.
+
+The first trial kept the earlier correct answers and improved the practice estimate. In separate games the player still got stuck. The earlier player stayed in place while practice continued. That distinction kept a promising score from being mistaken for a breakthrough.
