@@ -3219,3 +3219,7 @@ We checked that the former download was unavailable and the old shortcut stayed 
 ### What a successful restart proves
 
 A desktop returned after a restart and its private administration channel followed automatically. That established recoverability for the desktop. The underlying machine stayed up throughout the exercise. The playback experience needs its own test because a healthy device alone says little about which work an application actually sends to it.
+
+### Testing the next attempt
+
+We chose a difficult section from the earlier attempts before looking at the new results. We then compared progress from matching starts and kept interrupted journeys separate. This lets us ask whether the player escaped a familiar trap without mistaking a promising turn for a repeatable win.

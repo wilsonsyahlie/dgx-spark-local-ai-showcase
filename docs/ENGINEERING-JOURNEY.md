@@ -4929,3 +4929,7 @@ Removing a button leaves a question for anyone who bookmarked the old destinatio
 ### Sharing a scarce resource
 
 Two workloads needed the same graphics hardware. Before changing ownership, the team made a recovery copy and measured a small, repeatable video conversion. Sharing a narrow slice left the existing workload in place. Repeating the conversion verified that the original user could still get useful work from the hardware.
+
+### What a wrong turn can teach
+
+An early player kept walking in circles. A failed journey might still contain a useful decision, and a winning journey might contain a detour. We changed the way the player learns so it can give credit to a useful step and discourage a repeated mistake when separate attempts tell the same story. The earlier player stays available for comparison.
