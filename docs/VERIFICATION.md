@@ -3103,3 +3103,7 @@ The comparison board itself ran off the edge of a narrow phone screen. We let th
 We previewed a material in a scene, looked at it from several angles and reloaded the scene to confirm the original appearance returned. A separate visual review saw anonymous pictures. The play checks still required real input.
 
 We tested the dashboard on narrow screens, switched between views and let a slow answer arrive after a new selection. We also tried the same button twice. The current selection survived and the duplicate action did not go through.
+
+### Asking a question only the guide could answer
+
+The check asked for a detail from a worked example without opening any files. We checked that the same guidance survived a shorter conversation, then changed the topic from browser testing to character movement. Different assistants named the same relevant guides after a handoff. The exercise verified access to the material. The quality of any resulting game still needs a playtest.

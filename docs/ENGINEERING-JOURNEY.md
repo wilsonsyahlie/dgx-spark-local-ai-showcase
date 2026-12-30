@@ -4811,3 +4811,7 @@ A page for booking a pottery class can begin with the clay or with the date of t
 A game assistant recorded the result of a failed play check. The tester treated that note as a new build, wrote a new report and gave the assistant another result to record. We took the progress note out of the comparison. The failure stayed visible until someone changed the work.
 
 The same distinction helped with a second dashboard. A missing observation gets a visible gap. A fresh rate needs a pair of readings. We kept the familiar controls available so people could try the new view without losing their usual route.
+
+### A reading list was easy to mistake for a lesson
+
+A game project still ran its browser tests after a handoff. The summary mentioned the right guides. Neither observation showed whether the next assistant could read their instructions. We changed how the project supplies reference material so that a continuing task keeps its guides and a new task can draw on different ones.
