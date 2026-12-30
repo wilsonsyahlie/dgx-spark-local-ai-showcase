@@ -3167,3 +3167,7 @@ A small change in the total score can hide a familiar answer that a learner has 
 ### Play the delivered file
 
 We opened the portable copy with connectivity disabled and tested a steering change, a pause, a loss and a fresh start. Touch emulation steered by the colors on the screen and reached a win. A separate test withheld the landscape to check the fallback. The exercise covered several window sizes in a single browser. Physical phones still need a separate check.
+
+### Check what remains after a page is read
+
+We checked text from an ordinary article and from a page that creates its content after loading. We also tried an action the reader should decline. After each case we checked whether the browser had actually closed. We kept a separate check for delivery, because reading a source successfully tells us nothing about whether a reader received the briefing.

@@ -4873,3 +4873,7 @@ A faster player could make more decisions while leaving the learning process unc
 ### A little boat beneath the lanterns
 
 A painted valley became the setting for a small river game. We wanted the artwork to survive the journey from a conversation into a playable scene. We gave the workshop a way to match each finished picture to its request and kept its animation and map tools usable offline.
+
+### Give a browser a clear end to its job
+
+A reader can often find the useful part of an article in the first response. Some pages need to run scripts before their text appears. We taught the reader to make that distinction and to close the browser as soon as the work ends. This keeps a short research task from leaving a browser running for the rest of the day.
