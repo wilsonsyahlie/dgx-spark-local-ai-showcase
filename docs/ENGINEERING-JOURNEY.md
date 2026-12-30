@@ -4865,3 +4865,7 @@ A familiar assistant can greet someone after a switch even when the old engine i
 ### When a headline loses its context
 
 A research brief made a speed improvement sound useful for everyday conversation. The biggest gain actually came from generating structured data under specific conditions. We kept the original reference beside the finding and gave a suggested comparison its own line. Readers could then decide whether the result applied to their work.
+
+### Measuring the right part of learning
+
+A faster player could make more decisions while leaving the learning process unchanged. Timing the stages of learning revealed that preparing examples and saving progress accounted for little of the wait. Grouping repeated calculations helped more. The experiment kept the order of lessons and the number of updates fixed so that an apparent gain could not come from skipping practice.

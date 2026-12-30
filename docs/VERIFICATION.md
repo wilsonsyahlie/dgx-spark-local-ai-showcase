@@ -3159,3 +3159,7 @@ A greeting showed that a reply could get through. A picture and a structured too
 ### Following the brief through delivery
 
 We tried an unavailable source and a second attempt to issue the same edition. We also checked that a reader could edit an archived note without losing those edits on a retry. For the reviewed edition, we matched the delivered text to the prepared brief using its fingerprint. A delivery receipt still leaves open whether anyone read it.
+
+### Looking past the average
+
+A small change in the total score can hide a familiar answer that a learner has forgotten. We compared the individual answers marked correct in repeated trials. The same example varied in both approaches, and both kept the choices that were consistently correct. That evidence applied to the exercise. Playing a complete game remained a separate test.
