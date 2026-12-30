@@ -4877,3 +4877,7 @@ A painted valley became the setting for a small river game. We wanted the artwor
 ### Give a browser a clear end to its job
 
 A reader can often find the useful part of an article in the first response. Some pages need to run scripts before their text appears. We taught the reader to make that distinction and to close the browser as soon as the work ends. This keeps a short research task from leaving a browser running for the rest of the day.
+
+### Why the learner kept turning back
+
+A teacher could walk most of the way to a destination, handle an interruption and carry on. The lesson collector kept the final success but discarded the earlier approach. A learner arriving at the start of that route saw only examples of leaving. Looking at where the learner first went wrong helped explain why repeated practice had made so little difference.

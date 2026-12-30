@@ -3171,3 +3171,7 @@ We opened the portable copy with connectivity disabled and tested a steering cha
 ### Check what remains after a page is read
 
 We checked text from an ordinary article and from a page that creates its content after loading. We also tried an action the reader should decline. After each case we checked whether the browser had actually closed. We kept a separate check for delivery, because reading a source successfully tells us nothing about whether a reader received the briefing.
+
+### Checking the lesson before repeating practice
+
+Replaying recorded journeys revealed which steps had disappeared. We checked that a new lesson had evidence of movement and a return to the same goal. The independent exam stayed separate. Recovering examples is measurable immediately, while improved performance still needs a fresh attempt.
