@@ -4903,3 +4903,7 @@ A player found the way out of a cave several times. Each time, the learning syst
 ### Two answers to a simple question
 
 A training dashboard needed to answer both “Which computer did I choose?” and “Which one is playing now?” The answers can differ while a game finishes. Showing both let the player request a change without losing a round or guessing whether the change had taken effect.
+
+### Which address belongs to the device?
+
+A connection map used to tell you which devices were online but left you searching for their addresses. Selecting a device now reveals the addresses it reports. A virtual guest showed why this distinction matters. Traffic reached the guest through another machine, and displaying that machine’s address would have sent the reader to the wrong place.

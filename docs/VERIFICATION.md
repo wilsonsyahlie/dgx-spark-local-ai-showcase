@@ -3195,3 +3195,7 @@ We gave a simulated player a shrinking group of games. Most of the survivors won
 ### Checking an interrupted handoff
 
 The exercise covered repeated taps, competing edits and a page refresh on small and large screens. The preferred computer completed a learning round and then made decisions. A return trip was simulated separately so the live player could keep practising.
+
+### Checking the map on a small screen
+
+We tapped each device on a phone layout, repeated the checks on a wider screen and tried keyboard selection. We also checked what happens when readings disappear during a refresh. The map clears unrelated details and labels an older report so the reader can tell how much to trust it.
