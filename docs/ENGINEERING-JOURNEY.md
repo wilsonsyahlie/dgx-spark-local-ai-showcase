@@ -4833,3 +4833,7 @@ A successful early exercise revealed a missing piece. An episode stopped the mom
 ### Why the last move can be misleading
 
 A game could end in victory because help arrived much earlier. Looking only at the final battle sent the teaching effort to the wrong place. We went back through the decisions to find where help first became necessary. That point now guides which clean examples receive extra attention. The next attempt still has to pass the same test.
+
+### When a request leaves out the engine
+
+Someone asking for a playable game should be able to describe what they want to play. The earlier approach expected a technical name before it would bring in specialist guidance. The revised approach keeps an explicit choice and makes a sensible default when the brief leaves it open. It also carries the chosen guides into the next turn after a long conversation has been summarized.

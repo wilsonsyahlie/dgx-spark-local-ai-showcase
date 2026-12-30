@@ -3127,3 +3127,7 @@ Every demonstration in a later exercise reached its destination. Every one had a
 ### Testing the recovery process
 
 A rehearsal deliberately missed the mark twice. The course kept the original starting positions and moved forward only after a passing result. Another rehearsal gave it no usable demonstrations. That exposed an assumption that there would always be a successful example to inspect. The course now asks for fresh examples in that case. These checks establish how the recovery process behaves. They leave actual learning gains to be measured in play.
+
+### Looking beyond a list of available guides
+
+A test conversation could explain a detail from a specialist guide before and after a handoff. A separate project stayed unaffected. We also tested a small example with real input and compared repeated images on narrow and wide screens. That caught a practical difference between the editing preview and the finished build. The finished build could run under the existing isolation rules.
