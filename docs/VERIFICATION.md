@@ -3235,3 +3235,7 @@ We kept the opening choices fixed and changed which path eventually won. The lea
 The harder question is whether the player can make better decisions when the situation changes. Separate games test that question, and an earlier winner stays available if a new attempt loses ground.
 
 The first trial kept the earlier correct answers and improved the practice estimate. In separate games the player still got stuck. The earlier player stayed in place while practice continued. That distinction kept a promising score from being mistaken for a breakthrough.
+
+### Check the result in the next tool
+
+A finished render was only part of the evidence. We checked the transparent edges, opened the textured geometry in a browser and verified that a separate surface could load alongside it. A follow-up question in each workspace found both items. This test covered selected examples and leaves other formats to their own checks.

@@ -4943,3 +4943,7 @@ Opening a desktop for remote use can unintentionally widen who can reach it. A s
 A player kept ending up in the same trap. Correcting the move at the dead end left an earlier question unanswered. Which choice had led there in the first place?
 
 The next experiment carried a share of the final result back through the game. A move made long before the finish could now earn credit. When the player revisited the same place repeatedly, those visits no longer gave that game extra votes in the comparison. Earlier successes remained available for practice.
+
+### A stone for two different games
+
+The same weathered stone can sit beside a path in a rocky landscape or appear as a small prop in a side view. We tried keeping the source in a private collection and deriving only the views each project needed. The second use worked with the original catalog disconnected.
