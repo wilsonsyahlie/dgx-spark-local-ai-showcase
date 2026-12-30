@@ -3111,3 +3111,11 @@ The check asked for a detail from a worked example without opening any files. We
 ### Checking what happens after a revision
 
 We asked for a different look in ordinary language and checked which guides remained available after the conversation was shortened. A practice edit prompted a review of the changed screen. The next question for a designer is still whether someone can see what to do and recognise what changed after acting.
+
+### Separating activity from progress
+
+The comparison counted distinct starting positions, recorded games that failed to start and excluded assisted wins from clean scores. Faster collection was tested by comparing the moves, game frames and outcomes across repeated trials. A favorable result on a small sample still leaves generalization open.
+
+Some successes concealed repeated trips through a doorway. The teacher had used a long movement command that a scripted event interrupted, so quality filtering removed the entrance lesson. A shorter demonstration produced valid examples. Counting repeated crossings alongside outcomes made it possible to assess wasted effort separately.
+
+The revised learner cleared the same small set of starts with far fewer trips through the doorway. A separate trial varied how many games ran side by side while keeping the decision batch size fixed. The first increase filled more batches but barely changed the time to finish the whole set. Counting each move and checking the replay made that comparison possible.

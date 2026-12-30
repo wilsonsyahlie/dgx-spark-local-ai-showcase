@@ -4819,3 +4819,9 @@ A game project still ran its browser tests after a handoff. The summary mentione
 ### A game brief implies a design brief
 
 A request for a playable simulator described what the player should do. The assistant received instructions for testing the controls, yet missed the guidance about making those controls readable. We changed the selection rules to recognise visual work even when the player never names a design discipline. A focused repair to the rules of play can still stay focused.
+
+### A fast demonstration can look like learning
+
+A scripted player reached its goal before the observer could follow the action. It knew the route and could advance the game much faster than someone holding a controller. The first design showed only an occasional still frame. An independent display loop made it possible to watch play without forcing an experiment to run at viewing speed.
+
+The useful test came later. A learner, its starting version and a simple rule set faced the same saved position. Only the learner reached the goal on that trial. The experiment recorded who chose each move so an intervention could never pass for a clean victory.
