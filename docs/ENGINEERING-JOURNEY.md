@@ -4853,3 +4853,7 @@ A learner looked busy because it kept winning fights. The destination stayed out
 ### A faster decision is different from a bigger lesson
 
 A group of players kept waiting for decisions even though they could think in parallel. We gathered compatible requests together and sent a small description of legal moves instead of moving every score back and forth. The learner posed a different question. A bigger lesson changed how often it could correct itself. We kept that experiment separate.
+
+### When an unfinished answer looks like a refusal
+
+A reader wanted to know if switching assistants would prevent refusals. In a controlled comparison, some answers stopped halfway through useful work. Counting every incomplete answer as a refusal would have rewarded the assistant that wrote the shorter reply. Reading the answers alongside the reason each one stopped changed the verdict. Neither assistant clearly declined the sample tasks.

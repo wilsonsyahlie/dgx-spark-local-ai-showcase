@@ -3147,3 +3147,7 @@ Our first rule would have ended some successful journeys. We replayed wins along
 ### Checking which answers changed
 
 We replayed the same situations before and after the change, including uneven groups and retries with fixed seeds. Every decision matched. In a separate learning experiment the total score improved slightly, yet some situations that the learner used to handle correctly began to fail. We kept the faster decision path and the original learning schedule. A replay cannot tell us how an entire journey will unfold.
+
+### Check the answer and the work separately
+
+We paired the same questions, checked which replies reached the writing budget, and tested the code against examples the assistants had never seen. Both could finish a repair and pick it up after a conversation summary. The candidate made an extra error on a database question. Those results gave us a reason to keep the original choice while leaving the reported incident open.
