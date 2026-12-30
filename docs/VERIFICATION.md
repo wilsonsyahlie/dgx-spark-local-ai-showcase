@@ -3131,3 +3131,7 @@ A rehearsal deliberately missed the mark twice. The course kept the original sta
 ### Looking beyond a list of available guides
 
 A test conversation could explain a detail from a specialist guide before and after a handoff. A separate project stayed unaffected. We also tested a small example with real input and compared repeated images on narrow and wide screens. That caught a practical difference between the editing preview and the finished build. The finished build could run under the existing isolation rules.
+
+### Protect the last chance to pass
+
+We replayed a failed exercise and checked the moment just before the outcome became certain. A tie with the required score kept the exercise going. The next loss ended it. Simulated replies showed that unfinished games could be set aside without calling them mistakes. A separate live check confirmed that fresh practice began after a failed exercise.

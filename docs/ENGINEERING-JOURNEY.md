@@ -4837,3 +4837,7 @@ A game could end in victory because help arrived much earlier. Looking only at t
 ### When a request leaves out the engine
 
 Someone asking for a playable game should be able to describe what they want to play. The earlier approach expected a technical name before it would bring in specialist guidance. The revised approach keeps an explicit choice and makes a sensible default when the brief leaves it open. It also carries the chosen guides into the next turn after a long conversation has been summarized.
+
+### When a fair test can end early
+
+Two games kept going long after the group had lost its chance to pass. The fix was to ask whether winning every unfinished game could still change the outcome. When the answer is yes, play continues. When it is no, the remaining games can stop and the learner can study the mistakes. The next attempt faces the same test.
