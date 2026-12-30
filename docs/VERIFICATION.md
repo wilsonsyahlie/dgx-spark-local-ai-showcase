@@ -3183,3 +3183,7 @@ We checked that a victory can supply useful examples without being counted again
 ### The difference between attempts and evidence
 
 We interrupted a practice exercise after only some attempts had been prepared. Resuming it preserved the original starting point and filled the missing attempts without duplicating completed work. Several tries from the same position can help a player learn, but they still count as a single starting position when judging the strength of the evidence.
+
+### Counting attempts honestly
+
+We kept a distinction between a victory during practice and a win on an independent start. We also separated a game that stalled from one stopped because the batch could no longer pass. Calling every unfinished game a loss would suggest that we had observed outcomes we never saw.

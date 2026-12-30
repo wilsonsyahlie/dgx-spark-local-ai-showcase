@@ -4891,3 +4891,7 @@ The lesson was to look at what changed while the player was repeating itself. A 
 ### Keeping the useful starting point
 
 A player had already crossed a difficult stretch of a game. It could learn more by trying different moves from the next room than by proving it could get back there. We separated the saved position from the choices made after loading it. That made it possible to repeat a useful lesson without repeating its entire lead up.
+
+### When a win is hard to repeat
+
+A player beat a difficult opponent and the training set gained dozens of useful decisions. Its successor answered every short control question correctly. Then it stalled on the very route the previous player had won. Tracing the two journeys back to their first different move showed how much a short quiz can miss.
