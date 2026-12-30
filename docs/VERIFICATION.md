@@ -3207,3 +3207,7 @@ Several attempts from a common save count as practice. A shortcut cannot earn a 
 ### Recognising a detour
 
 An action that the game refused is different from one the player performed. Our checks distinguish a repeated loop from returning to a place after making progress. The player still has to pass independent games without practice hints.
+
+### What the playback check established
+
+The test clip advanced on the remote display. Its tone appeared at the expected pitch, vanished on mute and returned after unmuting. A fresh connection restored the picture. We kept the playback observations attached to the viewer we tested. Switching viewers requires a fresh listening check.

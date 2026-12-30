@@ -4915,3 +4915,9 @@ A player could answer familiar questions correctly and still lose a game it had 
 ### When an agent keeps taking the same door
 
 A player was getting stuck before it reached the challenge it was supposed to practise. We compared the actual routes and found that different attempts often led to the same detour. We kept an ordinary attempt for comparison and let the other attempts explore different legal moves. A successful route had to earn its place through play.
+
+### Hearing the result
+
+A video test looked convincing until someone tried to listen. The player counted every frame, yet a remote listener could still get silence. The missing check was at the far end. A short reference tone gave us something specific to measure there.
+
+We checked the pitch, muted it, then brought it back. That sequence made a much stronger case for working sound than an icon next to a volume slider. We kept a separate question open for the new viewing method. Would the same person actually hear the clip on their own computer?
