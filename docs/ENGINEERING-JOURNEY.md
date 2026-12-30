@@ -4805,3 +4805,9 @@ Imagine a diver deciding whether to surface with a small haul or stay down for m
 ### Give the visitor a reason to look
 
 A page for booking a pottery class can begin with the clay or with the date of the next available seat. We added two guides that help a designer try those alternatives and explain which one better supports the visitor. Existing tools keep their familiar layout when the task is a small fix.
+
+### When a note became another task
+
+A game assistant recorded the result of a failed play check. The tester treated that note as a new build, wrote a new report and gave the assistant another result to record. We took the progress note out of the comparison. The failure stayed visible until someone changed the work.
+
+The same distinction helped with a second dashboard. A missing observation gets a visible gap. A fresh rate needs a pair of readings. We kept the familiar controls available so people could try the new view without losing their usual route.

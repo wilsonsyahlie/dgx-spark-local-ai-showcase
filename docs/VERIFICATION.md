@@ -3097,3 +3097,9 @@ Our tiny exercise recognised a safe return, a bigger haul and a loss. A retry cl
 ### The design tool needed a design check
 
 The comparison board itself ran off the edge of a narrow phone screen. We let the samples wrap and gave the controls room to stack, then checked the board from the smallest phone view to a wide desktop. We also checked that an interaction still worked by keyboard and touch. Those checks leave the final creative judgement with the designer.
+
+### Check the change and the return trip
+
+We previewed a material in a scene, looked at it from several angles and reloaded the scene to confirm the original appearance returned. A separate visual review saw anonymous pictures. The play checks still required real input.
+
+We tested the dashboard on narrow screens, switched between views and let a slow answer arrive after a new selection. We also tried the same button twice. The current selection survived and the duplicate action did not go through.
