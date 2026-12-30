@@ -4841,3 +4841,7 @@ Someone asking for a playable game should be able to describe what they want to 
 ### When a fair test can end early
 
 Two games kept going long after the group had lost its chance to pass. The fix was to ask whether winning every unfinished game could still change the outcome. When the answer is yes, play continues. When it is no, the remaining games can stop and the learner can study the mistakes. The next attempt faces the same test.
+
+### Faster practice and better play
+
+A larger batch can process more examples each second while giving the learner fewer opportunities to correct itself. We kept the example order fixed and measured both speed and mistakes on unfamiliar examples. We also let the existing run finish with its original settings so its result would remain meaningful.

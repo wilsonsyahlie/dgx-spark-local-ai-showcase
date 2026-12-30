@@ -3135,3 +3135,7 @@ A test conversation could explain a detail from a specialist guide before and af
 ### Protect the last chance to pass
 
 We replayed a failed exercise and checked the moment just before the outcome became certain. A tie with the required score kept the exercise going. The next loss ended it. Simulated replies showed that unfinished games could be set aside without calling them mistakes. A separate live check confirmed that fresh practice began after a failed exercise.
+
+### Separate practice from the exam
+
+We checked that preparing the examples in advance preserved every input and every word that counted toward the score. A short practice run can reveal a poor choice quickly. Only an independent play session can show whether the learner has earned its next milestone.
