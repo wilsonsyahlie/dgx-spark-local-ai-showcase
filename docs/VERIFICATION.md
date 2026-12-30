@@ -3203,3 +3203,7 @@ We tapped each device on a phone layout, repeated the checks on a wider screen a
 ### Where the evidence ends
 
 Several attempts from a common save count as practice. A shortcut cannot earn a pass. We checked that earlier work stayed intact and used simulated games to test which parts of the learning method could travel. Proving transfer still requires playing another game.
+
+### Recognising a detour
+
+An action that the game refused is different from one the player performed. Our checks distinguish a repeated loop from returning to a place after making progress. The player still has to pass independent games without practice hints.

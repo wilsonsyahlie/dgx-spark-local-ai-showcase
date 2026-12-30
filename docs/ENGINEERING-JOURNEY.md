@@ -4911,3 +4911,7 @@ A connection map used to tell you which devices were online but left you searchi
 ### Practising the difficult part
 
 A player could answer familiar questions correctly and still lose a game it had won before. A better exercise was to return to a place it had reached on its own, try different decisions and compare the consequences. We kept whole games in practice and gave the final exam a separate set of starting positions.
+
+### When an agent keeps taking the same door
+
+A player was getting stuck before it reached the challenge it was supposed to practise. We compared the actual routes and found that different attempts often led to the same detour. We kept an ordinary attempt for comparison and let the other attempts explore different legal moves. A successful route had to earn its place through play.
