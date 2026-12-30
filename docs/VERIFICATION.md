@@ -3119,3 +3119,7 @@ The comparison counted distinct starting positions, recorded games that failed t
 Some successes concealed repeated trips through a doorway. The teacher had used a long movement command that a scripted event interrupted, so quality filtering removed the entrance lesson. A shorter demonstration produced valid examples. Counting repeated crossings alongside outcomes made it possible to assess wasted effort separately.
 
 The revised learner cleared the same small set of starts with far fewer trips through the doorway. A separate trial varied how many games ran side by side while keeping the decision batch size fixed. The first increase filled more batches but barely changed the time to finish the whole set. Counting each move and checking the replay made that comparison possible.
+
+### A victory can conceal an intervention
+
+Every demonstration in a later exercise reached its destination. Every one had also needed automatic help. The records showed a scripted conversation interrupting movement. After teaching the demonstration policy to finish that interaction, the same saved starts succeeded without rescue. The earlier attempts remained excluded. Reaching a milestone this way still leaves the separate learner test open.
