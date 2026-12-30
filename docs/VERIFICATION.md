@@ -3175,3 +3175,7 @@ We checked text from an ordinary article and from a page that creates its conten
 ### Checking the lesson before repeating practice
 
 Replaying recorded journeys revealed which steps had disappeared. We checked that a new lesson had evidence of movement and a return to the same goal. The independent exam stayed separate. Recovering examples is measurable immediately, while improved performance still needs a fresh attempt.
+
+### Learning from a win
+
+We checked that a victory can supply useful examples without being counted again as an independent test. We also checked the reverse case, where a higher overall score hides the loss of a previously successful route. Keeping the earlier version available makes that regression visible and reversible. A completed training run alone tells us very little about how far the player can get.

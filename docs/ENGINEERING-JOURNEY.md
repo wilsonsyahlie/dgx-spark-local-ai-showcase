@@ -4881,3 +4881,9 @@ A reader can often find the useful part of an article in the first response. Som
 ### Why the learner kept turning back
 
 A teacher could walk most of the way to a destination, handle an interruption and carry on. The lesson collector kept the final success but discarded the earlier approach. A learner arriving at the start of that route saw only examples of leaving. Looking at where the learner first went wrong helped explain why repeated practice had made so little difference.
+
+### Knowing when to leave the player alone
+
+A player kept walking between two rooms. Another kept visiting the same patch of grass. They looked equally stuck until we replayed their decisions. The second player had been getting stronger and was about to win.
+
+The lesson was to look at what changed while the player was repeating itself. A real increase in level earns a short window to return to the objective. Merely changing direction or switching goals buys no extra time. That distinction now matters in practice as well as in the exam.
