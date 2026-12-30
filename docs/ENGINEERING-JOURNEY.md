@@ -4801,3 +4801,7 @@ A changing total and a drawer opening over a page serve different purposes. The 
 ### What would make you take another turn?
 
 Imagine a diver deciding whether to surface with a small haul or stay down for more. The next dive could be a personal challenge or a chance to try a different route. We built a creative guide that asks what would change the decision, how a player might exploit the rules and which idea is worth trying first. A chosen design stays in place when work resumes.
+
+### Give the visitor a reason to look
+
+A page for booking a pottery class can begin with the clay or with the date of the next available seat. We added two guides that help a designer try those alternatives and explain which one better supports the visitor. Existing tools keep their familiar layout when the task is a small fix.

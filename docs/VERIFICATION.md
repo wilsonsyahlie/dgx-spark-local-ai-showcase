@@ -3093,3 +3093,7 @@ A simple control changed its label after a keypress or tap. We inspected the foc
 ### A correct score can hide a broken picture
 
 Our tiny exercise recognised a safe return, a bigger haul and a loss. A retry cleared the previous result. The automated checks passed, yet a glance at the pictures showed garbled shapes. We corrected the text encoding and replayed the same choices with keys and taps. The pictures finally matched the outcomes. Whether players enjoy the risk is still a question for people.
+
+### The design tool needed a design check
+
+The comparison board itself ran off the edge of a narrow phone screen. We let the samples wrap and gave the controls room to stack, then checked the board from the smallest phone view to a wide desktop. We also checked that an interaction still worked by keyboard and touch. Those checks leave the final creative judgement with the designer.
