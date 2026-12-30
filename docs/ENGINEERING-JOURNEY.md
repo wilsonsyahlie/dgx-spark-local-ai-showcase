@@ -4921,3 +4921,7 @@ A player was getting stuck before it reached the challenge it was supposed to pr
 A video test looked convincing until someone tried to listen. The player counted every frame, yet a remote listener could still get silence. The missing check was at the far end. A short reference tone gave us something specific to measure there.
 
 We checked the pitch, muted it, then brought it back. That sequence made a much stronger case for working sound than an icon next to a volume slider. We kept a separate question open for the new viewing method. Would the same person actually hear the clip on their own computer?
+
+### When a shortcut goes away
+
+Removing a button leaves a question for anyone who bookmarked the old destination. Can they still get in? We tried the previous viewer before and after removing access. The first attempt drew the desktop. The second gave a clear denial. The owner kept working through the chosen viewer throughout the change.

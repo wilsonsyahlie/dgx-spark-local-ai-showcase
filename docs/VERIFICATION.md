@@ -3211,3 +3211,7 @@ An action that the game refused is different from one the player performed. Our 
 ### What the playback check established
 
 The test clip advanced on the remote display. Its tone appeared at the expected pitch, vanished on mute and returned after unmuting. A fresh connection restored the picture. We kept the playback observations attached to the viewer we tested. Switching viewers requires a fresh listening check.
+
+### A useful negative test
+
+We checked that the former download was unavailable and the old shortcut stayed gone after a refresh on wide and narrow screens. The connection that mattered stayed active. We recorded the next startup as untested.
