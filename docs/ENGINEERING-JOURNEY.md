@@ -4829,3 +4829,7 @@ The useful test came later. A learner, its starting version and a simple rule se
 ### What counts as progress
 
 A successful early exercise revealed a missing piece. An episode stopped the moment it won, with no way for its successor to inherit the actual game. The next design passed along a verified save at each milestone. A demonstration and an independent attempt now travel separate paths. Each can advance only from its own earlier success.
+
+### Why the last move can be misleading
+
+A game could end in victory because help arrived much earlier. Looking only at the final battle sent the teaching effort to the wrong place. We went back through the decisions to find where help first became necessary. That point now guides which clean examples receive extra attention. The next attempt still has to pass the same test.

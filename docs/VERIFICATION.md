@@ -3123,3 +3123,7 @@ The revised learner cleared the same small set of starts with far fewer trips th
 ### A victory can conceal an intervention
 
 Every demonstration in a later exercise reached its destination. Every one had also needed automatic help. The records showed a scripted conversation interrupting movement. After teaching the demonstration policy to finish that interaction, the same saved starts succeeded without rescue. The earlier attempts remained excluded. Reaching a milestone this way still leaves the separate learner test open.
+
+### Testing the recovery process
+
+A rehearsal deliberately missed the mark twice. The course kept the original starting positions and moved forward only after a passing result. Another rehearsal gave it no usable demonstrations. That exposed an assumption that there would always be a successful example to inspect. The course now asks for fresh examples in that case. These checks establish how the recovery process behaves. They leave actual learning gains to be measured in play.
