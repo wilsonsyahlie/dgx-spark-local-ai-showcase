@@ -3187,3 +3187,7 @@ We interrupted a practice exercise after only some attempts had been prepared. R
 ### Counting attempts honestly
 
 We kept a distinction between a victory during practice and a win on an independent start. We also separated a game that stalled from one stopped because the batch could no longer pass. Calling every unfinished game a loss would suggest that we had observed outcomes we never saw.
+
+### Keeping the starting line fixed
+
+We gave a simulated player a shrinking group of games. Most of the survivors won, yet too few of the original starters reached the goal. The check correctly refused to advance the player. A separate exercise interrupted the run and verified that resuming kept the same starting games.
