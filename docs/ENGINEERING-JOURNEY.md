@@ -4857,3 +4857,7 @@ A group of players kept waiting for decisions even though they could think in pa
 ### When an unfinished answer looks like a refusal
 
 A reader wanted to know if switching assistants would prevent refusals. In a controlled comparison, some answers stopped halfway through useful work. Counting every incomplete answer as a refusal would have rewarded the assistant that wrote the shorter reply. Reading the answers alongside the reason each one stopped changed the verdict. Neither assistant clearly declined the sample tasks.
+
+### The name stayed the same
+
+A familiar assistant can greet someone after a switch even when the old engine is still answering. We kept the familiar name and checked a different detail behind the scenes. The running process had to point to the exact file we had tested. We also kept the earlier version with the information needed to bring it back.

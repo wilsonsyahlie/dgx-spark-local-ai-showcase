@@ -3151,3 +3151,7 @@ We replayed the same situations before and after the change, including uneven gr
 ### Check the answer and the work separately
 
 We paired the same questions, checked which replies reached the writing budget, and tested the code against examples the assistants had never seen. Both could finish a repair and pick it up after a conversation summary. The candidate made an extra error on a database question. Those results gave us a reason to keep the original choice while leaving the reported incident open.
+
+### Check the work people expect to keep doing
+
+A greeting showed that a reply could get through. A picture and a structured tool request checked different parts of the experience. A small editing task went further. The assistant had to repair a failing example, preserve the test, and remember a handoff after a conversation summary. That gave us a practical check on continuity without using private conversations.
