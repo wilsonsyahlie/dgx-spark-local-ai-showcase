@@ -3107,3 +3107,7 @@ We tested the dashboard on narrow screens, switched between views and let a slow
 ### Asking a question only the guide could answer
 
 The check asked for a detail from a worked example without opening any files. We checked that the same guidance survived a shorter conversation, then changed the topic from browser testing to character movement. Different assistants named the same relevant guides after a handoff. The exercise verified access to the material. The quality of any resulting game still needs a playtest.
+
+### Checking what happens after a revision
+
+We asked for a different look in ordinary language and checked which guides remained available after the conversation was shortened. A practice edit prompted a review of the changed screen. The next question for a designer is still whether someone can see what to do and recognise what changed after acting.

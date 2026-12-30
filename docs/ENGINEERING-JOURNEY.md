@@ -4815,3 +4815,7 @@ The same distinction helped with a second dashboard. A missing observation gets 
 ### A reading list was easy to mistake for a lesson
 
 A game project still ran its browser tests after a handoff. The summary mentioned the right guides. Neither observation showed whether the next assistant could read their instructions. We changed how the project supplies reference material so that a continuing task keeps its guides and a new task can draw on different ones.
+
+### A game brief implies a design brief
+
+A request for a playable simulator described what the player should do. The assistant received instructions for testing the controls, yet missed the guidance about making those controls readable. We changed the selection rules to recognise visual work even when the player never names a design discipline. A focused repair to the rules of play can still stay focused.
