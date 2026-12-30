@@ -4887,3 +4887,7 @@ A teacher could walk most of the way to a destination, handle an interruption an
 A player kept walking between two rooms. Another kept visiting the same patch of grass. They looked equally stuck until we replayed their decisions. The second player had been getting stronger and was about to win.
 
 The lesson was to look at what changed while the player was repeating itself. A real increase in level earns a short window to return to the objective. Merely changing direction or switching goals buys no extra time. That distinction now matters in practice as well as in the exam.
+
+### Keeping the useful starting point
+
+A player had already crossed a difficult stretch of a game. It could learn more by trying different moves from the next room than by proving it could get back there. We separated the saved position from the choices made after loading it. That made it possible to repeat a useful lesson without repeating its entire lead up.

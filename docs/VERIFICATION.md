@@ -3179,3 +3179,7 @@ Replaying recorded journeys revealed which steps had disappeared. We checked tha
 ### Learning from a win
 
 We checked that a victory can supply useful examples without being counted again as an independent test. We also checked the reverse case, where a higher overall score hides the loss of a previously successful route. Keeping the earlier version available makes that regression visible and reversible. A completed training run alone tells us very little about how far the player can get.
+
+### The difference between attempts and evidence
+
+We interrupted a practice exercise after only some attempts had been prepared. Resuming it preserved the original starting point and filled the missing attempts without duplicating completed work. Several tries from the same position can help a player learn, but they still count as a single starting position when judging the strength of the evidence.
