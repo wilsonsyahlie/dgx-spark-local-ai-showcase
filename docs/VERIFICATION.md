@@ -3239,3 +3239,11 @@ The first trial kept the earlier correct answers and improved the practice estim
 ### Check the result in the next tool
 
 A finished render was only part of the evidence. We checked the transparent edges, opened the textured geometry in a browser and verified that a separate surface could load alongside it. A follow-up question in each workspace found both items. This test covered selected examples and leaves other formats to their own checks.
+
+### Check the missing examples
+
+We followed the recurring mistakes through a training update. We also tested what happens when the player considers several moves before acting. Only the move it actually made should receive credit or blame. Separate games still decide whether the candidate can replace the previous player.
+
+We also followed a paused practice update onto another machine. The learner kept its place and its earlier progress. We checked the combined record to make sure each required example actually reached training.
+
+The learner kept the answers it already got right, yet still failed the independent games. We kept the stronger player. We also rejected a faster calculation that changed the strength of a lesson. A second approach preserved the original input lengths and passed the comparison. Grouping requests from different games reduced waiting in a controlled retry test while preserving each player’s own random choices.

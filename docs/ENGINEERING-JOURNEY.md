@@ -4947,3 +4947,9 @@ The next experiment carried a share of the final result back through the game. A
 ### A stone for two different games
 
 The same weathered stone can sit beside a path in a rocky landscape or appear as a small prop in a side view. We tried keeping the source in a private collection and deriving only the views each project needed. The second use worked with the original catalog disconnected.
+
+### When doing nothing is the lesson
+
+A player kept making the same mistake. A review of its training examples explained why. The selection process favoured decisions that changed something, so a move that left the player standing still could vanish from the lesson entirely.
+
+We added a separate place in practice for mistakes repeated across independent starts. A successful alternative earns credit when the player actually moves past the problem. If the evidence shows only that an action failed, the lesson stops there. Nobody supplies an invented correct answer.
