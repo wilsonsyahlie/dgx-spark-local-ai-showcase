@@ -3163,3 +3163,7 @@ We tried an unavailable source and a second attempt to issue the same edition. W
 ### Looking past the average
 
 A small change in the total score can hide a familiar answer that a learner has forgotten. We compared the individual answers marked correct in repeated trials. The same example varied in both approaches, and both kept the choices that were consistently correct. That evidence applied to the exercise. Playing a complete game remained a separate test.
+
+### Play the delivered file
+
+We opened the portable copy with connectivity disabled and tested a steering change, a pause, a loss and a fresh start. Touch emulation steered by the colors on the screen and reached a win. A separate test withheld the landscape to check the fallback. The exercise covered several window sizes in a single browser. Physical phones still need a separate check.

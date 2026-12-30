@@ -4869,3 +4869,7 @@ A research brief made a speed improvement sound useful for everyday conversation
 ### Measuring the right part of learning
 
 A faster player could make more decisions while leaving the learning process unchanged. Timing the stages of learning revealed that preparing examples and saving progress accounted for little of the wait. Grouping repeated calculations helped more. The experiment kept the order of lessons and the number of updates fixed so that an apparent gain could not come from skipping practice.
+
+### A little boat beneath the lanterns
+
+A painted valley became the setting for a small river game. We wanted the artwork to survive the journey from a conversation into a playable scene. We gave the workshop a way to match each finished picture to its request and kept its animation and map tools usable offline.
