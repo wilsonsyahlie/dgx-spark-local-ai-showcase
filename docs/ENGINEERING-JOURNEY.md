@@ -5021,3 +5021,9 @@ An agent climbed a ladder and appeared to return to a floor it had just visited.
 A long listing could crowd out the next step in a conversation. The assistant learned to keep a compact view and point back to the full result. When the same test kept failing, the useful response was to preserve the assertion and point out the repeated attempt.
 
 The same principle helped with task tracking. A readable summary made progress easier to follow, while the original board kept ownership of the work. Editing the summary paused the next refresh so a personal annotation could survive.
+
+### When a full queue still ran one game at a time
+
+A group of virtual players shared a decision engine. One side could have a crowd waiting and still pick up a single question. An old rule kept exploratory retries separate, even though each game already had its own random draw. Another delay was less obvious. A player that needed a short battle choice had to wait while a neighbour worked through a long sequence of button presses.
+
+Some winning games had used those long sequences. Cutting them short would have changed what the players could do. Instead, a completed choice was checked and handed back while the rest of its group kept working. A second check compared it with the final answer. The comparison used the same saved positions and kept the speed trials out of the learning history.
