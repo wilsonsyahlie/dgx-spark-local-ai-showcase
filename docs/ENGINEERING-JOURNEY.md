@@ -4967,3 +4967,7 @@ A check of an earlier skill took every available seat. It looked as though the l
 ### Remembering a small win
 
 A learner found its way through a difficult section but had to rediscover it during the next practice attempt. We let it carry an earned position forward while another learner tried again from farther back. We traced each position to its origin so that repeating a loop could not masquerade as a new achievement.
+
+### Sharing a workload
+
+More games were waiting for the same decision maker. We split the work and made each game keep its assigned player while it ran. Spare places went to practice when there were too few independent starting positions for a fair test. A learner could explore farther without getting credit for passing an exam it had already seen.

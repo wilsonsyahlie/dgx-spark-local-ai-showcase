@@ -3259,3 +3259,7 @@ We watched a new attempt begin while the other learners kept going. We also foun
 ### Keeping the longer test honest
 
 We tried a larger group on the same starting positions. It finished slightly later, and its choices took it along different paths. We kept the smaller group. Short exercises still had to earn their place in practice, and only an uninterrupted attempt could demonstrate the whole skill.
+
+### Counting progress
+
+We repeated a short exercise with a larger group of games. Both groups made the same number of moves in almost the same time. Some games chose different paths, and each group had a player get stuck. The larger group proved it could run together. Proving it learns faster will take longer trials.
