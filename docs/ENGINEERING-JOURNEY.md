@@ -5085,3 +5085,7 @@ The first reading looked especially good because the cache was still cold. Repea
 ### Paying for a cache up front
 
 Saving memory and making usage predictable can pull in different directions. A cache that grows only when needed keeps more space free while a system is quiet. Other work might then rely on space the cache will need later. Reserving the same capacity at startup made that cost visible immediately. The trade was less free memory at idle for fewer surprises during long conversations.
+
+### When the default goes missing
+
+Two ways to start the same task produced different decisions. A manual choice carried a label that an inherited choice omitted. Replaying both paths exposed the gap. Short technical questions also deserved more care than their length suggested. The correction preserved manual control and left simple conversation alone.

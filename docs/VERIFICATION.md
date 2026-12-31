@@ -3325,3 +3325,7 @@ A long input can interrupt a reply already on screen. Processing the input in sm
 ### Measuring the reservation
 
 A setting that names the size of a cache can still leave its memory unallocated until later. We checked the running settings and compared the space actually occupied after startup. We also confirmed a reply arrived through the usual route. Other working memory can still change with the workload.
+
+### Score the answer and the presentation
+
+A reply can contain the right number and still fail a request for a bare value. The comparison tracked both outcomes alongside elapsed time. A small reasoning step helped on the sample, although some answers still needed better formatting and some queries took longer. Separate checks covered inherited choices, explicit choices and the simple reply path.
