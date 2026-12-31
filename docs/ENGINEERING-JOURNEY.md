@@ -5071,3 +5071,7 @@ A polished answer can hide an incomplete handoff. We wanted to see whether a pro
 The dashboard used a single preference for two different decisions. Where should games ask for their next move? Where should the next round of learning run? Splitting the choices left room to show which work was actually happening.
 
 A pause introduced a similar distinction. A player could still be finishing an attempt after the coach stopped assigning games. We gave that interval its own visible state. In a rehearsal we paused, changed both choices, reopened the page and resumed. The choices survived, and no new work entered during the pause. We let the ongoing assessment continue during release.
+
+### The meaning of a pause button
+
+A person pressed pause and watched the games keep moving. The scheduler had stopped accepting work, but every game already in progress was free to finish. We changed the test to ask whether the frame counter actually stood still and whether the very same game continued afterward. We also made the slowest participant answer before the display could say that everyone had stopped. That small wording change exposed an important design choice. Keeping a game in memory preserves the moment, but closing it still loses that moment. The interface now explains what needs to stay open.
