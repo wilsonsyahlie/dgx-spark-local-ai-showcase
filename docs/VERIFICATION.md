@@ -3281,3 +3281,7 @@ We also sent a burst of simulated requests through a single player. Every game r
 ### Did the lesson travel?
 
 We kept practice suggestions separate from independent tests. The checks covered conflicting advice, a familiar room at a different point in the story and a choice that was no longer available. A player could follow advice during practice and still struggle alone, so we kept the unaided result separate.
+
+### Checking whole journeys
+
+We compared the choices each player made on familiar problems, then watched what happened when each had to navigate alone. Matching individual answers hid a tendency to repeat actions. Recording route completion and recovery attempts separately made that weakness visible. A closer look at one difficult route also explained why a single impressive interaction could be misleading.

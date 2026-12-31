@@ -4989,3 +4989,7 @@ Free memory alone did not make the helper available. It could still be busy with
 ### Teaching the move that worked
 
 A player activated a machine and then walked away. The game recorded the success late enough to make the walk look like the solution. We checked what the game had already told the player and which change lasted. That let another player practise the interaction without having to copy an entire run.
+
+### A longer journey that lost earlier wins
+
+In a game experiment the new player reached a room the previous player had missed. It also got stuck talking to the same person in a familiar building. When we replayed the same starting positions, it lost every route the earlier player could finish. We kept the earlier player and saved both sets of results.
