@@ -5011,3 +5011,7 @@ An unexpected lesson came from the next training cycle. A new kind of successful
 ### The choice to stay
 
 A game agent kept opening a team selection screen even when its current fighter was the only one able to battle. It then tried strings of directions and buttons. The practice player now distinguishes an offer to change fighters from a mandatory replacement. It can decline the offer, close an optional list or choose a healthy reserve.
+
+### The ladder that looked like a wrong turn
+
+An agent climbed a ladder and appeared to return to a floor it had just visited. It had actually entered a different room on that floor. Recording the arrival point made that distinction visible. Practice could then resume beyond the ladder. Repeated trouble along the way also suggested places to rehearse shorter stretches.

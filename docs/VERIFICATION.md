@@ -3303,3 +3303,7 @@ A regression test now follows a verified action all the way into the training re
 ### Test what happens after a menu choice
 
 A cancel button can be allowed at the start of a longer sequence while being disallowed on its own. The tests check the exact command and challenge it with both kinds of restriction. A separate check looks at the next recorded game screen to see whether the player actually returned to battle.
+
+### Check where the player lands
+
+We replayed recorded journeys and tested a forward crossing alongside its immediate reversal. The check also rejected an unexpected landing. A rehearsal can start close to the difficult turn, while an independent attempt still has to make the entire trip. That distinction keeps the convenience of a saved position from inflating the score.
