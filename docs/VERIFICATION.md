@@ -3299,3 +3299,7 @@ The same encounter was replayed with the capture option available and then forbi
 The most revealing replay started with an open door and no memory of opening it. The player had to identify whom to approach using only current clues. In the reverse case, an old message announced success while a reset puzzle still blocked the way. Testing both directions helps distinguish actual progress from stale dialogue.
 
 A regression test now follows a verified action all the way into the training reader. A similar looking reward on an unrelated action must still fail.
+
+### Test what happens after a menu choice
+
+A cancel button can be allowed at the start of a longer sequence while being disallowed on its own. The tests check the exact command and challenge it with both kinds of restriction. A separate check looks at the next recorded game screen to see whether the player actually returned to battle.

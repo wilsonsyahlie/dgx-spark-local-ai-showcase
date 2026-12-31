@@ -5007,3 +5007,7 @@ A game agent kept defeating the very creature it needed to recruit. The interest
 A player solved a puzzle and walked straight back out. The room described a character by appearance while the objective named that person. Matching words alone missed the connection. The revised practice player checks the room and the live objective together, then chooses an available interaction. A separate game result determines whether that choice helped.
 
 An unexpected lesson came from the next training cycle. A new kind of successful action reached the trainer for the first time, and the trainer refused it. The repair kept the recorded examples and checked the action and its outcome together.
+
+### The choice to stay
+
+A game agent kept opening a team selection screen even when its current fighter was the only one able to battle. It then tried strings of directions and buttons. The practice player now distinguishes an offer to change fighters from a mandatory replacement. It can decline the offer, close an optional list or choose a healthy reserve.
