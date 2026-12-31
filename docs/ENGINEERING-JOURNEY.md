@@ -5055,3 +5055,9 @@ The most useful test was to train both ways for a short stretch and compare each
 The longer run showed why that distinction mattered. Updates arrived sooner and the practice roster filled, but the candidate lost answers the previous learner had handled correctly. The check kept the stronger learner in place. We could keep the scheduling improvements without adopting a weaker result.
 
 One delay survived the first fix. Replacements still waited while the learner processed earlier games. Giving the scheduler more frequent turns reduced those waits on a fixed set of past games. We checked both the selected starting points and the resulting lessons before accepting the change.
+
+### Learning to repeat a win
+
+A player could reach a new part of the game and then struggle to get back there. We had been asking a single result to answer two questions. Where could practice go next? How often could the player repeat the journey?
+
+We kept the reward for exploration and gave repeatability its own test. Earlier challenges returned to practice. When a player repeatedly chose a dead end, a successful game could supply an alternative if the circumstances matched. We kept the test games separate and counted players who fell short along the way. That made progress easier to interpret while leaving the real question open until fresh games could show the effect.
