@@ -3321,3 +3321,7 @@ We tried taking the implementation away and running the same check again. If it 
 ### Check both sides of a pause
 
 A long input can interrupt a reply already on screen. Processing the input in smaller pieces shortened the longest pause, but the person who submitted the input waited longer for an answer. We measured both experiences and checked that the same examples still worked. We also kept the examples that had failed before the change in the report.
+
+### Measuring the reservation
+
+A setting that names the size of a cache can still leave its memory unallocated until later. We checked the running settings and compared the space actually occupied after startup. We also confirmed a reply arrived through the usual route. Other working memory can still change with the workload.

@@ -5081,3 +5081,7 @@ A person pressed pause and watched the games keep moving. The scheduler had stop
 A loader kept a temporary copy of a large table long after it had finished using it. Preparing that file once and checking its contents before each use let us keep the working copy fast and release the extra space.
 
 The first reading looked especially good because the cache was still cold. Repeating the same workload made it easier to separate the saving from the effects of a fresh start. A second experiment sped up repetitive text while slowing down some coding examples, so we kept the simpler option.
+
+### Paying for a cache up front
+
+Saving memory and making usage predictable can pull in different directions. A cache that grows only when needed keeps more space free while a system is quiet. Other work might then rely on space the cache will need later. Reserving the same capacity at startup made that cost visible immediately. The trade was less free memory at idle for fewer surprises during long conversations.
