@@ -4975,3 +4975,7 @@ More games were waiting for the same decision maker. We split the work and made 
 ### What the switch really means
 
 A training dashboard used a saved preference to describe work in progress. Once the work could be shared, that label told only part of the story. We separated the choice from the activity display and showed how many games each participant had been assigned. That made it easier to see the difference between a quiet participant and one that had stopped reporting.
+
+### The missing part of a conversation
+
+A player kept agreeing to help and then asking the same question again. Its view of the world skipped the conversation between moves. We gave it a short memory of what it had just heard and let it consult relevant notes during practice. We kept the notes out of independent play so we could tell whether the player had learned the lesson.

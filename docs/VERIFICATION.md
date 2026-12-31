@@ -3267,3 +3267,7 @@ We repeated a short exercise with a larger group of games. Both groups made the 
 ### Reading a changing workload
 
 We compared the display with fresh readings while games finished. We also simulated delayed reports and a participant leaving with work still showing in its last update. The display dropped the obsolete queue and kept the saved choice intact. Narrow and wide layouts were checked during the same exercise.
+
+### Checking what a learner can do alone
+
+We replayed the same observations with and without study notes, checking that the independent player received no hints. We also tested whether an action could succeed while the player stayed in the same place. These checks established what information reached the learner. Only another successful attempt could show whether it could use that information on its own.
