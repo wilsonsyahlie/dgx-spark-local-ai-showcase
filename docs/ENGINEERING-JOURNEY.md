@@ -5027,3 +5027,9 @@ The same principle helped with task tracking. A readable summary made progress e
 A group of virtual players shared a decision engine. One side could have a crowd waiting and still pick up a single question. An old rule kept exploratory retries separate, even though each game already had its own random draw. Another delay was less obvious. A player that needed a short battle choice had to wait while a neighbour worked through a long sequence of button presses.
 
 Some winning games had used those long sequences. Cutting them short would have changed what the players could do. Instead, a completed choice was checked and handed back while the rest of its group kept working. A second check compared it with the final answer. The comparison used the same saved positions and kept the speed trials out of the learning history.
+
+### What happens to the empty seat?
+
+A short answer could reach its player quickly and still leave the next player waiting. The group kept every seat until its slowest member finished. Letting a new player take a free seat helped, provided each returning player kept the right history. We checked the answers as well as the clock.
+
+In the game, the harder question was whether an action actually helped. Trying to clear a path sounds promising. Seeing that the character can now reach the other side is stronger evidence. We kept both observations separate from the final test of whether the player could finish on its own.
