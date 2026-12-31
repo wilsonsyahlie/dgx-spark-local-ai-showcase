@@ -3277,3 +3277,7 @@ We replayed the same observations with and without study notes, checking that th
 We rehearsed a delayed start, a helper that disappeared and a helper that reported the wrong lesson. The first player had to stay useful through all of them. We also checked that old practice records survived. Counting moving games gives a better picture of recovery than counting places available on a screen.
 
 We also sent a burst of simulated requests through a single player. Every game received a reply while only half the moves were in flight at once. A slow response reduced the number of new starts.
+
+### Did the lesson travel?
+
+We kept practice suggestions separate from independent tests. The checks covered conflicting advice, a familiar room at a different point in the story and a choice that was no longer available. A player could follow advice during practice and still struggle alone, so we kept the unaided result separate.

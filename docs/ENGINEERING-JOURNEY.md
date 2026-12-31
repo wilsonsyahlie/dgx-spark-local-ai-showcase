@@ -4985,3 +4985,7 @@ A player kept agreeing to help and then asking the same question again. Its view
 A game session could start on a busy machine and stay slow long after the pressure had passed. The first player had already decided how much help was available. We moved the check away from the path that handles each move. The player can keep working while a helper gets ready. A handoff also needs the right lesson and the right rules for that round.
 
 Free memory alone did not make the helper available. It could still be busy with another job. We separated the number of games from the number of moves that need an immediate answer. The games can take turns in a queue while the player demonstrates how much work it can handle.
+
+### Teaching the move that worked
+
+A player activated a machine and then walked away. The game recorded the success late enough to make the walk look like the solution. We checked what the game had already told the player and which change lasted. That let another player practise the interaction without having to copy an entire run.
