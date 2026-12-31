@@ -3289,3 +3289,7 @@ We compared the choices each player made on familiar problems, then watched what
 ### Replaying a difficult journey
 
 We compared journeys from the same starting positions and checked which choices led to a win. A player went farther on a difficult route while losing an earlier win. We set that version aside. We also checked that a replacement player starts with its own short term memory and that results from test games stay outside the practice collection. Reusing familiar journeys helps identify regressions. It leaves the question of performance on new journeys open.
+
+### Separating guidance from evidence
+
+The same encounter was replayed with the capture option available and then forbidden. The decision changed with the available choices. Separate trials kept their original controls. A win that needed help still counted as an attempt and earned no credit. A better choice in a replay leaves the question of independent improvement open.

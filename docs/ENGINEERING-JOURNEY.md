@@ -4997,3 +4997,7 @@ In a game experiment the new player reached a room the previous player had misse
 ### The staircase that sent a player back
 
 The player knew the name of the next floor and still spent a long time climbing up and down. Several staircases led to different parts of that floor. We started keeping a record of where each staircase actually led. We also learned from conversations that started a winning battle, so that arriving at a destination could lead to a useful next step.
+
+### When winning the battle wastes an opportunity
+
+A game agent kept defeating the very creature it needed to recruit. The interesting question was what the team would be able to do after the encounter. Practice began checking for missing abilities and supplies before attacking. A catch earns credit when the new teammate appears in the party. That distinction keeps a failed throw from becoming an example of success.
