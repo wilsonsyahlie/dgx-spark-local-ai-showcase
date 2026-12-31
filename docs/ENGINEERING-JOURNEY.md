@@ -5075,3 +5075,9 @@ A pause introduced a similar distinction. A player could still be finishing an a
 ### The meaning of a pause button
 
 A person pressed pause and watched the games keep moving. The scheduler had stopped accepting work, but every game already in progress was free to finish. We changed the test to ask whether the frame counter actually stood still and whether the very same game continued afterward. We also made the slowest participant answer before the display could say that everyone had stopped. That small wording change exposed an important design choice. Keeping a game in memory preserves the moment, but closing it still loses that moment. The interface now explains what needs to stay open.
+
+### Where did the memory go?
+
+A loader kept a temporary copy of a large table long after it had finished using it. Preparing that file once and checking its contents before each use let us keep the working copy fast and release the extra space.
+
+The first reading looked especially good because the cache was still cold. Repeating the same workload made it easier to separate the saving from the effects of a fresh start. A second experiment sped up repetitive text while slowing down some coding examples, so we kept the simpler option.

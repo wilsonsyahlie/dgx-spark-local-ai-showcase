@@ -3317,3 +3317,7 @@ The task summary was checked against source counts. Repeated refreshes left unch
 ### A test that should fail
 
 We tried taking the implementation away and running the same check again. If it still passed, it gave us little evidence about the actual change. A deliberately empty check exposed that problem, while a useful check failed as expected. This experiment gives a reviewer another reason to trust a result while leaving the scope of the tests open to scrutiny.
+
+### Check both sides of a pause
+
+A long input can interrupt a reply already on screen. Processing the input in smaller pieces shortened the longest pause, but the person who submitted the input waited longer for an answer. We measured both experiences and checked that the same examples still worked. We also kept the examples that had failed before the change in the report.
