@@ -3329,3 +3329,7 @@ A setting that names the size of a cache can still leave its memory unallocated 
 ### Score the answer and the presentation
 
 A reply can contain the right number and still fail a request for a bare value. The comparison tracked both outcomes alongside elapsed time. A small reasoning step helped on the sample, although some answers still needed better formatting and some queries took longer. Separate checks covered inherited choices, explicit choices and the simple reply path.
+
+## Scoring the work
+
+We paired the same exercises and recorded elapsed time alongside completed answers. Independent tests checked the returned code. For a separate debugging exercise, we kept the original outcome visible when we allowed extra time on a retry. A small collection of examples can show how a task failed without establishing a universal winner.

@@ -5097,3 +5097,7 @@ A utilization chart suggested that a training job could do more work. Tracing a 
 ### When a visit did not count
 
 A player kept walking the same long road after losing a battle. It remembered visiting a town, but the game only changed where the player would return after a specific interaction. A healthy party made it easy to skip that interaction. The revised player checks the return location on arrival. Replaying old situations showed that the interaction worked and that the player could move on afterward. Those replays supplied the required choice directly. They tell us what the rule accomplished and leave open whether the player would learn that habit alone.
+
+## A fast answer can still miss the deadline
+
+A duration parser exposed a weakness in a speed comparison. The faster candidate ran through its entire allowance without delivering working code. Its rival produced a shorter answer that passed the tests. Keeping the incomplete attempt in the results changed how we read the speed chart.
