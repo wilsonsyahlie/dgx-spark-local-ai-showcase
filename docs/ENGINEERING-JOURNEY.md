@@ -5043,3 +5043,15 @@ Giving each player a separate stream of random draws let them share computation.
 ### What a busy counter tells us
 
 A full roster of games can coexist with a surprisingly small number of decisions in flight. Some games are moving through an animation. Others are waiting for a choice. This time the queues also had a ceiling left over from a smaller roster. We brought the queues into line with the workload and checked that each answer still reached its own game. The handover revealed a race when a final game registered just as new starts were put on hold. We let it play and checked the saved outcomes before switching. The lesson was to measure both the work waiting and the work actually being served.
+
+### Make repeated work cheaper without weakening the test
+
+A learner had two different ways to waste time. It prepared examples while the accelerator waited. It also reread a growing history to decide who should play next. Increasing the number of players would have left both delays in place.
+
+We prepared one group ahead and kept the same order of updates. A failed move and a better alternative could be scored together while keeping their original lengths. The scheduler remembered how much progress a game had earned, but still checked the underlying evidence before trusting it again.
+
+The most useful test was to train both ways for a short stretch and compare each held decision. Both versions missed the same example. The numerical results differed slightly, and the runtime still warned about possible waiting between streams. Those findings made a stronger case for keeping the regression check than any single utilization reading could.
+
+The longer run showed why that distinction mattered. Updates arrived sooner and the practice roster filled, but the candidate lost answers the previous learner had handled correctly. The check kept the stronger learner in place. We could keep the scheduling improvements without adopting a weaker result.
+
+One delay survived the first fix. Replacements still waited while the learner processed earlier games. Giving the scheduler more frequent turns reduced those waits on a fixed set of past games. We checked both the selected starting points and the resulting lessons before accepting the change.
