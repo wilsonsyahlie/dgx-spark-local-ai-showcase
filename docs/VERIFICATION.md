@@ -3313,3 +3313,7 @@ We replayed recorded journeys and tested a forward crossing alongside its immedi
 A recovery exercise compared a long result with the copy retrieved from its shorter version. Another exercise checked whether a previous task could appear in an unrelated conversation. Separate projects reused the same test label to catch accidental sharing.
 
 The task summary was checked against source counts. Repeated refreshes left unchanged notes alone, and an edited note stayed intact. Review suggestions were checked for a separate decision point before anyone could apply them.
+
+### A test that should fail
+
+We tried taking the implementation away and running the same check again. If it still passed, it gave us little evidence about the actual change. A deliberately empty check exposed that problem, while a useful check failed as expected. This experiment gives a reviewer another reason to trust a result while leaving the scope of the tests open to scrutiny.

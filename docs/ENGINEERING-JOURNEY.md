@@ -5061,3 +5061,7 @@ One delay survived the first fix. Replacements still waited while the learner pr
 A player could reach a new part of the game and then struggle to get back there. We had been asking a single result to answer two questions. Where could practice go next? How often could the player repeat the journey?
 
 We kept the reward for exploration and gave repeatability its own test. Earlier challenges returned to practice. When a player repeatedly chose a dead end, a successful game could supply an alternative if the circumstances matched. We kept the test games separate and counted players who fell short along the way. That made progress easier to interpret while leaving the real question open until fresh games could show the effect.
+
+### Who actually wrote the code?
+
+A polished answer can hide an incomplete handoff. We wanted to see whether a proposed implementation had made it as far as a working file. A small engineering exercise followed the work from a brief through the first draft, independent testing and review. The result kept that evidence together so someone returning later could tell which revision had passed.
