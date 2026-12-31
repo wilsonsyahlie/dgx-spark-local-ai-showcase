@@ -4963,3 +4963,7 @@ Practice branches share what they learn about familiar moves. The planner still 
 ### When practice looked like starting over
 
 A check of an earlier skill took every available seat. It looked as though the learners had lost their progress. We gave practice and assessment separate places in the schedule so that learners could explore newer challenges while earlier skills were checked. A short exercise could still help without counting as a complete win.
+
+### Remembering a small win
+
+A learner found its way through a difficult section but had to rediscover it during the next practice attempt. We let it carry an earned position forward while another learner tried again from farther back. We traced each position to its origin so that repeating a loop could not masquerade as a new achievement.

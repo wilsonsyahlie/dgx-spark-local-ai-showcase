@@ -3255,3 +3255,7 @@ A live group continued from earned progress and reached the next part of the gam
 ### Watching the handoff
 
 We watched a new attempt begin while the other learners kept going. We also found a repeated mistake that added another attempt without teaching anything new. That distinction matters when judging whether more activity has actually improved the result.
+
+### Keeping the longer test honest
+
+We tried a larger group on the same starting positions. It finished slightly later, and its choices took it along different paths. We kept the smaller group. Short exercises still had to earn their place in practice, and only an uninterrupted attempt could demonstrate the whole skill.
