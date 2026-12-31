@@ -3271,3 +3271,9 @@ We compared the display with fresh readings while games finished. We also simula
 ### Checking what a learner can do alone
 
 We replayed the same observations with and without study notes, checking that the independent player received no hints. We also tested whether an action could succeed while the player stayed in the same place. These checks established what information reached the learner. Only another successful attempt could show whether it could use that information on its own.
+
+### Checking a recovery
+
+We rehearsed a delayed start, a helper that disappeared and a helper that reported the wrong lesson. The first player had to stay useful through all of them. We also checked that old practice records survived. Counting moving games gives a better picture of recovery than counting places available on a screen.
+
+We also sent a burst of simulated requests through a single player. Every game received a reply while only half the moves were in flight at once. A slow response reduced the number of new starts.

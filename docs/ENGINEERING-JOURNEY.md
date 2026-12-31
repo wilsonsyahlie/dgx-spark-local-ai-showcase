@@ -4979,3 +4979,9 @@ A training dashboard used a saved preference to describe work in progress. Once 
 ### The missing part of a conversation
 
 A player kept agreeing to help and then asking the same question again. Its view of the world skipped the conversation between moves. We gave it a short memory of what it had just heard and let it consult relevant notes during practice. We kept the notes out of independent play so we could tell whether the player had learned the lesson.
+
+### Letting a second player join late
+
+A game session could start on a busy machine and stay slow long after the pressure had passed. The first player had already decided how much help was available. We moved the check away from the path that handles each move. The player can keep working while a helper gets ready. A handoff also needs the right lesson and the right rules for that round.
+
+Free memory alone did not make the helper available. It could still be busy with another job. We separated the number of games from the number of moves that need an immediate answer. The games can take turns in a queue while the player demonstrates how much work it can handle.
