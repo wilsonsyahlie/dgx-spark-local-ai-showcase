@@ -3285,3 +3285,7 @@ We kept practice suggestions separate from independent tests. The checks covered
 ### Checking whole journeys
 
 We compared the choices each player made on familiar problems, then watched what happened when each had to navigate alone. Matching individual answers hid a tendency to repeat actions. Recording route completion and recovery attempts separately made that weakness visible. A closer look at one difficult route also explained why a single impressive interaction could be misleading.
+
+### Replaying a difficult journey
+
+We compared journeys from the same starting positions and checked which choices led to a win. A player went farther on a difficult route while losing an earlier win. We set that version aside. We also checked that a replacement player starts with its own short term memory and that results from test games stay outside the practice collection. Reusing familiar journeys helps identify regressions. It leaves the question of performance on new journeys open.

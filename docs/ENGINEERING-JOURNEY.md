@@ -4993,3 +4993,7 @@ A player activated a machine and then walked away. The game recorded the success
 ### A longer journey that lost earlier wins
 
 In a game experiment the new player reached a room the previous player had missed. It also got stuck talking to the same person in a familiar building. When we replayed the same starting positions, it lost every route the earlier player could finish. We kept the earlier player and saved both sets of results.
+
+### The staircase that sent a player back
+
+The player knew the name of the next floor and still spent a long time climbing up and down. Several staircases led to different parts of that floor. We started keeping a record of where each staircase actually led. We also learned from conversations that started a winning battle, so that arriving at a destination could lead to a useful next step.
