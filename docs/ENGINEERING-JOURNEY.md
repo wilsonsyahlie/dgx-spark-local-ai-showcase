@@ -5001,3 +5001,9 @@ The player knew the name of the next floor and still spent a long time climbing 
 ### When winning the battle wastes an opportunity
 
 A game agent kept defeating the very creature it needed to recruit. The interesting question was what the team would be able to do after the encounter. Practice began checking for missing abilities and supplies before attacking. A catch earns credit when the new teammate appears in the party. That distinction keeps a failed throw from becoming an example of success.
+
+### What happens after the door opens
+
+A player solved a puzzle and walked straight back out. The room described a character by appearance while the objective named that person. Matching words alone missed the connection. The revised practice player checks the room and the live objective together, then chooses an available interaction. A separate game result determines whether that choice helped.
+
+An unexpected lesson came from the next training cycle. A new kind of successful action reached the trainer for the first time, and the trainer refused it. The repair kept the recorded examples and checked the action and its outcome together.

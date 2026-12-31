@@ -3293,3 +3293,9 @@ We compared journeys from the same starting positions and checked which choices 
 ### Separating guidance from evidence
 
 The same encounter was replayed with the capture option available and then forbidden. The decision changed with the available choices. Separate trials kept their original controls. A win that needed help still counted as an attempt and earned no credit. A better choice in a replay leaves the question of independent improvement open.
+
+### Testing the next decision
+
+The most revealing replay started with an open door and no memory of opening it. The player had to identify whom to approach using only current clues. In the reverse case, an old message announced success while a reset puzzle still blocked the way. Testing both directions helps distinguish actual progress from stale dialogue.
+
+A regression test now follows a verified action all the way into the training reader. A similar looking reward on an unrelated action must still fail.
