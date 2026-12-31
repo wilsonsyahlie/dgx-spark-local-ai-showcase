@@ -5033,3 +5033,9 @@ Some winning games had used those long sequences. Cutting them short would have 
 A short answer could reach its player quickly and still leave the next player waiting. The group kept every seat until its slowest member finished. Letting a new player take a free seat helped, provided each returning player kept the right history. We checked the answers as well as the clock.
 
 In the game, the harder question was whether an action actually helped. Trying to clear a path sounds promising. Seeing that the character can now reach the other side is stronger evidence. We kept both observations separate from the final test of whether the player could finish on its own.
+
+### Independent choices can share a queue
+
+We had made practice quicker, then noticed the queue filling again whenever a test joined the session. The test needed to stay independent, but our scheduling rule made unrelated players wait as well.
+
+Giving each player a separate stream of random draws let them share computation. We tried moving players to different seats, changing who sat beside them and leaving seats empty. We also checked that the games in progress kept moving after the switch. That last check matters because a busy queue on its own says very little about what a player actually experiences.
