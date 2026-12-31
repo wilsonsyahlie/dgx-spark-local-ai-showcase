@@ -3247,3 +3247,7 @@ We followed the recurring mistakes through a training update. We also tested wha
 We also followed a paused practice update onto another machine. The learner kept its place and its earlier progress. We checked the combined record to make sure each required example actually reached training.
 
 The learner kept the answers it already got right, yet still failed the independent games. We kept the stronger player. We also rejected a faster calculation that changed the strength of a lesson. A second approach preserved the original input lengths and passed the comparison. Grouping requests from different games reduced waiting in a controlled retry test while preserving each player’s own random choices.
+
+### Checking the handoff
+
+A live group continued from earned progress and reached the next part of the game. Separate exercises checked that altered records and assisted attempts could not open later sections. Earlier work was preserved for comparison. A successful handoff shows that practice can continue. Reliable play still needs repeated wins from independent starts.

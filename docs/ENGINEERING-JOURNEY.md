@@ -4953,3 +4953,9 @@ The same weathered stone can sit beside a path in a rocky landscape or appear as
 A player kept making the same mistake. A review of its training examples explained why. The selection process favoured decisions that changed something, so a move that left the player standing still could vanish from the lesson entirely.
 
 We added a separate place in practice for mistakes repeated across independent starts. A successful alternative earns credit when the player actually moves past the problem. If the evidence shows only that an action failed, the lesson stops there. Nobody supplies an invented correct answer.
+
+### Learning from a breakthrough
+
+The player had found a way through a difficult section, yet it kept starting there again. The practice schedule made a discovery wait for the same evidence needed to call it reliable. Splitting those questions let the group explore beyond an earned save and return to the difficult section for independent checks.
+
+Practice branches share what they learn about familiar moves. The planner still chooses where to go when the evidence is thin. Each branch keeps its family history so a collection of retries from the same position cannot be mistaken for independent successes.
