@@ -3307,3 +3307,9 @@ A cancel button can be allowed at the start of a longer sequence while being dis
 ### Check where the player lands
 
 We replayed recorded journeys and tested a forward crossing alongside its immediate reversal. The check also rejected an unexpected landing. A rehearsal can start close to the difficult turn, while an independent attempt still has to make the entire trip. That distinction keeps the convenience of a saved position from inflating the score.
+
+### Checking what survived a summary
+
+A recovery exercise compared a long result with the copy retrieved from its shorter version. Another exercise checked whether a previous task could appear in an unrelated conversation. Separate projects reused the same test label to catch accidental sharing.
+
+The task summary was checked against source counts. Repeated refreshes left unchanged notes alone, and an edited note stayed intact. Review suggestions were checked for a separate decision point before anyone could apply them.

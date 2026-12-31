@@ -5015,3 +5015,9 @@ A game agent kept opening a team selection screen even when its current fighter 
 ### The ladder that looked like a wrong turn
 
 An agent climbed a ladder and appeared to return to a floor it had just visited. It had actually entered a different room on that floor. Recording the arrival point made that distinction visible. Practice could then resume beyond the ladder. Repeated trouble along the way also suggested places to rehearse shorter stretches.
+
+### A shorter answer with a way back
+
+A long listing could crowd out the next step in a conversation. The assistant learned to keep a compact view and point back to the full result. When the same test kept failing, the useful response was to preserve the assertion and point out the repeated attempt.
+
+The same principle helped with task tracking. A readable summary made progress easier to follow, while the original board kept ownership of the work. Editing the summary paused the next refresh so a personal annotation could survive.
