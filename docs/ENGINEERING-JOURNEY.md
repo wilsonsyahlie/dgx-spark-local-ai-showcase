@@ -5089,3 +5089,7 @@ Saving memory and making usage predictable can pull in different directions. A c
 ### When the default goes missing
 
 Two ways to start the same task produced different decisions. A manual choice carried a label that an inherited choice omitted. Replaying both paths exposed the gap. Short technical questions also deserved more care than their length suggested. The correction preserved manual control and left simple conversation alone.
+
+### Where training time went
+
+A utilization chart suggested that a training job could do more work. Tracing a single update showed why it was slow. Examples meant to be learned together had been processed individually, and each correction required a second look at the same choices. Grouping compatible examples and computing the correction directly saved time. We checked the change by starting both trials from the same saved state. They passed the same small set of checks and missed the same example. The first accelerated step was expensive, so we reported startup separately from steady performance. A longer gameplay test still matters.
