@@ -5065,3 +5065,9 @@ We kept the reward for exploration and gave repeatability its own test. Earlier 
 ### Who actually wrote the code?
 
 A polished answer can hide an incomplete handoff. We wanted to see whether a proposed implementation had made it as far as a working file. A small engineering exercise followed the work from a brief through the first draft, independent testing and review. The result kept that evidence together so someone returning later could tell which revision had passed.
+
+### What does a pause button promise?
+
+The dashboard used a single preference for two different decisions. Where should games ask for their next move? Where should the next round of learning run? Splitting the choices left room to show which work was actually happening.
+
+A pause introduced a similar distinction. A player could still be finishing an attempt after the coach stopped assigning games. We gave that interval its own visible state. In a rehearsal we paused, changed both choices, reopened the page and resumed. The choices survived, and no new work entered during the pause. We let the ongoing assessment continue during release.
