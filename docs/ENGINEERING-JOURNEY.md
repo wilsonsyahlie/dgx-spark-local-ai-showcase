@@ -5039,3 +5039,7 @@ In the game, the harder question was whether an action actually helped. Trying t
 We had made practice quicker, then noticed the queue filling again whenever a test joined the session. The test needed to stay independent, but our scheduling rule made unrelated players wait as well.
 
 Giving each player a separate stream of random draws let them share computation. We tried moving players to different seats, changing who sat beside them and leaving seats empty. We also checked that the games in progress kept moving after the switch. That last check matters because a busy queue on its own says very little about what a player actually experiences.
+
+### What a busy counter tells us
+
+A full roster of games can coexist with a surprisingly small number of decisions in flight. Some games are moving through an animation. Others are waiting for a choice. This time the queues also had a ceiling left over from a smaller roster. We brought the queues into line with the workload and checked that each answer still reached its own game. The handover revealed a race when a final game registered just as new starts were put on hold. We let it play and checked the saved outcomes before switching. The lesson was to measure both the work waiting and the work actually being served.
