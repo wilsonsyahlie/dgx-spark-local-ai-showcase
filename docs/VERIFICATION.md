@@ -3263,3 +3263,7 @@ We tried a larger group on the same starting positions. It finished slightly lat
 ### Counting progress
 
 We repeated a short exercise with a larger group of games. Both groups made the same number of moves in almost the same time. Some games chose different paths, and each group had a player get stuck. The larger group proved it could run together. Proving it learns faster will take longer trials.
+
+### Reading a changing workload
+
+We compared the display with fresh readings while games finished. We also simulated delayed reports and a participant leaving with work still showing in its last update. The display dropped the obsolete queue and kept the saved choice intact. Narrow and wide layouts were checked during the same exercise.

@@ -4971,3 +4971,7 @@ A learner found its way through a difficult section but had to rediscover it dur
 ### Sharing a workload
 
 More games were waiting for the same decision maker. We split the work and made each game keep its assigned player while it ran. Spare places went to practice when there were too few independent starting positions for a fair test. A learner could explore farther without getting credit for passing an exam it had already seen.
+
+### What the switch really means
+
+A training dashboard used a saved preference to describe work in progress. Once the work could be shared, that label told only part of the story. We separated the choice from the activity display and showed how many games each participant had been assigned. That made it easier to see the difference between a quiet participant and one that had stopped reporting.
