@@ -5093,3 +5093,7 @@ Two ways to start the same task produced different decisions. A manual choice ca
 ### Where training time went
 
 A utilization chart suggested that a training job could do more work. Tracing a single update showed why it was slow. Examples meant to be learned together had been processed individually, and each correction required a second look at the same choices. Grouping compatible examples and computing the correction directly saved time. We checked the change by starting both trials from the same saved state. They passed the same small set of checks and missed the same example. The first accelerated step was expensive, so we reported startup separately from steady performance. A longer gameplay test still matters.
+
+### When a visit did not count
+
+A player kept walking the same long road after losing a battle. It remembered visiting a town, but the game only changed where the player would return after a specific interaction. A healthy party made it easy to skip that interaction. The revised player checks the return location on arrival. Replaying old situations showed that the interaction worked and that the player could move on afterward. Those replays supplied the required choice directly. They tell us what the rule accomplished and leave open whether the player would learn that habit alone.
