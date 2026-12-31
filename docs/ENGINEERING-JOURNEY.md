@@ -4959,3 +4959,7 @@ We added a separate place in practice for mistakes repeated across independent s
 The player had found a way through a difficult section, yet it kept starting there again. The practice schedule made a discovery wait for the same evidence needed to call it reliable. Splitting those questions let the group explore beyond an earned save and return to the difficult section for independent checks.
 
 Practice branches share what they learn about familiar moves. The planner still chooses where to go when the evidence is thin. Each branch keeps its family history so a collection of retries from the same position cannot be mistaken for independent successes.
+
+### When practice looked like starting over
+
+A check of an earlier skill took every available seat. It looked as though the learners had lost their progress. We gave practice and assessment separate places in the schedule so that learners could explore newer challenges while earlier skills were checked. A short exercise could still help without counting as a complete win.

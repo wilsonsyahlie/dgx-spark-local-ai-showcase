@@ -3251,3 +3251,7 @@ The learner kept the answers it already got right, yet still failed the independ
 ### Checking the handoff
 
 A live group continued from earned progress and reached the next part of the game. Separate exercises checked that altered records and assisted attempts could not open later sections. Earlier work was preserved for comparison. A successful handoff shows that practice can continue. Reliable play still needs repeated wins from independent starts.
+
+### Watching the handoff
+
+We watched a new attempt begin while the other learners kept going. We also found a repeated mistake that added another attempt without teaching anything new. That distinction matters when judging whether more activity has actually improved the result.
