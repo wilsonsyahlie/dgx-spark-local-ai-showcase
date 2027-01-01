@@ -5235,3 +5235,7 @@ A return to a familiar setup revealed a subtle detail. A preference tuned for a 
 ### A lost connection is not a lost game
 
 A group of interrupted games brought an entire experiment to a halt. Replaying the round exposed a useful distinction between the question being tested and the attempt to answer it. A replacement can start from the same saved position with a fresh identity while completed results stay untouched. We tested that distinction by delivering a late answer from a retired attempt. It could no longer change the score. The remaining cost is replaying moves since the last save.
+
+### Check where a door actually leads
+
+An explorer kept reaching the right floor through the wrong entrance. The log looked promising until we compared the places where the character actually landed. A staircase and a teleporter led to different sides of a wall. We changed the way practice sessions share what they discover. A new route needs evidence of progress, and a repeated failure can point another explorer towards a different entrance. Replaying an old decision helps catch mistakes before a new attempt. The real test is still whether the explorer can finish from a fresh starting point.
