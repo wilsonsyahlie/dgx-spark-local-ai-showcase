@@ -3341,3 +3341,7 @@ We tried a greeting, a short query, a programming request and a difficult invest
 ## Measuring finished work
 
 The evaluation separated willingness to answer from mathematical correctness, formatting and executable behavior. Independent checks covered ordinary inputs and difficult edge cases. One early exercise consumed unexpected memory, so we isolated the disposable workspace more tightly before comparing results.
+
+## Checking the source of a score change
+
+We paired identical exercises and tested each submission against hidden examples. The score difference traced to a table whose dimensions were reversed in one solution. That observation describes the submitted code. It gives us too little evidence to claim that a scheduling setting improves reasoning.

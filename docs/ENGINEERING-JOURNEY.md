@@ -5115,3 +5115,7 @@ Several conversations can ask for help at the same moment. If each checks how ma
 A coding assistant can spend its entire allowance reasoning and return an empty answer. Counting that as a refusal makes it hard to choose a useful remedy. We kept the first result, repeated exhausted questions with more room and tested the code that actually arrived.
 
 The faster writer left more exercises unfinished. The slower writer submitted every program, but reversed the dimensions of a table used to plan journeys. Swapping those dimensions fixed the failing examples in a separate diagnostic. The original score still reflects what the assistant delivered.
+
+## When a faster reply makes the batch slower
+
+A smaller group of workers let each answer stream faster. Some requests waited for a place. Letting more work start together finished the whole batch sooner, even though the typical individual request took longer. For an interactive tool, both the wait to start and the wait to finish matter.
