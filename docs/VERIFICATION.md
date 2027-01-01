@@ -3357,3 +3357,7 @@ In a narrow browser window, we replayed a simulated build and watched the headin
 ### Testing an interruption
 
 A rehearsal used scripted replies and a deliberately failing example. The small screen view showed the failed check, the repair and the eventual result even after a refresh. Removing the implementation made the check fail as intended. Other trials interrupted work at different points and checked that recovery preserved the reviewed files. These exercises tested continuity and left the quality of future work an open question.
+
+### Checking the checkpoints
+
+An early rehearsal uncovered a subtle failure. The editor could execute a progress tool even though the assistant could not see it in the available choices. The next rehearsal checked the choices as well as the result. Other trials used changed files and broken images to check that a milestone could stay open when its evidence no longer held.

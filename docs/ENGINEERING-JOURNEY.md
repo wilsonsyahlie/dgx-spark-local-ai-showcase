@@ -5131,3 +5131,7 @@ A build looked frozen while the workers were revising code and testing it again.
 ### When the conversation ends before the work
 
 A repair that took too long once lost its chance to start another revision. We separated the work from the window that displayed it. A reader could leave and return to see what had passed, what had failed and whether an attempt was still active. Repeated defects called for a fresh diagnosis. A change could earn acceptance only through evidence from testing and review.
+
+### Matching progress to the work
+
+A useful board needs a definition of finished that fits the work. A playable build needed a report matching the files under review. A collection of illustrations needed distinct, readable outputs. A coding change needed a test after the edit. Keeping the boards separate let each workflow keep its own rules while sharing a familiar way to check progress.
