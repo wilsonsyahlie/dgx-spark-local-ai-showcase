@@ -5195,3 +5195,7 @@ A nearby control also took effect on a single tap. It now previews which task wi
 ### A second opinion that can actually stop delivery
 
 A team can agree on the wrong answer. I separated the person writing a change from the person designing its checks. Both start with the same requirements, but the test writer works without seeing the proposed answer. The reviewers see the assembled result. A failed review prevents delivery even when the author sounds confident.
+
+### When the worker disappears
+
+I wanted a conversation to survive a broken connection without making someone repeat an entire brief. I separated the saved assignment from the window showing its progress. A replacement can pick up a finished draft, run the checks again and leave the final decision with the original reviewer.

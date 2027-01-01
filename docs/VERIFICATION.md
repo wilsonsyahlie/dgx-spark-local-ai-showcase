@@ -3385,3 +3385,7 @@ A successful test summary can contain the word “failed” right after a zero. 
 ### Try to approve the wrong revision
 
 I tested a tempting shortcut by offering an approval for a different revision. The coordinator withheld the result. A second check ran the tests with the implementation absent to catch suites that pass without exercising the work. That check helps expose weak tests, though it cannot tell us whether every requirement was understood.
+
+### A crash at the finish line
+
+I interrupted a trial after the files had landed but before the worker recorded success. The next attempt checked the files again and recognized the same delivery. I also tried a silent worker and a late reply from a replaced worker. The late reply could not change the outcome. Repeated crashes still need investigation.
