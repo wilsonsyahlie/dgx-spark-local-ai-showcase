@@ -3393,3 +3393,7 @@ I interrupted a trial after the files had landed but before the worker recorded 
 ### Keeping the evidence of a bug
 
 I tested a repair where an assertion kept failing with different values. The assistant received a reminder to reconsider its approach, and the earlier test remained available after an edit. A separate check caught a request missing its assignment and let a corrected request through. These checks measure the handoff and preservation of evidence. They cannot establish that every future repair will be correct.
+
+### Testing a change of mind
+
+The first draft described a small offline application. A follow-up changed the import format. We checked that the revised brief still contained the original constraints and could stand alone. We also checked that writing the brief triggered no implementation tools.

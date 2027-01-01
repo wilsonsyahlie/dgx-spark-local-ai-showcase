@@ -5203,3 +5203,7 @@ I wanted a conversation to survive a broken connection without making someone re
 ### The missing assignment
 
 A coding assistant kept asking for help without saying what the helper should do. I changed the handoff so an incomplete request explains exactly what is missing before another worker starts. A short confirmation also gets interpreted alongside the task it refers to, so approving a difficult repair can receive more attention than a greeting.
+
+### Giving drafts their own space
+
+A rough idea often starts with a verb like build. In a writing space that verb belongs in the brief for the next reader. We separated drafting from execution and gave the author a complete prompt to copy whenever they were ready. The author kept control of where it went.
