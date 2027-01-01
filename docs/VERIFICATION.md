@@ -3365,3 +3365,7 @@ An early rehearsal uncovered a subtle failure. The editor could execute a progre
 ### Testing a quiet board
 
 The most useful rehearsal involved a missed reading. We checked that the last successful view remained visible with a warning, then recovered without duplicating cards. Small screen tests covered changing the project, opening details and returning after a refresh. A simulated move exercised the transition between columns while the real board was quiet.
+
+### Checking a recovery
+
+We compared the files used for the next attempt with the saved draft and checked that repeating the request would leave a single active assignment. We also changed a test copy and confirmed that recovery refused it. Seeing work restart was evidence of recovery. It said nothing yet about whether the software had passed.

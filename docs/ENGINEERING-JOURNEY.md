@@ -5139,3 +5139,7 @@ A useful board needs a definition of finished that fits the work. A playable bui
 ### Making quiet periods legible
 
 An empty board could mean that nothing was running or that a reading failed. We gave those cases distinct treatments. Older builds kept their own label and could be hidden. Opening a card showed the recorded checks behind its status. A work stage could remain visible after an interruption without making a claim about whether anyone was still working.
+
+### Keeping the useful part of a failure
+
+A failed build still contained useful work. Asking to continue led to a progress report, then a rejection when a draft was offered as a finished product. We separated the right to resume a draft from the evidence needed to publish it. The next attempt could start with the saved files and the failing check. It still had to earn a fresh review.
