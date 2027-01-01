@@ -5185,3 +5185,9 @@ The last games had ended and the next ones were being prepared. Both facts were 
 The player knew which item would open a blocked road. It often tried too early. Even from the correct spot, the menu remembered where the cursor had been left. The player scrolled past the item and reported success because it had finished pressing buttons.
 
 Replaying the same saved position made the mistake visible. The revised player checks where it stands, reads the cursor, and waits for the game to change the objective. It cleared the obstacle in controlled replays. A replay can show that a repair works at a particular obstacle. It cannot tell us how reliably the player will reach it on a fresh journey.
+
+### Show what a retry is trying to fix
+
+A game experiment kept reporting that it was preparing to start. Each retry hid the reason the last attempt failed. The revised display carries the last obstacle forward while the next attempt prepares and points out when play resumes.
+
+A nearby control also took effect on a single tap. It now previews which task will move and which will stay where it is. Tests covered cancelling the change and pressing confirm twice. The pause button still works immediately.
