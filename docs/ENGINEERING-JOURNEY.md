@@ -5239,3 +5239,7 @@ A group of interrupted games brought an entire experiment to a halt. Replaying t
 ### Check where a door actually leads
 
 An explorer kept reaching the right floor through the wrong entrance. The log looked promising until we compared the places where the character actually landed. A staircase and a teleporter led to different sides of a wall. We changed the way practice sessions share what they discover. A new route needs evidence of progress, and a repeated failure can point another explorer towards a different entrance. Replaying an old decision helps catch mistakes before a new attempt. The real test is still whether the explorer can finish from a fresh starting point.
+
+### From a short brief to a moving picture
+
+A creative assistant learned to direct a silent scene and hand back a playable clip. A first draft of the workflow could make a movie on its own but failed when the assistant requested it. That difference made a real conversation the most useful part of the test.

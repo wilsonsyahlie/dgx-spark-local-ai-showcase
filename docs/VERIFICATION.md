@@ -3421,3 +3421,7 @@ We compared an open brief with a version that explicitly ruled out additions. Th
 ### What counts as a successful return
 
 The team checked that a fresh instance could answer a request and that an independent workload kept running during the change. A separate exercise covered automatic choices and manual selections. These checks established that the earlier setup worked again. They left the question of comparative quality open.
+
+### Watching the result
+
+The check followed a scene from the original brief through the final reply. It compared copies of the finished clip, decoded the frames and sampled the beginning, middle and end for visible movement. A changing picture is useful evidence of motion. Artistic quality still calls for a human judgement.
