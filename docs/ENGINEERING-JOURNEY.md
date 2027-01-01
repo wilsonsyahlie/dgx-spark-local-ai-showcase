@@ -5191,3 +5191,7 @@ Replaying the same saved position made the mistake visible. The revised player c
 A game experiment kept reporting that it was preparing to start. Each retry hid the reason the last attempt failed. The revised display carries the last obstacle forward while the next attempt prepares and points out when play resumes.
 
 A nearby control also took effect on a single tap. It now previews which task will move and which will stay where it is. Tests covered cancelling the change and pressing confirm twice. The pause button still works immediately.
+
+### A second opinion that can actually stop delivery
+
+A team can agree on the wrong answer. I separated the person writing a change from the person designing its checks. Both start with the same requirements, but the test writer works without seeing the proposed answer. The reviewers see the assembled result. A failed review prevents delivery even when the author sounds confident.

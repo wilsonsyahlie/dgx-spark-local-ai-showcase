@@ -3381,3 +3381,7 @@ A corrected draft passed the tests and failed a separate review. The reviewer no
 ### Read the whole result
 
 A successful test summary can contain the word “failed” right after a zero. An early version treated that as a reason to spend more effort. I added examples of both successful and unsuccessful summaries, checked the request leaving the client and kept the manual choices available. Timed programming exercises helped compare settings while keeping the claims limited to the work actually measured.
+
+### Try to approve the wrong revision
+
+I tested a tempting shortcut by offering an approval for a different revision. The coordinator withheld the result. A second check ran the tests with the implementation absent to catch suites that pass without exercising the work. That check helps expose weak tests, though it cannot tell us whether every requirement was understood.
