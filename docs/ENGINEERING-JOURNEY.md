@@ -5157,3 +5157,7 @@ A build stopped because the application files had stayed the same across several
 A pause button exposed a subtle assumption in a learning experiment. Removing a pause worked only while the program responsible for continuing the work was alive. After an interruption, the button could succeed while progress stayed frozen.
 
 We tested recovery with a disposable worker and checked the saved progress separately. The useful sign of recovery was a later completed step in the same experiment. That distinction also made it easier to explain when waiting for capacity was the correct behavior.
+
+### Let ordinary conversations stay ordinary
+
+A short greeting and a stubborn defect used to share a surprisingly similar path. I wanted the assistant to spend more effort where a mistake mattered. I gave the everyday workspace an automatic default and tested what happened when a tool failed halfway through a request. The assistant can reconsider its approach without making the person choose another setting.

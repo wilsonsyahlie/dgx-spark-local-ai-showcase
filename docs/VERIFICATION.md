@@ -3377,3 +3377,7 @@ We checked the calculation against a published reference included with the libra
 ### Keeping review independent
 
 A corrected draft passed the tests and failed a separate review. The reviewer noticed that a malformed response could replace useful cached data with an empty result. The next attempt had a concrete problem to solve, and the earlier evidence stayed available.
+
+### Read the whole result
+
+A successful test summary can contain the word “failed” right after a zero. An early version treated that as a reason to spend more effort. I added examples of both successful and unsuccessful summaries, checked the request leaving the client and kept the manual choices available. Timed programming exercises helped compare settings while keeping the claims limited to the work actually measured.
