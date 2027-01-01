@@ -5171,3 +5171,7 @@ The experiment gained a way to carry its learning history along with its learned
 ### What repetition displaces
 
 An agent spent most of a lesson revisiting mistakes from a single stretch of its journey. On a separate check it forgot routes it had once handled. The overlap was worth investigating, even though it could not prove what caused the losses. We kept the hard examples and varied the surrounding practice. We also found that part of the wait between lessons came from preparing the next exercise. Doing that work earlier helped only when the evidence stayed the same. We checked that the resulting plans matched before trusting the shortcut.
+
+### Verify who actually played
+
+The experiment said a new learner was on trial. The game records showed the familiar player taking every turn. A refresher had captured the slot, leaving a stale label behind. We learned to verify who received the work before judging a lesson. We also found that a route planner could choose a familiar staircase before consulting the guide. Checking what the player still needed first made it possible to distinguish arriving on the right floor from reaching the right side of the room.
