@@ -3361,3 +3361,7 @@ A rehearsal used scripted replies and a deliberately failing example. The small 
 ### Checking the checkpoints
 
 An early rehearsal uncovered a subtle failure. The editor could execute a progress tool even though the assistant could not see it in the available choices. The next rehearsal checked the choices as well as the result. Other trials used changed files and broken images to check that a milestone could stay open when its evidence no longer held.
+
+### Testing a quiet board
+
+The most useful rehearsal involved a missed reading. We checked that the last successful view remained visible with a warning, then recovered without duplicating cards. Small screen tests covered changing the project, opening details and returning after a refresh. A simulated move exercised the transition between columns while the real board was quiet.

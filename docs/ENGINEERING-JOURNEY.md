@@ -5135,3 +5135,7 @@ A repair that took too long once lost its chance to start another revision. We s
 ### Matching progress to the work
 
 A useful board needs a definition of finished that fits the work. A playable build needed a report matching the files under review. A collection of illustrations needed distinct, readable outputs. A coding change needed a test after the edit. Keeping the boards separate let each workflow keep its own rules while sharing a familiar way to check progress.
+
+### Making quiet periods legible
+
+An empty board could mean that nothing was running or that a reading failed. We gave those cases distinct treatments. Older builds kept their own label and could be hidden. Opening a card showed the recorded checks behind its status. A work stage could remain visible after an interruption without making a claim about whether anyone was still working.
