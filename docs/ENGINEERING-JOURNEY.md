@@ -5175,3 +5175,7 @@ An agent spent most of a lesson revisiting mistakes from a single stretch of its
 ### Verify who actually played
 
 The experiment said a new learner was on trial. The game records showed the familiar player taking every turn. A refresher had captured the slot, leaving a stale label behind. We learned to verify who received the work before judging a lesson. We also found that a route planner could choose a familiar staircase before consulting the guide. Checking what the player still needed first made it possible to distinguish arriving on the right floor from reaching the right side of the room.
+
+### An honest status between rounds
+
+The last games had ended and the next ones were being prepared. Both facts were true, yet a single finished label made the experiment look abandoned. We separated the last result from current activity and gave each an appropriate clock. The screen can now say when it last saw a decision change and when it last heard from the coordinator. Silence leads to a warning about uncertainty. A reported blocker gets its own explanation, because silence and a known reason to wait call for different responses.
