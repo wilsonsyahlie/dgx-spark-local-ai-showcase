@@ -5211,3 +5211,7 @@ A rough idea often starts with a verb like build. In a writing space that verb b
 ### Remembering the brief
 
 Writing a polished request still left the author remembering which specialist guidance existed. The drafting step now checks relevant prior decisions and draws on available guidance. The resulting brief asks the next reader to check what is actually available before starting work.
+
+### Making a design brief useful
+
+A polished checklist could still leave a designer wondering what a person should see first. We changed the writing process to follow a person through a task, including what happens after a mistake. A separate reading challenges the proposed solution before the final brief is written.

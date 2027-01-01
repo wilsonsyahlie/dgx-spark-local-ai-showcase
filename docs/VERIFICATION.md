@@ -3401,3 +3401,7 @@ The first draft described a small offline application. A follow-up changed the i
 ### Checking relevance across revisions
 
 A dashboard revision kept its design checks while the data format changed. A game example selected different guidance. The privacy exercise included an unrelated sender and a shared conversation. Neither received private reference material in the test.
+
+### Catching invented work
+
+An early redesign suggestion quietly introduced extra screens. A fresh reading caught the expansion and asked how the original task would work on a small display. That example became a useful check for future briefs. A good revision keeps the original constraints while making the outcome easier to test.
