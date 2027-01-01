@@ -5147,3 +5147,7 @@ A failed build still contained useful work. Asking to continue led to a progress
 ### Finding a second error behind the first
 
 Once a missing library became available, a test exposed a different mistake. It had replaced a valid example with the empty result of a negative lookup. Keeping the examples separate revealed another assumption. The test depended on the date it happened to run.
+
+### When a changing test looks like a loop
+
+A build stopped because the application files had stayed the same across several attempts. The checks were changing, though. A missing library and two mistakes in sample data had all looked alike to the retry logic. Including the checks in the comparison made those differences visible.

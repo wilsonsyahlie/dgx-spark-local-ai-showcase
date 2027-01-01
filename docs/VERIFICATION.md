@@ -3373,3 +3373,7 @@ We compared the files used for the next attempt with the saved draft and checked
 ### Giving time a place in the test
 
 We checked the calculation against a published reference included with the library. Then we ran the example with the clock set near the observation date. The original tolerance held. This gave us a way to distinguish a bad input from a calculation error without relaxing the assertion.
+
+### Keeping review independent
+
+A corrected draft passed the tests and failed a separate review. The reviewer noticed that a malformed response could replace useful cached data with an empty result. The next attempt had a concrete problem to solve, and the earlier evidence stayed available.
