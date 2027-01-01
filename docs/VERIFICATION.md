@@ -3409,3 +3409,7 @@ An early redesign suggestion quietly introduced extra screens. A fresh reading c
 ### Comparing the same request
 
 Repeating a short brief revealed that a fast response could still forget what happens when the application closes. We checked the revised brief for persistence, recovery after a failed save and a clear visual hierarchy. The comparison used the same wording and treated elapsed time as an observation, not a promise.
+
+### Keeping the right history
+
+The exercise paired a repeated standalone request with an edit that depended on a previous choice. We checked that the repeated request could receive fresh design guidance and that earlier constraints remained available for revisions.

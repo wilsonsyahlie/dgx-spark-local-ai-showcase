@@ -5219,3 +5219,7 @@ A polished checklist could still leave a designer wondering what a person should
 ### Recognising an implied interface
 
 A request to track expenses does not have to mention a screen to benefit from design guidance. We taught a drafting workflow to recognise the implied interaction while respecting a request for a command line tool. We also reserved deeper analysis for more demanding briefs.
+
+### Asking again
+
+An improvement worked in a new conversation, yet repeating an idea still produced the previous answer word for word. We changed how a retry was presented to the writer while keeping the visible conversation intact. A revision still needs the earlier draft.
