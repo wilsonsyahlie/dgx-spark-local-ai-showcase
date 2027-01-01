@@ -3405,3 +3405,7 @@ A dashboard revision kept its design checks while the data format changed. A gam
 ### Catching invented work
 
 An early redesign suggestion quietly introduced extra screens. A fresh reading caught the expansion and asked how the original task would work on a small display. That example became a useful check for future briefs. A good revision keeps the original constraints while making the outcome easier to test.
+
+### Comparing the same request
+
+Repeating a short brief revealed that a fast response could still forget what happens when the application closes. We checked the revised brief for persistence, recovery after a failed save and a clear visual hierarchy. The comparison used the same wording and treated elapsed time as an observation, not a promise.
