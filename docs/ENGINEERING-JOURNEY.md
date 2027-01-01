@@ -5167,3 +5167,7 @@ A short greeting and a stubborn defect used to share a surprisingly similar path
 A device picker remembered a new selection while a paused experiment kept waiting for the old machine. Keeping work in place had protected progress, but the interface gave no clue about the mismatch.
 
 The experiment gained a way to carry its learning history along with its learned parameters. An early trial exposed a missing detail. The receiving machine also needed its own execution settings. Testing a return trip on a separate copy helped distinguish what should travel with the work from what belonged to each machine.
+
+### What repetition displaces
+
+An agent spent most of a lesson revisiting mistakes from a single stretch of its journey. On a separate check it forgot routes it had once handled. The overlap was worth investigating, even though it could not prove what caused the losses. We kept the hard examples and varied the surrounding practice. We also found that part of the wait between lessons came from preparing the next exercise. Doing that work earlier helped only when the evidence stayed the same. We checked that the resulting plans matched before trusting the shortcut.
