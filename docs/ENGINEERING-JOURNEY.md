@@ -5123,3 +5123,7 @@ A smaller group of workers let each answer stream faster. Some requests waited f
 ## A release label that lagged behind
 
 The startup message named an older release than the one we had tested. We compared the executable with the tested copy, traced it to the source tag and checked which features actually loaded. That resolved the discrepancy without changing the banner or trusting it as evidence.
+
+## The invisible repair cycle
+
+A build looked frozen while the workers were revising code and testing it again. The chat grouped those steps into a single row. A temporary heading made the current step visible even with the row closed. The final review still determined whether the work was ready.

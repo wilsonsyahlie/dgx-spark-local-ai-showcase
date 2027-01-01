@@ -3349,3 +3349,7 @@ We paired identical exercises and tested each submission against hidden examples
 ## Checking both sides of a handoff
 
 Distinct replies showed that concurrent requests kept their answers separate. A scheduler reading showed that the work overlapped. We also replayed the editor rules in isolation to see whether a completed task freed space for another. The burst used short prompts, so the result says little about how many long conversations could fit at once.
+
+## Checking the view people actually see
+
+In a narrow browser window, we replayed a simulated build and watched the heading change as tests ran and review began. The failed check stayed visible during review. We also checked that a manual rename survived and that a record from another conversation could never supply a progress label.
