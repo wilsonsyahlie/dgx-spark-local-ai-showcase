@@ -5151,3 +5151,9 @@ Once a missing library became available, a test exposed a different mistake. It 
 ### When a changing test looks like a loop
 
 A build stopped because the application files had stayed the same across several attempts. The checks were changing, though. A missing library and two mistakes in sample data had all looked alike to the retry logic. Including the checks in the comparison made those differences visible.
+
+### When resume had nothing to wake up
+
+A pause button exposed a subtle assumption in a learning experiment. Removing a pause worked only while the program responsible for continuing the work was alive. After an interruption, the button could succeed while progress stayed frozen.
+
+We tested recovery with a disposable worker and checked the saved progress separately. The useful sign of recovery was a later completed step in the same experiment. That distinction also made it easier to explain when waiting for capacity was the correct behavior.
