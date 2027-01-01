@@ -5105,3 +5105,7 @@ A duration parser exposed a weakness in a speed comparison. The faster candidate
 ## Making the default easy to find
 
 The effort picker gave people several ways to override automatic behavior. Once someone chose a fixed level, the picker offered no obvious way back. Giving the automatic choice its own place in the list made the original behavior easy to recover.
+
+### Count work while it starts
+
+Several conversations can ask for help at the same moment. If each checks how many helpers are busy before any new helper starts, they can all see the same empty space. We counted work as it entered and tested a burst from separate conversations. We then let the helpers finish and tried again to make sure the slots were available again. Explaining why all helpers were busy also mattered. The first version showed a storage error, which gave the person asking for help little reason to expect that waiting would solve the problem.
