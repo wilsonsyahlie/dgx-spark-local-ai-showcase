@@ -5101,3 +5101,7 @@ A player kept walking the same long road after losing a battle. It remembered vi
 ## A fast answer can still miss the deadline
 
 A duration parser exposed a weakness in a speed comparison. The faster candidate ran through its entire allowance without delivering working code. Its rival produced a shorter answer that passed the tests. Keeping the incomplete attempt in the results changed how we read the speed chart.
+
+## Making the default easy to find
+
+The effort picker gave people several ways to override automatic behavior. Once someone chose a fixed level, the picker offered no obvious way back. Giving the automatic choice its own place in the list made the original behavior easy to recover.

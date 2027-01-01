@@ -3333,3 +3333,7 @@ A reply can contain the right number and still fail a request for a bare value. 
 ## Scoring the work
 
 We paired the same exercises and recorded elapsed time alongside completed answers. Independent tests checked the returned code. For a separate debugging exercise, we kept the original outcome visible when we allowed extra time on a retry. A small collection of examples can show how a task failed without establishing a universal winner.
+
+## Checking the choice
+
+We tried a greeting, a short query, a programming request and a difficult investigation. Each selected a different level. We also chose fixed levels that disagreed with the automatic result and verified that the manual choice won.
