@@ -5223,3 +5223,7 @@ A request to track expenses does not have to mention a screen to benefit from de
 ### Asking again
 
 An improvement worked in a new conversation, yet repeating an idea still produced the previous answer word for word. We changed how a retry was presented to the writer while keeping the visible conversation intact. A revision still needs the earlier draft.
+
+### Making room for useful suggestions
+
+A request for a simple product leaves room for judgement. We asked the writer to look for friction in the main task and suggest a small improvement when the benefit was clear. The author retains the choice of whether to include it.

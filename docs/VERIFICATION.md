@@ -3413,3 +3413,7 @@ Repeating a short brief revealed that a fast response could still forget what ha
 ### Keeping the right history
 
 The exercise paired a repeated standalone request with an edit that depended on a previous choice. We checked that the repeated request could receive fresh design guidance and that earlier constraints remained available for revisions.
+
+### Keeping an idea optional
+
+We compared an open brief with a version that explicitly ruled out additions. The key question was whether someone could complete the required work and pass its checks without implementing a suggested convenience. We also checked that a narrow request could stay narrow.
