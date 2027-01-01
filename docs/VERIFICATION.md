@@ -3337,3 +3337,7 @@ We paired the same exercises and recorded elapsed time alongside completed answe
 ## Checking the choice
 
 We tried a greeting, a short query, a programming request and a difficult investigation. Each selected a different level. We also chose fixed levels that disagreed with the automatic result and verified that the manual choice won.
+
+## Measuring finished work
+
+The evaluation separated willingness to answer from mathematical correctness, formatting and executable behavior. Independent checks covered ordinary inputs and difficult edge cases. One early exercise consumed unexpected memory, so we isolated the disposable workspace more tightly before comparing results.
