@@ -3345,3 +3345,7 @@ The evaluation separated willingness to answer from mathematical correctness, fo
 ## Checking the source of a score change
 
 We paired identical exercises and tested each submission against hidden examples. The score difference traced to a table whose dimensions were reversed in one solution. That observation describes the submitted code. It gives us too little evidence to claim that a scheduling setting improves reasoning.
+
+## Checking both sides of a handoff
+
+Distinct replies showed that concurrent requests kept their answers separate. A scheduler reading showed that the work overlapped. We also replayed the editor rules in isolation to see whether a completed task freed space for another. The burst used short prompts, so the result says little about how many long conversations could fit at once.

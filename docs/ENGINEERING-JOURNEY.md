@@ -5119,3 +5119,7 @@ The faster writer left more exercises unfinished. The slower writer submitted ev
 ## When a faster reply makes the batch slower
 
 A smaller group of workers let each answer stream faster. Some requests waited for a place. Letting more work start together finished the whole batch sooner, even though the typical individual request took longer. For an interactive tool, both the wait to start and the wait to finish matter.
+
+## A release label that lagged behind
+
+The startup message named an older release than the one we had tested. We compared the executable with the tested copy, traced it to the source tag and checked which features actually loaded. That resolved the discrepancy without changing the banner or trusting it as evidence.
