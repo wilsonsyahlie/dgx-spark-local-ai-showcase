@@ -5179,3 +5179,9 @@ The experiment said a new learner was on trial. The game records showed the fami
 ### An honest status between rounds
 
 The last games had ended and the next ones were being prepared. Both facts were true, yet a single finished label made the experiment look abandoned. We separated the last result from current activity and gave each an appropriate clock. The screen can now say when it last saw a decision change and when it last heard from the coordinator. Silence leads to a warning about uncertainty. A reported blocker gets its own explanation, because silence and a known reason to wait call for different responses.
+
+### When the right item was already selected
+
+The player knew which item would open a blocked road. It often tried too early. Even from the correct spot, the menu remembered where the cursor had been left. The player scrolled past the item and reported success because it had finished pressing buttons.
+
+Replaying the same saved position made the mistake visible. The revised player checks where it stands, reads the cursor, and waits for the game to change the objective. It cleared the obstacle in controlled replays. A replay can show that a repair works at a particular obstacle. It cannot tell us how reliably the player will reach it on a fresh journey.
