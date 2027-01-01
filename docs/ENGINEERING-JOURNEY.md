@@ -5231,3 +5231,7 @@ A request for a simple product leaves room for judgement. We asked the writer to
 ### Going back deliberately
 
 A return to a familiar setup revealed a subtle detail. A preference tuned for a newer option could follow the user back and change how the earlier choice felt. Removing that preference let the earlier choice use its own defaults while keeping the useful improvements to the interface.
+
+### A lost connection is not a lost game
+
+A group of interrupted games brought an entire experiment to a halt. Replaying the round exposed a useful distinction between the question being tested and the attempt to answer it. A replacement can start from the same saved position with a fresh identity while completed results stay untouched. We tested that distinction by delivering a late answer from a retired attempt. It could no longer change the score. The remaining cost is replaying moves since the last save.
