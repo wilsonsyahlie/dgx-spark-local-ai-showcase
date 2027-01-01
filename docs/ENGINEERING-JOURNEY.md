@@ -5161,3 +5161,9 @@ We tested recovery with a disposable worker and checked the saved progress separ
 ### Let ordinary conversations stay ordinary
 
 A short greeting and a stubborn defect used to share a surprisingly similar path. I wanted the assistant to spend more effort where a mistake mattered. I gave the everyday workspace an automatic default and tested what happened when a tool failed halfway through a request. The assistant can reconsider its approach without making the person choose another setting.
+
+### Moving a learning experiment without starting over
+
+A device picker remembered a new selection while a paused experiment kept waiting for the old machine. Keeping work in place had protected progress, but the interface gave no clue about the mismatch.
+
+The experiment gained a way to carry its learning history along with its learned parameters. An early trial exposed a missing detail. The receiving machine also needed its own execution settings. Testing a return trip on a separate copy helped distinguish what should travel with the work from what belonged to each machine.
