@@ -3397,3 +3397,7 @@ I tested a repair where an assertion kept failing with different values. The ass
 ### Testing a change of mind
 
 The first draft described a small offline application. A follow-up changed the import format. We checked that the revised brief still contained the original constraints and could stand alone. We also checked that writing the brief triggered no implementation tools.
+
+### Checking relevance across revisions
+
+A dashboard revision kept its design checks while the data format changed. A game example selected different guidance. The privacy exercise included an unrelated sender and a shared conversation. Neither received private reference material in the test.

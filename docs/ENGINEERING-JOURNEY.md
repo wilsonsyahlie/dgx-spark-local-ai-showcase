@@ -5207,3 +5207,7 @@ A coding assistant kept asking for help without saying what the helper should do
 ### Giving drafts their own space
 
 A rough idea often starts with a verb like build. In a writing space that verb belongs in the brief for the next reader. We separated drafting from execution and gave the author a complete prompt to copy whenever they were ready. The author kept control of where it went.
+
+### Remembering the brief
+
+Writing a polished request still left the author remembering which specialist guidance existed. The drafting step now checks relevant prior decisions and draws on available guidance. The resulting brief asks the next reader to check what is actually available before starting work.
