@@ -3417,3 +3417,7 @@ The exercise paired a repeated standalone request with an edit that depended on 
 ### Keeping an idea optional
 
 We compared an open brief with a version that explicitly ruled out additions. The key question was whether someone could complete the required work and pass its checks without implementing a suggested convenience. We also checked that a narrow request could stay narrow.
+
+### What counts as a successful return
+
+The team checked that a fresh instance could answer a request and that an independent workload kept running during the change. A separate exercise covered automatic choices and manual selections. These checks established that the earlier setup worked again. They left the question of comparative quality open.

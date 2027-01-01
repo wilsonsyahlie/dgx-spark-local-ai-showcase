@@ -5227,3 +5227,7 @@ An improvement worked in a new conversation, yet repeating an idea still produce
 ### Making room for useful suggestions
 
 A request for a simple product leaves room for judgement. We asked the writer to look for friction in the main task and suggest a small improvement when the benefit was clear. The author retains the choice of whether to include it.
+
+### Going back deliberately
+
+A return to a familiar setup revealed a subtle detail. A preference tuned for a newer option could follow the user back and change how the earlier choice felt. Removing that preference let the earlier choice use its own defaults while keeping the useful improvements to the interface.
