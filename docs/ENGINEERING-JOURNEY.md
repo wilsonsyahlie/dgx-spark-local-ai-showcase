@@ -5199,3 +5199,7 @@ A team can agree on the wrong answer. I separated the person writing a change fr
 ### When the worker disappears
 
 I wanted a conversation to survive a broken connection without making someone repeat an entire brief. I separated the saved assignment from the window showing its progress. A replacement can pick up a finished draft, run the checks again and leave the final decision with the original reviewer.
+
+### The missing assignment
+
+A coding assistant kept asking for help without saying what the helper should do. I changed the handoff so an incomplete request explains exactly what is missing before another worker starts. A short confirmation also gets interpreted alongside the task it refers to, so approving a difficult repair can receive more attention than a greeting.

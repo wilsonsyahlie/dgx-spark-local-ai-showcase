@@ -3389,3 +3389,7 @@ I tested a tempting shortcut by offering an approval for a different revision. T
 ### A crash at the finish line
 
 I interrupted a trial after the files had landed but before the worker recorded success. The next attempt checked the files again and recognized the same delivery. I also tried a silent worker and a late reply from a replaced worker. The late reply could not change the outcome. Repeated crashes still need investigation.
+
+### Keeping the evidence of a bug
+
+I tested a repair where an assertion kept failing with different values. The assistant received a reminder to reconsider its approach, and the earlier test remained available after an edit. A separate check caught a request missing its assignment and let a corrected request through. These checks measure the handoff and preservation of evidence. They cannot establish that every future repair will be correct.
