@@ -3353,3 +3353,7 @@ Distinct replies showed that concurrent requests kept their answers separate. A 
 ## Checking the view people actually see
 
 In a narrow browser window, we replayed a simulated build and watched the heading change as tests ran and review began. The failed check stayed visible during review. We also checked that a manual rename survived and that a record from another conversation could never supply a progress label.
+
+### Testing an interruption
+
+A rehearsal used scripted replies and a deliberately failing example. The small screen view showed the failed check, the repair and the eventual result even after a refresh. Removing the implementation made the check fail as intended. Other trials interrupted work at different points and checked that recovery preserved the reviewed files. These exercises tested continuity and left the quality of future work an open question.

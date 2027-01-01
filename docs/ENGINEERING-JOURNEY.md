@@ -5127,3 +5127,7 @@ The startup message named an older release than the one we had tested. We compar
 ## The invisible repair cycle
 
 A build looked frozen while the workers were revising code and testing it again. The chat grouped those steps into a single row. A temporary heading made the current step visible even with the row closed. The final review still determined whether the work was ready.
+
+### When the conversation ends before the work
+
+A repair that took too long once lost its chance to start another revision. We separated the work from the window that displayed it. A reader could leave and return to see what had passed, what had failed and whether an attempt was still active. Repeated defects called for a fresh diagnosis. A change could earn acceptance only through evidence from testing and review.
