@@ -3369,3 +3369,7 @@ The most useful rehearsal involved a missed reading. We checked that the last su
 ### Checking a recovery
 
 We compared the files used for the next attempt with the saved draft and checked that repeating the request would leave a single active assignment. We also changed a test copy and confirmed that recovery refused it. Seeing work restart was evidence of recovery. It said nothing yet about whether the software had passed.
+
+### Giving time a place in the test
+
+We checked the calculation against a published reference included with the library. Then we ran the example with the clock set near the observation date. The original tolerance held. This gave us a way to distinguish a bad input from a calculation error without relaxing the assertion.

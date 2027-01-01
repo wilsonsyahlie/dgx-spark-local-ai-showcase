@@ -5143,3 +5143,7 @@ An empty board could mean that nothing was running or that a reading failed. We 
 ### Keeping the useful part of a failure
 
 A failed build still contained useful work. Asking to continue led to a progress report, then a rejection when a draft was offered as a finished product. We separated the right to resume a draft from the evidence needed to publish it. The next attempt could start with the saved files and the failing check. It still had to earn a fresh review.
+
+### Finding a second error behind the first
+
+Once a missing library became available, a test exposed a different mistake. It had replaced a valid example with the empty result of a negative lookup. Keeping the examples separate revealed another assumption. The test depended on the date it happened to run.
