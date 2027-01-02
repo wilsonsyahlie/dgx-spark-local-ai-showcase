@@ -5259,3 +5259,7 @@ A storyboard can look convincing in outline while the finished page tells a diff
 ### Letting a learner propose a change without writing its own exam
 
 When a learner kept circling the same rooms, we wanted it to investigate the pattern and try a different approach. Its first draft included a room the players had never reached. That made a useful test for the boundary between guessing and evidence. The learner can propose a move and change the order of practice lessons. A separate referee controls comparisons, protects the exam and can withdraw a change. The display distinguishes a suggestion from a measured result. A plausible explanation of a failure is still a hypothesis.
+
+### Letting a learner revise its own lessons
+
+A learner kept returning to the same obstacle. Changing the order of its moves gave it too little freedom to explore why the training itself was failing. We tried letting it write a new learning rule and choose which experiences to revisit. An independent check caught an interesting result. Prediction error improved on a recent practice sample while one layer changed far more than usual. We kept the original update. A useful experiment can reveal a risk before it produces a better player.
