@@ -5271,3 +5271,7 @@ We had given a struggling player room to adjust a few settings while leaving its
 ### Moving without getting anywhere
 
 A player can take another turn every few seconds and still fail to find the exit. A single green light hid that distinction. The revised view puts evidence of recent moves beside the results of completed attempts. It also explains why fewer games may be running as a round winds down and what follows the last game. If an exact start time is missing, the clock shows only the wait we can prove. When reports go quiet, the view admits what it can no longer tell.
+
+### The player that never got a turn
+
+A new strategy sat on the bench while practice games kept failing. The schedule treated the whole round as an exam, even though only some games counted toward the official result. Separating practice from exams at the level of each game made room for fair comparisons. The previous player and its challenger can try the same starting position. A report now distinguishes an idea waiting for a turn from a player that actually made a move. Better scheduling still leaves the most important question open. Can the player find the exit?
