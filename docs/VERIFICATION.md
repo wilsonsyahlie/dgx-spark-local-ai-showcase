@@ -3437,3 +3437,7 @@ The checks included a deliberately altered byte, an unexpected length and entrie
 ### Report the boundary actually reached
 
 The trial measured available memory and exercised recovery. It produced no evidence about response speed or answer quality. Keeping those results separate avoids ranking a candidate that never answered a question.
+
+### Checking progress separately
+
+A controlled failure showed that later work could advance. A second simulated submission of an acknowledged item returned the existing reservation without sending again. Existing receipts survived the repair. A healthy connection and a simulated success still leave one question open until real traffic arrives.

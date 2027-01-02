@@ -5287,3 +5287,7 @@ Keeping both the original tables and a rearranged copy would have exhausted the 
 ### The benchmark that never started
 
 An offline build passed its integrity checks. The next question was whether the machine had enough room to run it alongside an ongoing workload. The best measurement during the trial fell short of the entry requirement. That was enough to stop before loading the candidate and return to the previous setup.
+
+### A green light and a stalled queue
+
+A reader could stay connected while a single troublesome item kept winning the next turn. Giving that item a later retry time let other work proceed. Historical items went to review so that recovery would avoid a burst of stale notifications.
