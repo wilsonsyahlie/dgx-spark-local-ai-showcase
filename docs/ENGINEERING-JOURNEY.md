@@ -5267,3 +5267,7 @@ A learner kept returning to the same obstacle. Changing the order of its moves g
 ### Give the learner a rival
 
 We had given a struggling player room to adjust a few settings while leaving its basic way of learning fixed. We then let it design another player from the same experiences. The first draft described a useful memory for failures, yet the code never updated it. Showing it the same situation several times made that mistake visible. The next question is whether a different way of learning can improve play from comparable starting points. Keeping the referee separate makes that question testable.
+
+### Moving without getting anywhere
+
+A player can take another turn every few seconds and still fail to find the exit. A single green light hid that distinction. The revised view puts evidence of recent moves beside the results of completed attempts. It also explains why fewer games may be running as a round winds down and what follows the last game. If an exact start time is missing, the clock shows only the wait we can prove. When reports go quiet, the view admits what it can no longer tell.
