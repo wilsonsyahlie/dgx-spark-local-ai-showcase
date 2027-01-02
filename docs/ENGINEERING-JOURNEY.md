@@ -5243,3 +5243,7 @@ An explorer kept reaching the right floor through the wrong entrance. The log lo
 ### From a short brief to a moving picture
 
 A creative assistant learned to direct a silent scene and hand back a playable clip. A first draft of the workflow could make a movie on its own but failed when the assistant requested it. That difference made a real conversation the most useful part of the test.
+
+### The last player had already finished
+
+A progress screen kept reporting one busy player while the next task was reading finished games. Its clock was fresh, but its count came from an older summary. We changed the order so the last result appears before the slower work begins. We also moved optional reviews to the beginning of each round. Replaying an old schedule helped us see which late starts that would prevent. It could not predict the length of the next game.
