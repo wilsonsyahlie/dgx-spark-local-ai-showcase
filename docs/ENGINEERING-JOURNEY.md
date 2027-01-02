@@ -5247,3 +5247,7 @@ A creative assistant learned to direct a silent scene and hand back a playable c
 ### The last player had already finished
 
 A progress screen kept reporting one busy player while the next task was reading finished games. Its clock was fresh, but its count came from an older summary. We changed the order so the last result appears before the slower work begins. We also moved optional reviews to the beginning of each round. Replaying an old schedule helped us see which late starts that would prevent. It could not predict the length of the next game.
+
+### A different obstacle behind the same score
+
+Two rounds ended without a win. In the first, players struggled to pick up an item. In the next, they circled the stairs in a different building. A score alone concealed that change. We made the learner group repeated moves by location and look for alternatives in successful practice. The display now explains the failure, the proposed response and whether practice has started using it. A better route still has to prove itself in play.
