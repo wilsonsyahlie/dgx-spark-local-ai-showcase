@@ -5251,3 +5251,7 @@ A progress screen kept reporting one busy player while the next task was reading
 ### A different obstacle behind the same score
 
 Two rounds ended without a win. In the first, players struggled to pick up an item. In the next, they circled the stairs in a different building. A score alone concealed that change. We made the learner group repeated moves by location and look for alternatives in successful practice. The display now explains the failure, the proposed response and whether practice has started using it. A better route still has to prove itself in play.
+
+### The space between panels
+
+A storyboard can look convincing in outline while the finished page tells a different story. A direction change between drawings can reverse who appears to be moving. The useful design choice was to write down the action and the viewing angle for each panel, then look at the whole sequence at reading size.

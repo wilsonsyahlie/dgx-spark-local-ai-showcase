@@ -3425,3 +3425,7 @@ The team checked that a fresh instance could answer a request and that an indepe
 ### Watching the result
 
 The check followed a scene from the original brief through the final reply. It compared copies of the finished clip, decoded the frames and sampled the beginning, middle and end for visible movement. A changing picture is useful evidence of motion. Artistic quality still calls for a human judgement.
+
+### Two different kinds of evidence
+
+A delivery check can establish whether all the drawings arrived intact. An editorial pass asks different questions. Can the reader follow the action without the dialogue? Does the final expression change how the opening reads? Keeping these checks separate made the limits of the technical result easier to explain.
