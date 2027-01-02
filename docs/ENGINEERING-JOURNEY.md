@@ -5275,3 +5275,7 @@ A player can take another turn every few seconds and still fail to find the exit
 ### The player that never got a turn
 
 A new strategy sat on the bench while practice games kept failing. The schedule treated the whole round as an exam, even though only some games counted toward the official result. Separating practice from exams at the level of each game made room for fair comparisons. The previous player and its challenger can try the same starting position. A report now distinguishes an idea waiting for a turn from a player that actually made a move. Better scheduling still leaves the most important question open. Can the player find the exit?
+
+### The display that changed the outcome
+
+A graphics installer saw an accelerator and still failed. A small test showed that one graphics API was using a software renderer. Adding a display changed nothing until it became the primary screen. The installer then passed, and a mirrored view preserved interactive access. The experiment ended at the application store, leaving game compatibility an open question.
