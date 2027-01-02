@@ -5279,3 +5279,7 @@ A new strategy sat on the bench while practice games kept failing. The schedule 
 ### The display that changed the outcome
 
 A graphics installer saw an accelerator and still failed. A small test showed that one graphics API was using a software renderer. Adding a display changed nothing until it became the primary screen. The installer then passed, and a mirrored view preserved interactive access. The experiment ended at the application store, leaving game compatibility an open question.
+
+### When the staging space is smaller than the conversion
+
+Keeping both the original tables and a rearranged copy would have exhausted the available disk. Reading paired ranges allowed each group of values to travel with its scales straight into the final layout. This also made the test more precise. An earlier verified copy provided a content fingerprint for the exact layout readers expected.

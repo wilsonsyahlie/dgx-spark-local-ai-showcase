@@ -3429,3 +3429,7 @@ The check followed a scene from the original brief through the final reply. It c
 ### Two different kinds of evidence
 
 A delivery check can establish whether all the drawings arrived intact. An editorial pass asks different questions. Can the reader follow the action without the dialogue? Does the final expression change how the opening reads? Keeping these checks separate made the limits of the technical result easier to explain.
+
+### A readable file can still be wrong
+
+The checks included a deliberately altered byte, an unexpected length and entries outside the intended selection. Comparing the extracted data to its source caught a different class of risk than checking its dimensions. These checks cover input integrity. Speed and memory use still require a separate run.
