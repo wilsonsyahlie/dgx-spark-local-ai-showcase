@@ -5263,3 +5263,7 @@ When a learner kept circling the same rooms, we wanted it to investigate the pat
 ### Letting a learner revise its own lessons
 
 A learner kept returning to the same obstacle. Changing the order of its moves gave it too little freedom to explore why the training itself was failing. We tried letting it write a new learning rule and choose which experiences to revisit. An independent check caught an interesting result. Prediction error improved on a recent practice sample while one layer changed far more than usual. We kept the original update. A useful experiment can reveal a risk before it produces a better player.
+
+### Give the learner a rival
+
+We had given a struggling player room to adjust a few settings while leaving its basic way of learning fixed. We then let it design another player from the same experiences. The first draft described a useful memory for failures, yet the code never updated it. Showing it the same situation several times made that mistake visible. The next question is whether a different way of learning can improve play from comparable starting points. Keeping the referee separate makes that question testable.
