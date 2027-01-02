@@ -3433,3 +3433,7 @@ A delivery check can establish whether all the drawings arrived intact. An edito
 ### A readable file can still be wrong
 
 The checks included a deliberately altered byte, an unexpected length and entries outside the intended selection. Comparing the extracted data to its source caught a different class of risk than checking its dimensions. These checks cover input integrity. Speed and memory use still require a separate run.
+
+### Report the boundary actually reached
+
+The trial measured available memory and exercised recovery. It produced no evidence about response speed or answer quality. Keeping those results separate avoids ranking a candidate that never answered a question.
