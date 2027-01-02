@@ -5255,3 +5255,7 @@ Two rounds ended without a win. In the first, players struggled to pick up an it
 ### The space between panels
 
 A storyboard can look convincing in outline while the finished page tells a different story. A direction change between drawings can reverse who appears to be moving. The useful design choice was to write down the action and the viewing angle for each panel, then look at the whole sequence at reading size.
+
+### Letting a learner propose a change without writing its own exam
+
+When a learner kept circling the same rooms, we wanted it to investigate the pattern and try a different approach. Its first draft included a room the players had never reached. That made a useful test for the boundary between guessing and evidence. The learner can propose a move and change the order of practice lessons. A separate referee controls comparisons, protects the exam and can withdraw a change. The display distinguishes a suggestion from a measured result. A plausible explanation of a failure is still a hypothesis.
